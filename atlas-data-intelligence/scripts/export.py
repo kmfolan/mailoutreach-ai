@@ -33,6 +33,9 @@ def copy(sql, path, fmt="csv"):
     con.execute(f"COPY ({sql}) TO '{path}' {opts}")
     return con.execute(f"SELECT count(*) FROM ({sql})").fetchone()[0]
 
+def gz(n):   # large CSV exports are written gzip-compressed (disk); small ones stay plain for spreadsheets
+    return ".csv.gz" if n >= 100000 else ".csv"
+
 def slug(s):
     return re.sub(r"[^A-Za-z0-9]+", "_", s or "Unclassified").strip("_")
 
@@ -52,16 +55,16 @@ ind_counts = con.execute("SELECT coalesce(industry,'Unclassified'), count(*) FRO
 summary["industries"] = {}
 for ind, n in ind_counts:
     cond = "industry IS NULL" if ind == "Unclassified" else f"industry = '{ind.replace(chr(39), chr(39)*2)}'"
-    copy(f"SELECT * FROM ex WHERE {cond} ORDER BY hq_state, company_name", ROOT / f"industry-exports/{slug(ind)}.csv")
+    copy(f"SELECT * FROM ex WHERE {cond} ORDER BY hq_state, company_name", ROOT / f"industry-exports/{slug(ind)}{gz(n)}")
     summary["industries"][ind] = n
     for sub, m in con.execute(f"SELECT subindustry, count(*) FROM ex WHERE {cond} AND subindustry IS NOT NULL GROUP BY 1 HAVING count(*) >= 250").fetchall():
         copy(f"SELECT * FROM ex WHERE {cond} AND subindustry = '{sub.replace(chr(39), chr(39)*2)}' ORDER BY hq_state",
-             ROOT / f"industry-exports/subindustries/{slug(ind)}__{slug(sub)}.csv")
+             ROOT / f"industry-exports/subindustries/{slug(ind)}__{slug(sub)}{gz(m)}")
 
 # state exports
 summary["states"] = {}
 for st, n in con.execute("SELECT hq_state, count(*) FROM ex WHERE hq_state ~ '^[A-Z]{2}$' GROUP BY 1 ORDER BY 1").fetchall():
-    copy(f"SELECT * FROM ex WHERE hq_state = '{st}' ORDER BY industry, company_name", ROOT / f"state-exports/{st}.csv")
+    copy(f"SELECT * FROM ex WHERE hq_state = '{st}' ORDER BY industry, company_name", ROOT / f"state-exports/{st}{gz(n)}")
     summary["states"][st] = n
 
 # email sets

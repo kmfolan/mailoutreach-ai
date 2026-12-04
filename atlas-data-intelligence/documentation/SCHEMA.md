@@ -55,6 +55,21 @@ Same company columns as above plus `dba_name`, `entity_type`, `status`, `source_
 One row per registered source: name, provider, URL, landing page, license, refresh cadence, enabled, status,
 files and bytes downloaded, last download date, warehouse row counts, `unavailable_reason` and `days_since_download`.
 
+## NAICS 2022 reference (US Census Bureau, public domain)
+* `naics_2022` — `naics_code`, `title`, `level` (2–6 digits), `sector` (2-digit sector code; 31–33, 44–45 and 48–49
+  are each one sector). 2,125 codes.
+* `naics_2022_to_2017` — `naics_2022`, `title_2022`, `naics_2017`, `title_2017` (Census concordance; one 2022 code can
+  map to several 2017 codes). Use it for sources that report 2017 codes, such as SBA PPP.
+* `naics_2022_index` — `naics_code`, `index_entry`: the Census index of business activities, for mapping free-text
+  descriptions to a code.
+
+## Enrichment queue (`queue/enrichment_queue.duckdb`, separate file)
+* `tasks` — `task_id` (md5 of task + company or email), `task` (`find_executives` / `verify_email`), company fields,
+  `usdot_number`, `email`, `priority`, `status` (`pending`, `leased`, `done`, `no_result`, `failed`, `skipped`),
+  `provider`, `attempts`, lease times, `result_json` (exactly what the provider returned), `error`.
+* `usage` — one row per lease (provider, task, time): the basis for window and weekly quota checks.
+* `runs` — build history.
+
 ## `meta_stats`
 One JSON document of headline counts (also written to `logs/warehouse_stats.json`).
 

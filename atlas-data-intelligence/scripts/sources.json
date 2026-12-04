@@ -301,11 +301,19 @@
   {
    "id": "census_naics",
    "name": "Census NAICS reference",
-   "url": "https://www.census.gov/naics/",
-   "enabled": false,
-   "reason": "census.gov returns 403 to automated clients from this network; NAICS sector names embedded in code instead.",
+   "url": "https://www.census.gov/naics/2022NAICS/2-6%20digit_2022_Codes.xlsx",
+   "enabled": true,
+   "reason": null,
    "geography": "US",
-   "cost": "see reason"
+   "cost": "free",
+   "provider": "US Census Bureau",
+   "license": "Public domain (US federal government work)",
+   "format": "xlsx",
+   "refresh": "every 5 years (2022 edition; 2027 next)",
+   "industry": "all (classification reference)",
+   "commercial_permissions": "Unrestricted (public domain)",
+   "contains_people": false,
+   "notes": "2022 structure, 2022->2017 concordance and 2022 index files; processed by process_naics.py into processed-data/reference/"
   },
   {
    "id": "chicago_business_owners",
@@ -704,7 +712,7 @@
    "license": "Public records",
    "contains_people": true,
    "enabled": false,
-   "reason": "Blocked here: dos.fl.gov behind a Cloudflare challenge; SFTP port 22 not reachable; needs a host with SFTP egress using the published shared public login",
+   "reason": "Blocked: dos.fl.gov and the Sunbiz data pages return 403 (Cloudflare challenge) and SFTP port 22 is not reachable from this network. Remedy: run fetch from a host with SFTP egress using the published shared public login (free).",
    "cost": "see reason"
   },
   {
@@ -730,7 +738,7 @@
    "license": "CC BY",
    "contains_people": false,
    "enabled": false,
-   "reason": "Redirects to storage.googleapis.com (not allowlisted; broad host). Companies only, no officers.",
+   "reason": "Dataset 554 now returns 404 from idh-be.iowa.gov (was a redirect to storage.googleapis.com). Companies only, no officers.",
    "cost": "see reason"
   },
   {
@@ -755,8 +763,11 @@
    "contains_people": true,
    "people_fields": "Personnel names + titles (owner/RMO/officer)",
    "enabled": false,
-   "reason": "Blocked: ASP.NET postback behind F5 bot firewall ('Request Rejected'); download manually in a browser (free)",
-   "cost": "see reason"
+   "reason": "Blocked: CSLB Data Portal sits behind an F5 bot firewall ('Request Rejected') after the first request. Not circumvented. Remedy: download License Master + Personnel CSVs manually in a browser (free) into raw-data/ca_cslb_personnel/ and rerun process steps",
+   "cost": "see reason",
+   "status_detail": "partial: one PersonnelData.csv download was cut off mid-file (kept as PersonnelData.partial.csv, not processed); later requests rejected by the F5 firewall",
+   "commercial_permissions": "Public records (CA Gov. Code 6250); CSLB data portal terms",
+   "industry": "Construction trades"
   },
   {
    "id": "paid_state_registries",
@@ -768,6 +779,54 @@
    "cost": "$40 - $12,500/yr",
    "enabled": false,
    "reason": "Paid or subscription agreement required - needs approval"
+  },
+  {
+   "id": "co_charity_persons",
+   "name": "Colorado charitable organizations, paid solicitors and fundraising consultants - persons",
+   "provider": "Colorado Department of State (data.colorado.gov)",
+   "url": "https://data.colorado.gov/resource/mr4v-jz8u",
+   "format": "csv/soda",
+   "geography": "CO",
+   "license": "Public domain (Colorado Information Marketplace)",
+   "contains_people": true,
+   "people_fields": "officer name + title per registration document (personal mailing addresses not downloaded)",
+   "refresh": "daily",
+   "enabled": true,
+   "cost": "free",
+   "industry": "Nonprofits; fundraising services",
+   "commercial_permissions": "Unrestricted (public domain); outreach subject to CAN-SPAM/TCPA",
+   "notes": "Only people on each entity's latest registration document are current; filing year recorded. Nonprofit President/ED are ambiguous (no compensation/hours published)."
+  },
+  {
+   "id": "nyc_ll44_development_team",
+   "name": "NYC HPD Local Law 44 development teams (principal owners and officers)",
+   "provider": "NYC Department of Housing Preservation and Development",
+   "url": "https://data.cityofnewyork.us/resource/6anw-twe4",
+   "format": "csv/soda",
+   "geography": "NY (NYC projects; firms nationwide)",
+   "license": "NYC Open Data Terms of Use",
+   "contains_people": true,
+   "people_fields": "principal owner/officer name, role, title, officer equivalence (individual addresses not used)",
+   "refresh": "irregular",
+   "enabled": true,
+   "cost": "free",
+   "industry": "Affordable housing developers; general contractors; subcontractors",
+   "commercial_permissions": "Free reuse under NYC Open Data terms; outreach subject to CAN-SPAM/TCPA",
+   "notes": "Owners per HPD principal-owner disclosure; not-for-profit sponsors (HDFCs) treated as ambiguous."
+  },
+  {
+   "id": "hf_ycombinator_companies",
+   "name": "Y Combinator companies (Hugging Face datahiveai/ycombinator-companies)",
+   "provider": "Hugging Face user datahiveai",
+   "url": "https://huggingface.co/datasets/datahiveai/ycombinator-companies",
+   "format": "csv",
+   "geography": "US/global",
+   "license": "CC BY-NC 2.0 (non-commercial)",
+   "contains_people": true,
+   "enabled": false,
+   "cost": "free",
+   "commercial_permissions": "Not permitted (NonCommercial licence)",
+   "reason": "Rejected: CC BY-NC 2.0 forbids commercial use; also a third-party scrape of ycombinator.com, not an authorized redistribution."
   }
  ]
 }

@@ -86,6 +86,12 @@ def classify_title(raw, healthcare=False):
     if re.search(r"\b(PAST|FORMER|EX|RETIRED|EMERITUS|EMERITA|ELECT|INCOMING|OUTGOING|DECEASED)\b", t_nodash):
         return None, "ambiguous", None
 
+    # a board office ("Board President", "President of the Board", "Board Chair") is governance, not management,
+    # unless the title also names an executive role (e.g. "Board President & CEO", "Executive Director and Board Chair")
+    if (re.search(r"\bBOARD (PRESIDENT|CHAIR\w*)\b|\bPRESIDENT,? (OF )?(THE )?BOARD\b|\bCHAIR\w*,? (OF )?(THE )?BOARD\b", t_nodash)
+            and not re.search(r"\b(CEO|CHIEF|FOUNDER|CO ?FOUNDER|OWNER|MANAGING MEMBER|EXECUTIVE DIRECTOR)\b", t_nodash)):
+        return None, "ambiguous", None
+
     def add(r):
         if r not in roles:
             roles.append(r)

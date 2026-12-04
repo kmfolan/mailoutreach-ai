@@ -21,3 +21,6 @@ logs/api_audit.jsonl
 logs/*.out
 __pycache__/
 *.pyc
+healthcare-exports/
+nonprofit-exports/
+queue/

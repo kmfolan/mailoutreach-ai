@@ -55,6 +55,10 @@ else:
     for t, c in [("contacts", "contact_id"), ("contacts", "company_id"), ("executives", "contact_id"), ("executives", "company_id"),
                  ("companies", "company_id"), ("companies", "company_domain"), ("companies", "name_key")]:
         con.execute(f"CREATE INDEX idx_{t}_{c} ON {t}({c})")
+    # NAICS 2022 reference (process_naics.py): codes, 2022->2017 concordance, index entries
+    for t in ["naics_2022", "naics_2022_to_2017", "naics_2022_index"]:
+        if (P / "reference" / f"{t}.parquet").exists():
+            con.execute(f"CREATE TABLE {t} AS SELECT * FROM read_parquet('{P / 'reference' / (t + '.parquet')}')")
 
 # ---- source inventory
 reg = {s["id"]: s for s in json.loads((ROOT / "scripts/sources.json").read_text())["sources"]}

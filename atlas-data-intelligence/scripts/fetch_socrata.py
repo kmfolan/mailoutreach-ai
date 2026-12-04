@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Paginated, resumable, count-verified Socrata (SODA) dataset download.
 
-Usage: python3 scripts/fetch_socrata.py <source_id> <domain> <dataset_id> [--where SOQL] [--page 200000]
+Usage: python3 scripts/fetch_socrata.py <source_id> <domain> <dataset_id> [--where SOQL] [--select COLS] [--page 200000]
 
 Writes raw-data/<source_id>/pages/page_00000.csv ... (one file per page, each with
 header) so an interrupted run resumes at the first missing page. After all
@@ -32,6 +32,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("source_id"); ap.add_argument("domain"); ap.add_argument("dataset")
     ap.add_argument("--where"); ap.add_argument("--page", type=int, default=200000)
+    ap.add_argument("--select", help="comma-separated columns to download (e.g. to leave out personal address columns)")
     a = ap.parse_args()
     base = f"https://{a.domain}/resource/{a.dataset}"
     q = {"$select": "count(*)"}
@@ -49,6 +50,8 @@ def main():
             qp = {"$limit": a.page, "$offset": p * a.page, "$order": ":id"}
             if a.where:
                 qp["$where"] = a.where
+            if a.select:
+                qp["$select"] = a.select
             tmp = f.with_suffix(".part")
             get(base + ".csv?" + urllib.parse.urlencode(qp), out=tmp)
             tmp.rename(f)
@@ -62,7 +65,7 @@ def main():
     for f in files:
         h.update(f.read_bytes())
     size = sum(f.stat().st_size for f in files)
-    manifest = {"source": a.source_id, "url": base, "method": "SODA paged CSV ordered by :id", "where": a.where,
+    manifest = {"source": a.source_id, "url": base, "method": "SODA paged CSV ordered by :id", "where": a.where, "select": a.select,
                 "expected_rows": total, "downloaded_rows": got, "complete": ok, "files": len(files), "bytes": size,
                 "sha256_concat": h.hexdigest(), "downloaded_at": now()}
     (ROOT / "source-manifests" / f"{a.source_id}.json").write_text(json.dumps(manifest, indent=2))

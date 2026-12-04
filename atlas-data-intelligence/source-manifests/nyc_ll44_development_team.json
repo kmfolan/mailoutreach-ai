@@ -1,0 +1,14 @@
+{
+  "source": "nyc_ll44_development_team",
+  "url": "https://data.cityofnewyork.us/resource/6anw-twe4",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "select": "developmentteamdwid,projectid,type,entityname,firstname,lastname,entityindividualindicator,parententityname,individualrole,individualtitle,individualofficerequivalence,city,state,zip,tradetype,borough",
+  "expected_rows": 28988,
+  "downloaded_rows": 28988,
+  "complete": true,
+  "files": 1,
+  "bytes": 4287202,
+  "sha256_concat": "06921ceadc96345f3247db1603c3841dd163f6d7340bc290485d588ff30fa80b",
+  "downloaded_at": "2026-12-04T15:48:05+00:00"
+}

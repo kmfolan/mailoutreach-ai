@@ -45,7 +45,13 @@ fetch.py / fetch_socrata.py   resumable downloads; Socrata via paged SODA with s
 process_*.py             per-source normalization -> standardized schema
   atlas_normalize.classify_title()   title -> normalized title + class (owner/founder/c_suite/ambiguous/nonqualifying)
 build_master.py          company matching, golden records, contact dedupe, conflicts, suppression
+process_naics.py         NAICS 2022 codes, 2022->2017 concordance and index -> processed-data/reference/ (+ warehouse table)
 export.py                industry/state CSVs, verified/unverified/missing-email, ambiguous roles, international
+                         (files with 100,000+ rows are written as .csv.gz)
+export_healthcare_niches.py   healthcare-exports/: dental, orthodontics, DSO candidates, primary care, dermatology,
+                         plastic surgery, PT, behavioral health, groups, labs, specialists, multi-location (NUCC taxonomy)
+export_nonprofit_niches.py    nonprofit-exports/: private schools, education, healthcare nonprofits, associations (IRS 990)
+enrichment_queue.py      persistent, quota-aware queue of enrichment work (see "Enrichment queue" below)
 build_warehouse.py       warehouse/atlas.duckdb + source_inventory + meta_stats
 verify_emails.py         optional Reacher SMTP verification (needs a Reacher host with outbound port 25)
 run_pipeline.sh          everything above, in order; backup.sh snapshots the warehouse
@@ -79,9 +85,36 @@ python3 api/server.py                    # http://127.0.0.1:8765
   Held records stay in the warehouse but are excluded from every export.
 * **Suppression.** `verified-contacts/suppression_list.csv` (type `email`/`domain`/`contact_id`) is applied at every
   build. Suppressed records are never returned by the API, MCP server or exports.
+* **Board offices are not management.** "Board President", "Chair of the Board" and similar titles without a CEO,
+  founder, owner or executive-director title are classed ambiguous in every source (`classify_title` and
+  `build_master.py`). Nonprofit presidents and executive directors count as executives only where the IRS 990 shows
+  them paid or working 30+ hours a week; Colorado charity filings carry no such data, so they are ambiguous there.
 * **No automatic outreach.** Nothing in this system sends email or contacts anyone.
 * **Licensing.** Every record carries `licensing_restrictions`, `source_id`, `source_url`, `source_publication_date` and
   `date_acquired`. Disabled sources in `scripts/sources.json` record why they were not used.
+
+## Enrichment queue (LeadOcean / Floqer / Reacher)
+
+`queue/enrichment_queue.duckdb` holds every enrichment task the warehouse needs, so work resumes after a restart and
+nothing already done is requested again:
+
+* `find_executives`: US companies with no qualifying executive that a provider can look up (a web domain, or an FMCSA
+  USDOT number). Priority: FMCSA carriers, then companies with a domain, 10+ employees, more than one source.
+* `verify_email`: published emails on exportable executives that have not been verified.
+
+```bash
+python3 scripts/enrichment_queue.py build              # idempotent; also skips companies that gained an executive
+python3 scripts/enrichment_queue.py status
+python3 scripts/enrichment_queue.py lease leadocean 50 # only if enabled and within quota
+python3 scripts/enrichment_queue.py record <task_id> done --result '<what the provider returned>'
+python3 scripts/enrichment_queue.py requeue-expired
+```
+
+Providers are configured in `scripts/enrichment_providers.json`. All are **disabled** until you enable them and enter
+the plan's limits (`per_window` with `window_hours`, e.g. LeadOcean's five-hour window, and `per_week`). Every lease is
+counted against both limits; when a limit is reached, `lease` returns nothing and says when the next slot opens. The
+queue never calls a provider and never creates an email address: a runner calls the provider for leased tasks and
+records only what it actually returned.
 
 ## Security
 

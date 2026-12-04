@@ -37,7 +37,8 @@ SRC_PRIO = {  # higher = preferred for identity/address fields
     "de_trade_names": 72, "sba_ppp_foia": 70, "nyc_hpd_contacts": 65, "overture_places": 60,
     "sec_insider_345": 87, "pa_dos_registered_businesses": 89, "dc_corporate_registrations": 87, "co_business_entities": 86,
     "irs_990": 83, "wa_lni_contractors": 79, "or_ccb_licenses": 78, "tx_tdlr_licenses": 77, "fl_dbpr_construction": 76,
-    "fl_dbpr_electrical": 76, "ny_dmv_facilities": 75, "tx_trec_licenses": 74, "tx_tabc_licenses": 73, "atlas_reports_existing": 55}
+    "fl_dbpr_electrical": 76, "ny_dmv_facilities": 75, "tx_trec_licenses": 74, "tx_tabc_licenses": 73, "atlas_reports_existing": 55,
+    "co_charity_persons": 81, "nyc_ll44_development_team": 66}
 WEB_PRIO = {"atlas_reports_existing": 95, "overture_places": 90, "irs_990": 85, "nyc_sbs_certified": 80, "ct_business_master": 70, "sec_insider_345": 65, "fmcsa_company_census": 60}
 BASIS_PRIO = "CASE WHEN industry_basis LIKE 'naics:%' OR industry_basis LIKE 'nppes_taxonomy:%' THEN 5 " \
              "WHEN industry_basis LIKE 'sec_form_d%' OR industry_basis LIKE 'fmcsa%' OR industry_basis LIKE 'us_sic:%' OR industry_basis LIKE 'irs_ntee:%' " \
@@ -140,6 +141,17 @@ cond = f"(c.industry IS NULL OR (c.industry_basis IN {NONSTRUCT} AND mc.industry
 fill = ["company_website", "company_domain", "company_email", "naics_code", "sic_code", "employee_count",
         "estimated_revenue", "year_established", "number_of_locations", "parent_company"]
 repl = ", ".join(f"coalesce(c.{f}, mc.{f}) AS {f}" for f in fill)   # contact's own values win
+# Title re-check applied to every source at build time, so a rule fix does not require reprocessing each source:
+# a board office ("Board President", "President of the Board", "Board Chair") is governance, not management.
+_T = "upper(replace(coalesce(c.original_job_title, ''), ' - ', ' '))"
+BOARD_OFFICE = (f"(c.decision_maker_class IN ('owner','founder','c_suite') AND regexp_matches({_T}, "
+                r"'\bBOARD (PRESIDENT|CHAIR\w*)\b|\bPRESIDENT,? (OF )?(THE )?BOARD\b|\bCHAIR\w*,? (OF )?(THE )?BOARD\b') "
+                f"AND NOT regexp_matches({_T}, " r"'\b(CEO|CHIEF|FOUNDER|CO ?FOUNDER|OWNER|MANAGING MEMBER|EXECUTIVE DIRECTOR)\b'))")
+repl += (f", CASE WHEN {BOARD_OFFICE} THEN 'ambiguous' ELSE c.decision_maker_class END AS decision_maker_class"
+         f", CASE WHEN {BOARD_OFFICE} THEN NULL ELSE c.normalized_job_title END AS normalized_job_title"
+         f", CASE WHEN {BOARD_OFFICE} THEN NULL ELSE c.all_roles END AS all_roles"
+         f", CASE WHEN {BOARD_OFFICE} THEN 'Board office (\"' || c.original_job_title || '\") is a governance role, not management' "
+         f"ELSE c.ambiguity_reason END AS ambiguity_reason")
 con.execute(f"""COPY (
   SELECT c.* REPLACE ({repl},
       CASE WHEN {cond} THEN coalesce(mc.industry, c.industry) ELSE c.industry END AS industry,

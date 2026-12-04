@@ -1,0 +1,14 @@
+{
+  "_comment": "Quota settings for the enrichment queue (scripts/enrichment_queue.py). A provider is leased work only when enabled=true AND its quota fields are set. Fill quotas from your own plan/contract; nothing here is a guess. Enabling a paid provider spends credits: get approval first.",
+  "providers": {
+    "leadocean": {"enabled": false, "tasks": ["find_executives"], "window_hours": 5, "per_window": null, "per_week": null,
+                  "requests_per_minute": null, "lease_minutes": 60,
+                  "note": "Primary enrichment provider per the brief. Not reachable from the build session; set per_window/per_week from the LeadOcean plan (5-hour windows + weekly quota)."},
+    "floqer": {"enabled": false, "tasks": ["find_executives"], "window_hours": 24, "per_window": null, "per_week": null,
+               "requests_per_minute": null, "lease_minutes": 60,
+               "note": "Account has 1,105.743 credits (checked 2026-12-04). Spending credits needs explicit approval."},
+    "reacher": {"enabled": false, "tasks": ["verify_email"], "window_hours": 1, "per_window": null, "per_week": null,
+                "requests_per_minute": 30, "lease_minutes": 30,
+                "note": "Self-hosted SMTP verification; needs a host with outbound port 25 (see scripts/verify_emails.py)."}
+  }
+}
