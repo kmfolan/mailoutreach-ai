@@ -82,6 +82,9 @@ def classify_title(raw, healthcare=False):
     t = _clean(raw)
     t_nodash = t.replace(" - ", " ")
     roles = []
+    # historical / not-yet-serving roles ("Past President", "Former CEO", "President-Elect") are never current executives
+    if re.search(r"\b(PAST|FORMER|EX|RETIRED|EMERITUS|EMERITA|ELECT|INCOMING|OUTGOING|DECEASED)\b", t_nodash):
+        return None, "ambiguous", None
 
     def add(r):
         if r not in roles:
@@ -443,4 +446,89 @@ def industry_from_uk_sic(code):
     for p, ind, sub in UK_SIC_MAP:
         if c.startswith(p):
             return ind, sub
+    return None, None
+
+
+# US SIC (1987) -> (industry, subindustry); longest prefix wins. Used for SEC EDGAR issuers.
+US_SIC_MAP = [
+    ("01", "Agriculture", None), ("02", "Agriculture", None), ("07", "Agriculture", "Agricultural services"),
+    ("08", "Agriculture", "Forestry"), ("09", "Agriculture", "Fishing"), ("10", "Mining & Energy", "Metal mining"),
+    ("12", "Mining & Energy", "Coal"), ("13", "Mining & Energy", "Oil & gas"), ("14", "Mining & Energy", "Nonmetallic minerals"),
+    ("15", "Commercial construction", None), ("152", "Residential builders", None), ("153", "Residential builders", "Operative builders"),
+    ("16", "Commercial construction", "Heavy & civil engineering"), ("17", "General contractors", None),
+    ("1711", "HVAC", "Plumbing, heating & air-conditioning"), ("1731", "Electrical contractors", None), ("1761", "Roofing", None),
+    ("20", "Manufacturing", "Food & beverage"), ("21", "Manufacturing", "Tobacco"), ("22", "Manufacturing", "Textiles"),
+    ("23", "Manufacturing", "Apparel"), ("24", "Manufacturing", "Lumber & wood"), ("25", "Manufacturing", "Furniture"),
+    ("26", "Manufacturing", "Paper"), ("27", "Manufacturing", "Printing & publishing"), ("28", "Manufacturing", "Chemicals"),
+    ("283", "Healthcare organizations", "Pharmaceuticals"), ("2836", "Healthcare organizations", "Biotechnology"),
+    ("29", "Mining & Energy", "Petroleum refining"), ("30", "Plastics manufacturing", "Rubber & plastics"),
+    ("31", "Manufacturing", "Leather"), ("32", "Manufacturing", "Stone, clay & glass"), ("33", "Metal fabrication", "Primary metals"),
+    ("34", "Metal fabrication", "Fabricated metal products"), ("348", "Defense manufacturing", "Ordnance & accessories"),
+    ("35", "Industrial equipment", "Industrial machinery"), ("357", "Technology", "Computer & office equipment"),
+    ("36", "Electronics manufacturing", None), ("37", "Automotive manufacturing", "Transportation equipment"),
+    ("372", "Aerospace", "Aircraft & parts"), ("376", "Aerospace", "Guided missiles & space vehicles"),
+    ("38", "Manufacturing", "Instruments"), ("384", "Healthcare organizations", "Medical devices"), ("39", "Manufacturing", "Miscellaneous"),
+    ("40", "Transportation", "Railroads"), ("41", "Transportation", "Passenger transit"), ("42", "Transportation", "Trucking & warehousing"),
+    ("4213", "Transportation", "Trucking"), ("422", "Warehousing", None), ("44", "Transportation", "Water transportation"),
+    ("45", "Transportation", "Air transportation"), ("46", "Mining & Energy", "Pipelines"), ("47", "Logistics", "Transportation services"),
+    ("48", "Telecommunications", None), ("49", "Utilities", None), ("50", "Wholesale distribution", "Durable goods"),
+    ("51", "Wholesale distribution", "Nondurable goods"), ("52", "Retail", "Building materials"), ("53", "Retail", "General merchandise"),
+    ("54", "Retail", "Food stores"), ("55", "Automotive dealerships", None), ("56", "Retail", "Apparel"), ("57", "Retail", "Home furnishings"),
+    ("58", "Restaurants", None), ("59", "Retail", None), ("5961", "E-commerce", "Catalog & mail-order"), ("60", "Financial services", "Banking"),
+    ("61", "Financial services", "Credit institutions"), ("62", "Financial services", "Securities & commodities"),
+    ("63", "Financial services", "Insurance carriers"), ("64", "Financial services", "Insurance agents & brokers"),
+    ("65", "Real estate development", None), ("6531", "Property management", "Real estate agents & managers"),
+    ("67", "Financial services", "Holding & investment offices"), ("6798", "Real estate development", "REITs"),
+    ("70", "Hospitality", "Lodging"), ("72", "Personal care services", None), ("73", "Professional services", "Business services"),
+    ("737", "Software", "Computer programming & data processing"), ("7372", "Software", "Prepackaged software"),
+    ("7373", "IT services", "Computer integrated systems design"), ("7374", "IT services", "Data processing & hosting"),
+    ("75", "Automotive dealerships", "Auto repair & services"), ("78", "Hospitality", "Motion pictures"),
+    ("79", "Hospitality", "Amusement & recreation"), ("80", "Healthcare organizations", None), ("801", "Medical practices", "Physician offices"),
+    ("802", "Dental practices", None), ("806", "Healthcare organizations", "Hospitals"), ("807", "Healthcare organizations", "Medical laboratories"),
+    ("81", "Legal services", None), ("82", "Education", None), ("83", "Nonprofits", "Social services"), ("86", "Nonprofits", "Membership organizations"),
+    ("87", "Professional services", "Engineering, accounting, research & management"), ("871", "Engineering", None),
+    ("872", "Accounting", None), ("873", "Professional services", "Research & testing"), ("874", "Professional services", "Management consulting"),
+    ("91", "Government", None), ("99", None, None),
+]
+US_SIC_MAP.sort(key=lambda r: -len(r[0]))
+
+
+def industry_from_us_sic(code):
+    c = "".join(ch for ch in str(code or "") if ch.isdigit())
+    for p, i, s in US_SIC_MAP:
+        if c.startswith(p):
+            return i, s
+    return None, None
+
+
+# IRS NTEE (National Taxonomy of Exempt Entities) -> (industry, subindustry); longest prefix wins.
+NTEE_MAP = [
+    ("A", "Nonprofits", "Arts, culture & humanities"), ("B", "Education", None), ("B2", "Private schools", "Elementary & secondary"),
+    ("B4", "Education", "Higher education"), ("B5", "Education", "Graduate & professional schools"), ("B6", "Education", "Adult education"),
+    ("B7", "Education", "Libraries"), ("B9", "Education", "Educational services"), ("C", "Nonprofits", "Environment"),
+    ("D", "Nonprofits", "Animal-related"), ("D4", "Veterinary practices", "Veterinary services (nonprofit)"),
+    ("E", "Healthcare organizations", None), ("E2", "Healthcare organizations", "Hospitals"), ("E3", "Medical practices", "Ambulatory & primary care"),
+    ("E32", "Medical practices", "Community clinics"), ("E4", "Healthcare organizations", "Reproductive health"),
+    ("E5", "Healthcare organizations", "Rehabilitative care"), ("E6", "Healthcare organizations", "Health support services"),
+    ("E7", "Healthcare organizations", "Public health"), ("E8", "Healthcare organizations", "Health (general)"),
+    ("E9", "Healthcare organizations", "Nursing facilities"), ("E91", "Healthcare organizations", "Nursing facilities"),
+    ("F", "Healthcare organizations", "Behavioral health"), ("G", "Healthcare organizations", "Disease-specific organizations"),
+    ("H", "Healthcare organizations", "Medical research"), ("I", "Nonprofits", "Crime & legal"), ("J", "Nonprofits", "Employment"),
+    ("K", "Nonprofits", "Food, agriculture & nutrition"), ("L", "Nonprofits", "Housing & shelter"), ("M", "Nonprofits", "Public safety"),
+    ("N", "Nonprofits", "Recreation & sports"), ("O", "Nonprofits", "Youth development"), ("P", "Nonprofits", "Human services"),
+    ("P7", "Healthcare organizations", "Residential care & adult day programs"), ("Q", "Nonprofits", "International affairs"),
+    ("R", "Nonprofits", "Civil rights & advocacy"), ("S", "Nonprofits", "Community improvement"),
+    ("S41", "Nonprofits", "Chambers of commerce & business leagues"), ("S4", "Nonprofits", "Business & industry associations"),
+    ("T", "Nonprofits", "Philanthropy & grantmaking"), ("U", "Nonprofits", "Science & technology"), ("V", "Nonprofits", "Social science"),
+    ("W", "Nonprofits", "Public & societal benefit"), ("X", "Nonprofits", "Religion-related"), ("Y", "Nonprofits", "Mutual & membership benefit"),
+    ("Y4", "Nonprofits", "Fraternal societies"), ("Z", "Nonprofits", None),
+]
+NTEE_MAP.sort(key=lambda r: -len(r[0]))
+
+
+def industry_from_ntee(code):
+    c = str(code or "").upper().strip()
+    for p, i, s in NTEE_MAP:
+        if c.startswith(p):
+            return i, s
     return None, None

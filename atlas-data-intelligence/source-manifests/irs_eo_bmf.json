@@ -1,0 +1,33 @@
+{
+  "source": "irs_eo_bmf",
+  "files": [
+    {
+      "file": "raw-data/irs_eo_bmf/eo1.csv",
+      "url": "https://www.irs.gov/pub/irs-soi/eo1.csv",
+      "bytes": 49166596,
+      "sha256": "5d1047c15cb6109b73ed244da97961b92a3ec122ac4419f354d248dc059df4e6",
+      "downloaded_at": "2026-12-04T13:51:30+00:00"
+    },
+    {
+      "file": "raw-data/irs_eo_bmf/eo2.csv",
+      "url": "https://www.irs.gov/pub/irs-soi/eo2.csv",
+      "bytes": 127286751,
+      "sha256": "46db809791e9cfe785c74fd6028ed18612f8a639edf763142c017cce3446ccfa",
+      "downloaded_at": "2026-12-04T13:51:35+00:00"
+    },
+    {
+      "file": "raw-data/irs_eo_bmf/eo3.csv",
+      "url": "https://www.irs.gov/pub/irs-soi/eo3.csv",
+      "bytes": 167027760,
+      "sha256": "4902eab594c4be7312192bb03ee5082580ca208bd4f6b9b5a6bcfc009c8f27f4",
+      "downloaded_at": "2026-12-04T13:51:42+00:00"
+    },
+    {
+      "file": "raw-data/irs_eo_bmf/eo4.csv",
+      "url": "https://www.irs.gov/pub/irs-soi/eo4.csv",
+      "bytes": 886271,
+      "sha256": "3c161b91056ea9291723aa608e40fe093a605238866e4ef8de8d6d9e26ce325c",
+      "downloaded_at": "2026-12-04T13:51:42+00:00"
+    }
+  ]
+}

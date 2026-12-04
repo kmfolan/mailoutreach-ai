@@ -1,0 +1,138 @@
+{
+  "source": "sec_insider_345",
+  "files": [
+    {
+      "file": "raw-data/sec_insider_345/2026q3_form345.zip",
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q3_form345.zip",
+      "bytes": 8660776,
+      "sha256": "a4e6a681cfcfa43a3d9e4ca9cfec1fd26a59d0a01eac7e9f7b5a0122092c90f3",
+      "downloaded_at": "2026-12-04T13:46:32+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2026q2_form345.zip",
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q2_form345.zip",
+      "bytes": 11498860,
+      "sha256": "11f1b2bbbdcbe6347a34437c02d04202fda0eca1dbb023726e4b56504b802e27",
+      "downloaded_at": "2026-12-04T13:46:34+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2026q1_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q1_form345.zip",
+      "bytes": 13874904,
+      "sha256": "3dcb680593f5829bc951cb0969e858b60fc21a6835b094838218093a849592d6",
+      "downloaded_at": "2026-12-04T13:46:37+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2025q4_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q4_form345.zip",
+      "bytes": 8309708,
+      "sha256": "6af26a68f5834eab96dff2c568530d9213638d3e6c9d1256e4f6c9f8af1d2d28",
+      "downloaded_at": "2026-12-04T13:46:39+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2025q3_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q3_form345.zip",
+      "bytes": 7956025,
+      "sha256": "9c57f272b7230500771f661bc1fe181527ed6b76a6f45d23a910c7fc7e9fcfa4",
+      "downloaded_at": "2026-12-04T13:46:41+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2025q2_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q2_form345.zip",
+      "bytes": 9860984,
+      "sha256": "64e7f81328933b1281bd8737961048d76d2ab3d5d1d2d7149a32ec061b0e3ff2",
+      "downloaded_at": "2026-12-04T13:46:42+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2025q1_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q1_form345.zip",
+      "bytes": 12804783,
+      "sha256": "37f6b4287df129b88acf0782498540640d055b1c893320877e329945b534a8c2",
+      "downloaded_at": "2026-12-04T13:46:45+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2024q4_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q4_form345.zip",
+      "bytes": 8954329,
+      "sha256": "44763a00aa8a2077747bc015f12c6a4c09ba7cae4a2d031bf24398f9db9e52f3",
+      "downloaded_at": "2026-12-04T13:46:47+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2024q3_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q3_form345.zip",
+      "bytes": 8163472,
+      "sha256": "8b55b4ffd91e56770fc0e71f9b73e6886f3c60fac8b7266e4b3e5586d2857910",
+      "downloaded_at": "2026-12-04T13:46:48+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2024q2_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q2_form345.zip",
+      "bytes": 10286787,
+      "sha256": "782abee663e466b243f953625ae319da93c3e896816007d5a375e558c94dc7c1",
+      "downloaded_at": "2026-12-04T13:46:50+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2024q1_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q1_form345.zip",
+      "bytes": 13874620,
+      "sha256": "8e9bb34335416829a88e4ca7d09bb8aaceca689da9718fef22c298d6f18c9b04",
+      "downloaded_at": "2026-12-04T13:46:52+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2023q4_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q4_form345.zip",
+      "bytes": 8497639,
+      "sha256": "be19822ad9116ea6c1a55303b1f2e23864f21101e42d2da0455a6ff2b33e1a9e",
+      "downloaded_at": "2026-12-04T13:46:54+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2023q3_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q3_form345.zip",
+      "bytes": 8202487,
+      "sha256": "26947559fbd710ca4fb007e2ff0481b13ebc3ca47153e77a9b0bc84db250a48e",
+      "downloaded_at": "2026-12-04T13:46:56+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2023q2_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q2_form345.zip",
+      "bytes": 10742628,
+      "sha256": "7e636787231ae0f00accf5c3627298402dedd1aefffd7c50fb48292e5d3a8fbb",
+      "downloaded_at": "2026-12-04T13:46:58+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2023q1_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q1_form345.zip",
+      "bytes": 13882049,
+      "sha256": "0b476188f52a0862e71886eb31a81f6345fc6616403b52188484aef0438cfcfb",
+      "downloaded_at": "2026-12-04T13:47:00+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2022q4_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q4_form345.zip",
+      "bytes": 8400983,
+      "sha256": "6c6a909bd2eaaa0a24ccf5f0071b404670c115845d2939bc592bf3ce420dcdb9",
+      "downloaded_at": "2026-12-04T13:47:02+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2022q3_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q3_form345.zip",
+      "bytes": 8024500,
+      "sha256": "846c1115906b1c45dd8761da076a32ea0cb9f8995dae76f81d0cd93b7e05b032",
+      "downloaded_at": "2026-12-04T13:47:04+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2022q2_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q2_form345.zip",
+      "bytes": 10603723,
+      "sha256": "fc091183d24d25283826e7e11e0318a8027995a9d77ea8bc4667589eb2b4d8f5",
+      "downloaded_at": "2026-12-04T13:47:06+00:00"
+    },
+    {
+      "file": "raw-data/sec_insider_345/2022q1_form345.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q1_form345.zip",
+      "bytes": 14253893,
+      "sha256": "bc733530b3360ec59b624041043a4b50619feba4cd8a13aea441d171d6d2c2c5",
+      "downloaded_at": "2026-12-04T13:47:08+00:00"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "sec_submissions_bulk",
+  "files": [
+    {
+      "file": "raw-data/sec_submissions_bulk/submissions.zip",
+      "url": "https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip",
+      "bytes": 1579582423,
+      "sha256": "d111d7c2786d971201512e3fe0831529d493a21098057fa117622765452bdf44",
+      "downloaded_at": "2026-12-04T14:04:33+00:00"
+    }
+  ]
+}

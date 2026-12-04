@@ -12,7 +12,8 @@ executives**. It is built only from free public datasets whose terms allow comme
 | `DATA_QUALITY_REPORT.md` | Counts, coverage, conflicts, known gaps (generated after each build) |
 | `LICENSING_REPORT.md` | Per-source license, usage limits and outreach compliance |
 | `EXECUTION_REPORT.md` | What was acquired and processed in this run, what was unavailable and why |
-| `source_inventory.csv` | One row per source: status, bytes, rows, dates, license |
+| `source_inventory.csv` | Permanent source registry: one row per source with status, URLs, industry, geography, format, bytes, rows, companies, qualifying executives, business emails, last updated, licence, refresh, cost, blockers |
+| `COMMERCIAL_SAMPLES_EVALUATION.md` | Free vendor samples: fields, overlap with the master, licence and price (samples are not imported) |
 
 ## Architecture decision
 
@@ -51,7 +52,7 @@ run_pipeline.sh          everything above, in order; backup.sh snapshots the war
 schedule.example.cron    refresh schedule, NOT installed
 ```
 
-Run on a fresh host (Python ≥3.10, `pip install duckdb pyarrow`, ~60 GB free disk, 16 GB RAM recommended):
+Run on a fresh host (Python ≥3.10, `pip install duckdb pyarrow`, ~75 GB free disk, 16 GB RAM recommended):
 
 ```bash
 scripts/run_pipeline.sh                  # full acquisition + build (several hours, ~15 GB raw)
@@ -72,6 +73,10 @@ python3 api/server.py                    # http://127.0.0.1:8765
   treasurers, VPs, directors and managers are excluded. Licensed professionals (NPPES individuals who are not sole
   proprietors), bare "Member", "Shareholder", "Partner" and "Officer" designations, and certification contacts go to
   `ambiguous-roles/` with an `ambiguity_reason`. They never go to the executive lists.
+* **Legal holds.** A source whose commercial use is legally uncertain is processed but tagged
+  `suppression_status = 'hold_legal_review'` (currently Washington L&I, pending review of RCW 42.56.070(8)). A merged
+  person record inherits the hold if any of its source records is held (`HOLD_SOURCES` in `build_master.py`).
+  Held records stay in the warehouse but are excluded from every export.
 * **Suppression.** `verified-contacts/suppression_list.csv` (type `email`/`domain`/`contact_id`) is applied at every
   build. Suppressed records are never returned by the API, MCP server or exports.
 * **No automatic outreach.** Nothing in this system sends email or contacts anyone.

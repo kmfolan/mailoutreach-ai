@@ -1,0 +1,13 @@
+{
+  "source": "or_ccb_licenses",
+  "url": "https://data.oregon.gov/resource/g77e-6bhs",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 56673,
+  "downloaded_rows": 56673,
+  "complete": true,
+  "files": 1,
+  "bytes": 17071441,
+  "sha256_concat": "7544be8089807fc0519a38a2e938742152b57e8999b8f2fb53a87724662abba2",
+  "downloaded_at": "2026-12-04T14:08:54+00:00"
+}

@@ -2,7 +2,7 @@
 """Generate deliverable exports from the master warehouse tables.
 
 Qualifying decision-makers = decision_maker_class in (owner, founder, c_suite),
-suppression_status <> 'suppressed'. Ambiguous roles are exported separately and
+suppression_status = 'none' (suppressed and hold_legal_review records are excluded). Ambiguous roles are exported separately and
 never mixed into the primary lists.
 """
 import re, shutil
@@ -24,7 +24,8 @@ EXPORT_COLS = ["contact_id", "master_company_id AS company_id", "first_name", "l
                "email_verification_status", "email_verification_date", "confidence_score", "licensing_restrictions",
                "suppression_status", "last_updated", "all_titles", "notes"]
 SEL = ", ".join(EXPORT_COLS)
-QUAL = "decision_maker_class IN ('owner','founder','c_suite') AND coalesce(suppression_status,'none') <> 'suppressed'"
+OKS = "coalesce(suppression_status,'none') = 'none'"   # not suppressed, not on legal hold
+QUAL = "decision_maker_class IN ('owner','founder','c_suite') AND coalesce(suppression_status,'none') = 'none'"
 
 def copy(sql, path, fmt="csv"):
     path = Path(path); path.parent.mkdir(parents=True, exist_ok=True)
@@ -36,7 +37,7 @@ def slug(s):
     return re.sub(r"[^A-Za-z0-9]+", "_", s or "Unclassified").strip("_")
 
 summary = {}
-for d in ["industry-exports", "state-exports"]:
+for d in ["industry-exports", "state-exports", "ambiguous-roles"]:
     shutil.rmtree(ROOT / d, ignore_errors=True)
 
 # masters
@@ -79,16 +80,16 @@ summary["executives_with_domain_no_email"] = copy(
 summary["missing_email_executives"] = copy(f"SELECT * FROM ex WHERE business_email IS NULL", ROOT / "unverified-contacts/missing_email_executives.parquet", "parquet")
 
 # ambiguous roles
-summary["ambiguous_roles_us"] = copy(f"SELECT {SEL}, ambiguity_reason FROM mc WHERE decision_maker_class = 'ambiguous' AND country = 'US'",
+summary["ambiguous_roles_us"] = copy(f"SELECT {SEL}, ambiguity_reason FROM mc WHERE decision_maker_class = 'ambiguous' AND country = 'US' AND {OKS}",
                                      ROOT / "ambiguous-roles/ambiguous_roles_us.parquet", "parquet")
-for src, n in con.execute("SELECT source_id, count(*) FROM mc WHERE decision_maker_class='ambiguous' AND country='US' GROUP BY 1").fetchall():
-    copy(f"SELECT {SEL}, ambiguity_reason FROM mc WHERE decision_maker_class='ambiguous' AND country='US' AND source_id='{src}'",
+for src, n in con.execute(f"SELECT source_id, count(*) FROM mc WHERE decision_maker_class='ambiguous' AND country='US' AND {OKS} GROUP BY 1").fetchall():
+    copy(f"SELECT {SEL}, ambiguity_reason FROM mc WHERE decision_maker_class='ambiguous' AND country='US' AND {OKS} AND source_id='{src}'",
          ROOT / (f"ambiguous-roles/ambiguous_{src}.csv" + (".gz" if n > 500000 else "")))
-copy("SELECT ambiguity_reason, count(*) n FROM mc WHERE decision_maker_class='ambiguous' GROUP BY 1 ORDER BY n DESC LIMIT 500",
+copy(f"SELECT ambiguity_reason, count(*) n FROM mc WHERE decision_maker_class='ambiguous' AND {OKS} GROUP BY 1 ORDER BY n DESC LIMIT 500",
      ROOT / "ambiguous-roles/ambiguity_reasons_summary.csv")
 
 # international
-intl_parts = [f"SELECT {SEL}, ambiguity_reason FROM mc WHERE coalesce(country,'') <> 'US'"]
+intl_parts = [f"SELECT {SEL}, ambiguity_reason FROM mc WHERE coalesce(country,'') <> 'US' AND {OKS}"]
 uk = ROOT / "international-data/uk_psc_owners.parquet"
 if uk.exists():
     uk_sel = (SEL.replace("master_company_id AS company_id", "company_id")

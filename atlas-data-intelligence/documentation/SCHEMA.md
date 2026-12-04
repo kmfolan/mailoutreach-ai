@@ -40,12 +40,12 @@ and `processed-data/master_contacts_all.parquet`. Exported CSVs use the same col
 | email_verification_date | DATE | |
 | confidence_score | INTEGER 0–100 | Source reliability and role clarity, minus a staleness penalty, plus 10 if corroborated by 2+ sources |
 | licensing_restrictions | VARCHAR | Terms attached to the source |
-| suppression_status | VARCHAR | `none` · `suppressed` |
+| suppression_status | VARCHAR | `none` · `suppressed` (suppression list) · `hold_legal_review` (source under legal review; kept in the warehouse, excluded from exports and API searches) |
 | notes | VARCHAR | Caveats, e.g. "currency unknown", "phone withheld" |
 | all_titles | VARCHAR | All titles seen for the person across merged records |
 
 ## `executives`
-Rows of `contacts` where `decision_maker_class IN ('owner','founder','c_suite')` and the record is not suppressed.
+Rows of `contacts` where `decision_maker_class IN ('owner','founder','c_suite')` and the record is not suppressed. Records on `hold_legal_review` are included here (for internal review) but are not returned by API/MCP searches or exports.
 
 ## `companies` — US golden companies + UK Companies House + GLEIF international
 Same company columns as above plus `dba_name`, `entity_type`, `status`, `source_ids`, `sources`, `source_count`,

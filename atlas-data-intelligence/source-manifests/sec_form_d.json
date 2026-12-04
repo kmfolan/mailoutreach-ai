@@ -175,6 +175,20 @@
       "bytes": 3320988,
       "sha256": "dfc29b5dc5b358a5481cf78a54bed78bfe5393801f357b3f6958434b9d91dfe1",
       "downloaded_at": "2026-12-04T03:44:07+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2026q2_d.zip",
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q2_d.zip",
+      "bytes": 3805493,
+      "sha256": "e7a08365a5600d1e72357687c76cda20075c00e6817008fcd9fa7064a984592a",
+      "downloaded_at": "2026-12-04T13:46:35+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2026q3_d.zip",
+      "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q3_d.zip",
+      "bytes": 3652689,
+      "sha256": "03669a23e724645a8bbcad51822cf7f4b27f91c3f2bedac9dcff3c23e68e84bf",
+      "downloaded_at": "2026-12-04T13:46:36+00:00"
     }
   ]
 }

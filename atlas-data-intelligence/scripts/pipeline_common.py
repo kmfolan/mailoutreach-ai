@@ -78,7 +78,7 @@ def connect(threads=4, mem="10GB"):
     con.execute("CREATE OR REPLACE MACRO hid(s) AS left(md5(s), 16);")
     con.execute("""CREATE OR REPLACE MACRO proper(s) AS CASE WHEN s IS NULL OR trim(s)='' THEN NULL
         WHEN s = upper(s) OR s = lower(s) THEN
-          array_to_string(list_transform(string_split(lower(trim(s)), ' '), lambda w: upper(left(w,1)) || substr(w,2)), ' ')
+          array_to_string(list_transform(string_split(lower(trim(s)), ' '), lambda w: CASE WHEN w IN ('ii','iii','iv','llc','inc','lp','llp','pc','pllc','dds','md','cpa') THEN upper(w) ELSE upper(left(w,1)) || substr(w,2) END), ' ')
         ELSE trim(s) END;""")
     con.execute("""CREATE OR REPLACE MACRO email_dom(e) AS CASE WHEN e LIKE '%@%.%' THEN lower(split_part(trim(e), '@', 2)) END;""")
     con.execute("""CREATE OR REPLACE MACRO clean_email(e) AS CASE

@@ -18,7 +18,7 @@ todo = sys.argv[1:] or ["ppp", "gleif"]
 if "ppp" in todo:
     SRC = "sba_ppp_foia"
     LIC = "US Government public domain (SBA PPP FOIA release). Data reflects 2020-2021 loan applications."
-    files = sorted(glob.glob(str(ROOT / f"raw-data/{SRC}/*.csv")))
+    files = sorted(glob.glob(str(ROOT / f"raw-data/{SRC}/*.csv*")))  # raw CSVs are stored gzip-compressed
     con.execute(f"""CREATE TABLE ppp AS SELECT * FROM read_csv({files}, all_varchar=true, header=true, union_by_name=true, ignore_errors=true)
         WHERE BusinessType NOT IN ('Sole Proprietorship','Self-Employed Individuals','Independent Contractors',
                                    'Single Member LLC','Qualified Joint-Venture (spouses)')

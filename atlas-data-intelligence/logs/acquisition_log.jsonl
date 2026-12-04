@@ -234,3 +234,188 @@
 {"source": "overture_places", "status": "downloaded", "file": "raw-data/overture_places/part_014.parquet", "bytes": 747530276, "sha256": "3a42d99c4f3f261f8374bc6d7dcb8e901da34c3b397afc504eb7d9bf8abcf6ba", "ts": "2026-12-04T05:22:35+00:00"}
 {"source": "overture_places", "status": "start", "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00015-39b8878f-42bd-52b0-9ed0-a63bccd882b7-c000.zstd.parquet", "ts": "2026-12-04T05:22:36+00:00"}
 {"source": "overture_places", "status": "downloaded", "file": "raw-data/overture_places/part_015.parquet", "bytes": 744958748, "sha256": "896239207ba8b06c94894e47b88c0b81caba8d7bd247189c81fcc25823b1494d", "ts": "2026-12-04T05:24:17+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q3_form345.zip", "ts": "2026-12-04T13:46:31+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2026q3_form345.zip", "bytes": 8660776, "sha256": "a4e6a681cfcfa43a3d9e4ca9cfec1fd26a59d0a01eac7e9f7b5a0122092c90f3", "ts": "2026-12-04T13:46:32+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q2_form345.zip", "ts": "2026-12-04T13:46:33+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2026q2_form345.zip", "bytes": 11498860, "sha256": "11f1b2bbbdcbe6347a34437c02d04202fda0eca1dbb023726e4b56504b802e27", "ts": "2026-12-04T13:46:34+00:00"}
+{"source": "sec_form_d", "status": "start", "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q2_d.zip", "ts": "2026-12-04T13:46:35+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q1_form345.zip", "ts": "2026-12-04T13:46:35+00:00"}
+{"source": "sec_form_d", "status": "downloaded", "file": "raw-data/sec_form_d/2026q2_d.zip", "bytes": 3805493, "sha256": "e7a08365a5600d1e72357687c76cda20075c00e6817008fcd9fa7064a984592a", "ts": "2026-12-04T13:46:35+00:00"}
+{"source": "sec_form_d", "status": "start", "url": "https://www.sec.gov/files/datastandardsinnovation/data/form-d-data-sets/2026q3_d.zip", "ts": "2026-12-04T13:46:35+00:00"}
+{"source": "sec_form_d", "status": "downloaded", "file": "raw-data/sec_form_d/2026q3_d.zip", "bytes": 3652689, "sha256": "03669a23e724645a8bbcad51822cf7f4b27f91c3f2bedac9dcff3c23e68e84bf", "ts": "2026-12-04T13:46:36+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2026q1_form345.zip", "bytes": 13874904, "sha256": "3dcb680593f5829bc951cb0969e858b60fc21a6835b094838218093a849592d6", "ts": "2026-12-04T13:46:37+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q4_form345.zip", "ts": "2026-12-04T13:46:38+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2025q4_form345.zip", "bytes": 8309708, "sha256": "6af26a68f5834eab96dff2c568530d9213638d3e6c9d1256e4f6c9f8af1d2d28", "ts": "2026-12-04T13:46:39+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q3_form345.zip", "ts": "2026-12-04T13:46:40+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2025q3_form345.zip", "bytes": 7956025, "sha256": "9c57f272b7230500771f661bc1fe181527ed6b76a6f45d23a910c7fc7e9fcfa4", "ts": "2026-12-04T13:46:41+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q2_form345.zip", "ts": "2026-12-04T13:46:42+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2025q2_form345.zip", "bytes": 9860984, "sha256": "64e7f81328933b1281bd8737961048d76d2ab3d5d1d2d7149a32ec061b0e3ff2", "ts": "2026-12-04T13:46:42+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q1_form345.zip", "ts": "2026-12-04T13:46:43+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2025q1_form345.zip", "bytes": 12804783, "sha256": "37f6b4287df129b88acf0782498540640d055b1c893320877e329945b534a8c2", "ts": "2026-12-04T13:46:45+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q4_form345.zip", "ts": "2026-12-04T13:46:46+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2024q4_form345.zip", "bytes": 8954329, "sha256": "44763a00aa8a2077747bc015f12c6a4c09ba7cae4a2d031bf24398f9db9e52f3", "ts": "2026-12-04T13:46:47+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q3_form345.zip", "ts": "2026-12-04T13:46:48+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2024q3_form345.zip", "bytes": 8163472, "sha256": "8b55b4ffd91e56770fc0e71f9b73e6886f3c60fac8b7266e4b3e5586d2857910", "ts": "2026-12-04T13:46:48+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q2_form345.zip", "ts": "2026-12-04T13:46:49+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2024q2_form345.zip", "bytes": 10286787, "sha256": "782abee663e466b243f953625ae319da93c3e896816007d5a375e558c94dc7c1", "ts": "2026-12-04T13:46:50+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q1_form345.zip", "ts": "2026-12-04T13:46:51+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2024q1_form345.zip", "bytes": 13874620, "sha256": "8e9bb34335416829a88e4ca7d09bb8aaceca689da9718fef22c298d6f18c9b04", "ts": "2026-12-04T13:46:52+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q4_form345.zip", "ts": "2026-12-04T13:46:53+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2023q4_form345.zip", "bytes": 8497639, "sha256": "be19822ad9116ea6c1a55303b1f2e23864f21101e42d2da0455a6ff2b33e1a9e", "ts": "2026-12-04T13:46:54+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q3_form345.zip", "ts": "2026-12-04T13:46:55+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2023q3_form345.zip", "bytes": 8202487, "sha256": "26947559fbd710ca4fb007e2ff0481b13ebc3ca47153e77a9b0bc84db250a48e", "ts": "2026-12-04T13:46:56+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q2_form345.zip", "ts": "2026-12-04T13:46:57+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2023q2_form345.zip", "bytes": 10742628, "sha256": "7e636787231ae0f00accf5c3627298402dedd1aefffd7c50fb48292e5d3a8fbb", "ts": "2026-12-04T13:46:58+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q1_form345.zip", "ts": "2026-12-04T13:46:59+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2023q1_form345.zip", "bytes": 13882049, "sha256": "0b476188f52a0862e71886eb31a81f6345fc6616403b52188484aef0438cfcfb", "ts": "2026-12-04T13:47:00+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q4_form345.zip", "ts": "2026-12-04T13:47:01+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2022q4_form345.zip", "bytes": 8400983, "sha256": "6c6a909bd2eaaa0a24ccf5f0071b404670c115845d2939bc592bf3ce420dcdb9", "ts": "2026-12-04T13:47:02+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q3_form345.zip", "ts": "2026-12-04T13:47:03+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2022q3_form345.zip", "bytes": 8024500, "sha256": "846c1115906b1c45dd8761da076a32ea0cb9f8995dae76f81d0cd93b7e05b032", "ts": "2026-12-04T13:47:04+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q2_form345.zip", "ts": "2026-12-04T13:47:05+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2022q2_form345.zip", "bytes": 10603723, "sha256": "fc091183d24d25283826e7e11e0318a8027995a9d77ea8bc4667589eb2b4d8f5", "ts": "2026-12-04T13:47:06+00:00"}
+{"source": "sec_insider_345", "status": "start", "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q1_form345.zip", "ts": "2026-12-04T13:47:07+00:00"}
+{"source": "sec_insider_345", "status": "downloaded", "file": "raw-data/sec_insider_345/2022q1_form345.zip", "bytes": 14253893, "sha256": "bc733530b3360ec59b624041043a4b50619feba4cd8a13aea441d171d6d2c2c5", "ts": "2026-12-04T13:47:08+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/index_2026.csv", "ts": "2026-12-04T13:47:23+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/index_2026.csv", "bytes": 64408416, "sha256": "230455b11cd96958313f1c2dcf7d4389baef94f69365a7e637fe25d4d55f39d3", "ts": "2026-12-04T13:47:26+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/index_2025.csv", "ts": "2026-12-04T13:47:26+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/index_2025.csv", "bytes": 93053080, "sha256": "e54ba6938d98b1746f2fd464a0f77e520efd956dc3da737d73843dc0013c6770", "ts": "2026-12-04T13:47:29+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_10A.zip", "ts": "2026-12-04T13:47:34+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_10A.zip", "bytes": 258857026, "sha256": "0a847901d6b47a811bf31f2851ce8cd218d410f8bb641c00b208588a83fe6003", "ts": "2026-12-04T13:47:48+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_10A.zip", "ts": "2026-12-04T13:51:27+00:00"}
+{"source": "irs_eo_bmf", "status": "start", "url": "https://www.irs.gov/pub/irs-soi/eo1.csv", "ts": "2026-12-04T13:51:27+00:00"}
+{"source": "irs_eo_bmf", "status": "downloaded", "file": "raw-data/irs_eo_bmf/eo1.csv", "bytes": 49166596, "sha256": "5d1047c15cb6109b73ed244da97961b92a3ec122ac4419f354d248dc059df4e6", "ts": "2026-12-04T13:51:30+00:00"}
+{"source": "irs_eo_bmf", "status": "start", "url": "https://www.irs.gov/pub/irs-soi/eo2.csv", "ts": "2026-12-04T13:51:30+00:00"}
+{"source": "irs_eo_bmf", "status": "downloaded", "file": "raw-data/irs_eo_bmf/eo2.csv", "bytes": 127286751, "sha256": "46db809791e9cfe785c74fd6028ed18612f8a639edf763142c017cce3446ccfa", "ts": "2026-12-04T13:51:35+00:00"}
+{"source": "irs_eo_bmf", "status": "start", "url": "https://www.irs.gov/pub/irs-soi/eo3.csv", "ts": "2026-12-04T13:51:35+00:00"}
+{"source": "irs_eo_bmf", "status": "downloaded", "file": "raw-data/irs_eo_bmf/eo3.csv", "bytes": 167027760, "sha256": "4902eab594c4be7312192bb03ee5082580ca208bd4f6b9b5a6bcfc009c8f27f4", "ts": "2026-12-04T13:51:42+00:00"}
+{"source": "irs_eo_bmf", "status": "start", "url": "https://www.irs.gov/pub/irs-soi/eo4.csv", "ts": "2026-12-04T13:51:42+00:00"}
+{"source": "irs_eo_bmf", "status": "downloaded", "file": "raw-data/irs_eo_bmf/eo4.csv", "bytes": 886271, "sha256": "3c161b91056ea9291723aa608e40fe093a605238866e4ef8de8d6d9e26ce325c", "ts": "2026-12-04T13:51:42+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_01A.zip", "ts": "2026-12-04T13:51:42+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_01A.zip", "bytes": 103669610, "sha256": "25405e7d8c15228cea68375c5e903bf60c076ed917d9e807878ea7ce21404eb1", "ts": "2026-12-04T13:51:48+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_01A.zip", "ts": "2026-12-04T13:51:56+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_02A.zip", "ts": "2026-12-04T13:51:56+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_02A.zip", "bytes": 239929743, "sha256": "40fc5c61b6cd7ac1d55bccbca282fc5e5524757a8d6d07c5e071f6b2945643f3", "ts": "2026-12-04T13:52:10+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_02A.zip", "ts": "2026-12-04T13:52:25+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_03A.zip", "ts": "2026-12-04T13:52:25+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_03A.zip", "bytes": 222596630, "sha256": "73c8178a3417038d7bace6768f3cc2528f5ac27257a2a7802dad758d723fb4e5", "ts": "2026-12-04T13:52:37+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_03A.zip", "ts": "2026-12-04T13:52:53+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_04A.zip", "ts": "2026-12-04T13:52:53+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_04A.zip", "bytes": 338249494, "sha256": "d9a4249c9ac307fbc6030c95b5f6c837998a6db1fa06afc5381f0fbdbd177f53", "ts": "2026-12-04T13:53:15+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_04A.zip", "ts": "2026-12-04T13:53:54+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05A.zip", "ts": "2026-12-04T13:53:54+00:00"}
+{"source": "tx_tdlr_licenses", "status": "start", "url": "https://data.texas.gov/resource/7358-krk7", "expected_rows": 115446, "method": "soda_paged", "ts": "2026-12-04T13:54:01+00:00"}
+{"source": "tx_tdlr_licenses", "status": "downloaded", "rows": 115446, "expected_rows": 115446, "bytes": 27535310, "ts": "2026-12-04T13:54:06+00:00"}
+{"source": "co_business_entities", "status": "start", "url": "https://data.colorado.gov/resource/4ykn-tg5h", "expected_rows": 1076919, "method": "soda_paged", "ts": "2026-12-04T13:54:08+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05B.zip", "ts": "2026-12-04T13:54:16+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_06A.zip", "ts": "2026-12-04T13:54:35+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_06A.zip", "bytes": 246788129, "sha256": "159948d8321c4ba8065067686e23f28714fb7c39189b25a724dd6aeae904dd64", "ts": "2026-12-04T13:54:49+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_06A.zip", "ts": "2026-12-04T13:55:05+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_07A.zip", "ts": "2026-12-04T13:55:05+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_07A.zip", "bytes": 143450588, "sha256": "1bea83b935ae39be9dadda78f808776294b99435f56598ea30eb2e40ca21ffc1", "ts": "2026-12-04T13:55:12+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_07A.zip", "ts": "2026-12-04T13:55:20+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_08A.zip", "ts": "2026-12-04T13:55:20+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_08A.zip", "bytes": 262744207, "sha256": "560d2db15912ddae33cea0cd9f9ea664e756420bfaea216496562b51268ab520", "ts": "2026-12-04T13:55:41+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_08A.zip", "ts": "2026-12-04T13:55:56+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_09A.zip", "ts": "2026-12-04T13:55:56+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_09A.zip", "bytes": 256276809, "sha256": "cd775f88943057849f1a5dced0159ae97f1820974ab51bf513cd408d96fe817e", "ts": "2026-12-04T13:56:09+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_09A.zip", "ts": "2026-12-04T13:56:27+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_10A.zip", "ts": "2026-12-04T13:56:27+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_10A.zip", "bytes": 56507372, "sha256": "2f6808b1fdb66027d6ad83d877171477025c2b6aaacee364f33323bf815fc87e", "ts": "2026-12-04T13:56:31+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_10A.zip", "ts": "2026-12-04T13:56:35+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11A.zip", "ts": "2026-12-04T13:56:35+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_11A.zip", "bytes": 340137018, "sha256": "ee16c2dd268915e9c94d4b0b54977952624ace3911c6ffbf9f293a16dc1c2f8c", "ts": "2026-12-04T13:56:58+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_11A.zip", "ts": "2026-12-04T13:57:20+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip", "ts": "2026-12-04T13:57:20+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11C.zip", "ts": "2026-12-04T13:57:37+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_11C.zip", "bytes": 277886481, "sha256": "a98ee8b6a4578e2b50fb83c071cb415b68c752f45116d82ac96494a3534397fa", "ts": "2026-12-04T13:57:58+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_11C.zip", "ts": "2026-12-04T13:58:25+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip", "ts": "2026-12-04T13:58:25+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_11D.zip", "bytes": 332775121, "sha256": "a6ea2cc9e7b67a3b2465f090b8f243291bd373bd49c50b84a20e74f99d59e719", "ts": "2026-12-04T13:58:51+00:00"}
+{"source": "co_business_entities", "status": "downloaded", "rows": 1076919, "expected_rows": 1076919, "bytes": 277334234, "ts": "2026-12-04T13:58:52+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_11D.zip", "ts": "2026-12-04T13:59:15+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_12A.zip", "ts": "2026-12-04T13:59:15+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_12A.zip", "bytes": 151835020, "sha256": "2d10c80c656f6f6881bc6161bd39c16c5db58fa56fa0872a4558c0440ee91bcb", "ts": "2026-12-04T13:59:25+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_12A.zip", "ts": "2026-12-04T13:59:36+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_01A.zip", "ts": "2026-12-04T13:59:36+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_01A.zip", "bytes": 71497607, "sha256": "34284965c08341dfd36cf2cc05759a80e83ec998c64d204c219fbfd419634560", "ts": "2026-12-04T13:59:42+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_01A.zip", "ts": "2026-12-04T13:59:47+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_02A.zip", "ts": "2026-12-04T13:59:47+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_02A.zip", "bytes": 222120272, "sha256": "e6a48f7a16633722a82fda1efbf20b65ec6e7645578b5ecf8f6385d3ca423742", "ts": "2026-12-04T14:00:04+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_02A.zip", "ts": "2026-12-04T14:00:19+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_03A.zip", "ts": "2026-12-04T14:00:19+00:00"}
+{"source": "yc_oss_companies", "status": "start", "url": "https://yc-oss.github.io/api/companies/all.json", "ts": "2026-12-04T14:00:32+00:00"}
+{"source": "yc_oss_companies", "status": "downloaded", "file": "raw-data/yc_oss_companies/companies_all.json", "bytes": 11004279, "sha256": "5a1ec5fec96dfce18524ff6f2b66bbdd481dea349535a1beb05f85af8374a196", "ts": "2026-12-04T14:00:33+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_03A.zip", "bytes": 259338762, "sha256": "aa93b2973ce7dc2ac756f9a08f2eef14df2854d73dd2bcb8f31b0965b811cea8", "ts": "2026-12-04T14:00:38+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_03A.zip", "ts": "2026-12-04T14:00:57+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_04A.zip", "ts": "2026-12-04T14:00:57+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_04A.zip", "bytes": 261936622, "sha256": "dbb42e1af78f121446300dfb3c09e2544140388ace65e7fa791b4bd21c4da0b8", "ts": "2026-12-04T14:01:11+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_04A.zip", "ts": "2026-12-04T14:01:31+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05A.zip", "ts": "2026-12-04T14:01:31+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_05A.zip", "bytes": 521158638, "sha256": "1a0782742173325aecc131dc1bb399490f6958e0c71bf8dbad839f67dcded849", "ts": "2026-12-04T14:02:13+00:00"}
+{"source": "sec_submissions_bulk", "status": "start", "url": "https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip", "ts": "2026-12-04T14:02:45+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_05A.zip", "ts": "2026-12-04T14:03:23+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip", "ts": "2026-12-04T14:03:23+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_05B.zip", "bytes": 513423358, "sha256": "3a71ab814a919d6cabb75238029c0e3b9f16425e43ff1c40c4e650f658c55b34", "ts": "2026-12-04T14:04:08+00:00"}
+{"source": "sec_submissions_bulk", "status": "downloaded", "file": "raw-data/sec_submissions_bulk/submissions.zip", "bytes": 1579582423, "sha256": "d111d7c2786d971201512e3fe0831529d493a21098057fa117622765452bdf44", "ts": "2026-12-04T14:04:33+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_05B.zip", "ts": "2026-12-04T14:05:10+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_06A.zip", "ts": "2026-12-04T14:05:10+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_06A.zip", "bytes": 210803934, "sha256": "29f5883192b1c24d82d6ab5aad622166857c5ff31e724d3225f4987adff884db", "ts": "2026-12-04T14:05:24+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_06A.zip", "ts": "2026-12-04T14:05:36+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_07A.zip", "ts": "2026-12-04T14:05:36+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_07A.zip", "bytes": 189214345, "sha256": "d9c56e53b79e6ef1d27506414ad9fdfe4396dc90493005601fe9c5de140de8f7", "ts": "2026-12-04T14:05:47+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_07A.zip", "ts": "2026-12-04T14:06:00+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_08A.zip", "ts": "2026-12-04T14:06:00+00:00"}
+{"source": "wa_lni_contractors", "status": "start", "url": "https://data.wa.gov/resource/m8qx-ubtq", "expected_rows": 161533, "method": "soda_paged", "ts": "2026-12-04T14:06:12+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_08A.zip", "bytes": 314704706, "sha256": "5fffbc2f6626df0d835e7ebf8d9fbc241708368bea9c0ff0266f7fe07354a56a", "ts": "2026-12-04T14:06:18+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_08A.zip", "ts": "2026-12-04T14:06:35+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_09A.zip", "ts": "2026-12-04T14:06:35+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2026_TEOS_XML_09A.zip", "bytes": 201787829, "sha256": "c24be421610f021fcd6cda3115a672337ee8b9148f4808f4b740ceaebc6a0ecf", "ts": "2026-12-04T14:06:49+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2026_TEOS_XML_09A.zip", "ts": "2026-12-04T14:07:02+00:00"}
+{"source": "wa_lni_contractors", "status": "downloaded", "rows": 161533, "expected_rows": 161533, "bytes": 46492401, "ts": "2026-12-04T14:07:40+00:00"}
+{"source": "wa_lni_principals", "status": "start", "url": "https://data.wa.gov/resource/4xk5-x9j6", "expected_rows": 251357, "method": "soda_paged", "ts": "2026-12-04T14:07:44+00:00"}
+{"source": "wa_lni_principals", "status": "downloaded", "rows": 251357, "expected_rows": 251357, "bytes": 40311234, "ts": "2026-12-04T14:08:36+00:00"}
+{"source": "or_ccb_licenses", "status": "start", "url": "https://data.oregon.gov/resource/g77e-6bhs", "expected_rows": 56673, "method": "soda_paged", "ts": "2026-12-04T14:08:37+00:00"}
+{"source": "or_ccb_licenses", "status": "downloaded", "rows": 56673, "expected_rows": 56673, "bytes": 17071441, "ts": "2026-12-04T14:08:54+00:00"}
+{"source": "ny_dmv_facilities", "status": "start", "url": "https://data.ny.gov/resource/nhjr-rpi2", "expected_rows": 54508, "method": "soda_paged", "ts": "2026-12-04T14:08:55+00:00"}
+{"source": "ny_dmv_facilities", "status": "downloaded", "rows": 54508, "expected_rows": 54508, "bytes": 10456577, "ts": "2026-12-04T14:08:57+00:00"}
+{"source": "tx_tabc_licenses", "status": "start", "url": "https://data.texas.gov/resource/kguh-7q9z", "expected_rows": 79562, "method": "soda_paged", "ts": "2026-12-04T14:08:58+00:00"}
+{"source": "tx_tabc_licenses", "status": "downloaded", "rows": 79562, "expected_rows": 79562, "bytes": 10312860, "ts": "2026-12-04T14:09:16+00:00"}
+{"source": "tx_trec_licenses", "status": "start", "url": "https://data.texas.gov/resource/s7ft-44qi", "expected_rows": 19426, "method": "soda_paged", "ts": "2026-12-04T14:09:16+00:00"}
+{"source": "tx_trec_licenses", "status": "downloaded", "rows": 19426, "expected_rows": 19426, "bytes": 4659801, "ts": "2026-12-04T14:09:18+00:00"}
+{"source": "fl_dbpr_construction", "status": "start", "url": "https://www2.myfloridalicense.com/sto/file_download/extracts/CONSTRUCTIONLICENSE_1.csv", "ts": "2026-12-04T14:09:19+00:00"}
+{"source": "fl_dbpr_construction", "status": "downloaded", "file": "raw-data/fl_dbpr_construction/CONSTRUCTIONLICENSE_1.csv", "bytes": 47294717, "sha256": "207de699db246b0734641eedf47c9f4d5591e1e5fa9a92e8f237fb3ce57597f7", "ts": "2026-12-04T14:09:21+00:00"}
+{"source": "fl_dbpr_electrical", "status": "start", "url": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic08el.csv", "ts": "2026-12-04T14:09:21+00:00"}
+{"source": "fl_dbpr_electrical", "status": "downloaded", "file": "raw-data/fl_dbpr_electrical/lic08el.csv", "bytes": 3974923, "sha256": "e081326cd04ec71a6a9fb0f82912ed9a729780970114ca198ec07cbe36846b3c", "ts": "2026-12-04T14:09:22+00:00"}
+{"source": "happierleads_samples", "status": "downloaded", "files": 154, "purpose": "coverage evaluation only - not imported (no license covers free samples)", "ts": "2026-12-04T14:13:30+00:00"}
+{"source": "pa_dos_registered_businesses", "status": "start", "url": "https://data.pa.gov/resource/xvd7-5r2c", "expected_rows": 4221176, "method": "soda_paged", "ts": "2026-12-04T14:15:12+00:00"}
+{"source": "dc_beneficial_owners", "status": "start", "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/FeatureServer/2", "expected_rows": 495191, "method": "arcgis_paged", "ts": "2026-12-04T14:17:05+00:00"}
+{"source": "irs_eo_bmf", "status": "already_present", "file": "raw-data/irs_eo_bmf/eo1.csv", "bytes": 49166596, "ts": "2026-12-04T14:18:27+00:00"}
+{"source": "irs_eo_bmf", "status": "already_present", "file": "raw-data/irs_eo_bmf/eo2.csv", "bytes": 127286751, "ts": "2026-12-04T14:18:27+00:00"}
+{"source": "irs_eo_bmf", "status": "already_present", "file": "raw-data/irs_eo_bmf/eo3.csv", "bytes": 167027760, "ts": "2026-12-04T14:18:27+00:00"}
+{"source": "irs_eo_bmf", "status": "already_present", "file": "raw-data/irs_eo_bmf/eo4.csv", "bytes": 886271, "ts": "2026-12-04T14:18:27+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05A.zip", "ts": "2026-12-04T14:18:27+00:00"}
+{"source": "dc_beneficial_owners", "status": "downloaded", "rows": 495191, "expected_rows": 495191, "ts": "2026-12-04T14:21:22+00:00"}
+{"source": "dc_corporate_registrations", "status": "start", "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/FeatureServer/0", "expected_rows": 507772, "method": "arcgis_paged", "ts": "2026-12-04T14:21:22+00:00"}
+{"source": "irs_990_xml", "status": "failed", "http": "416", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05A.zip", "ts": "2026-12-04T14:21:42+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05B.zip", "ts": "2026-12-04T14:21:42+00:00"}
+{"source": "irs_990_xml", "status": "failed", "http": "416", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05B.zip", "ts": "2026-12-04T14:24:55+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip", "ts": "2026-12-04T14:24:55+00:00"}
+{"source": "dc_corporate_registrations", "status": "downloaded", "rows": 507772, "expected_rows": 507772, "ts": "2026-12-04T14:25:08+00:00"}
+{"source": "irs_990_xml", "status": "failed", "http": "416", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip", "ts": "2026-12-04T14:28:07+00:00"}
+{"source": "irs_eo_bmf", "status": "already_present", "file": "raw-data/irs_eo_bmf/eo1.csv", "bytes": 49166596, "ts": "2026-12-04T14:31:20+00:00"}
+{"source": "irs_eo_bmf", "status": "already_present", "file": "raw-data/irs_eo_bmf/eo2.csv", "bytes": 127286751, "ts": "2026-12-04T14:31:20+00:00"}
+{"source": "irs_eo_bmf", "status": "already_present", "file": "raw-data/irs_eo_bmf/eo3.csv", "bytes": 167027760, "ts": "2026-12-04T14:31:20+00:00"}
+{"source": "irs_eo_bmf", "status": "already_present", "file": "raw-data/irs_eo_bmf/eo4.csv", "bytes": 886271, "ts": "2026-12-04T14:31:20+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05A.zip", "ts": "2026-12-04T14:31:20+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_05A.zip", "bytes": 495924982, "sha256": "9b0b49aa8b9a68b92cf22c14fcd5239c33a585efd1e00a9407499260156e8c1e", "ts": "2026-12-04T14:31:35+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_05A.zip", "ts": "2026-12-04T14:32:40+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05B.zip", "ts": "2026-12-04T14:32:40+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_05B.zip", "bytes": 501021178, "sha256": "dd430c8e93a1415374906f8d6b5fd84538e38d9e818070dbeae32e3eed3fa58e", "ts": "2026-12-04T14:32:56+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_05B.zip", "ts": "2026-12-04T14:33:57+00:00"}
+{"source": "irs_990_xml", "status": "start", "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip", "ts": "2026-12-04T14:33:57+00:00"}
+{"source": "irs_990_xml", "status": "downloaded", "file": "raw-data/irs_990_xml/2025_TEOS_XML_11B.zip", "bytes": 494528498, "sha256": "6350c8e08bb83fbf7d0346aedac40da467bd6a8d1c2a2713ea02feca5f2bbd6f", "ts": "2026-12-04T14:34:12+00:00"}
+{"source": "pa_dos_registered_businesses", "status": "downloaded", "rows": 4221176, "expected_rows": 4221176, "bytes": 1055460832, "ts": "2026-12-04T14:34:18+00:00"}
+{"source": "irs_990_xml", "status": "extracted_and_removed", "file": "raw-data/irs_990_xml/2025_TEOS_XML_11B.zip", "ts": "2026-12-04T14:35:32+00:00"}
+{"ts": "2026-12-04T14:39:41+00:00", "event": "removed_for_rebuild", "file": "warehouse/atlas.duckdb", "reason": "derived file; disk headroom for rebuild"}
+{"ts": "2026-12-04T15:05:50.614845Z", "source": "sba_ppp_foia", "status": "compressed_in_place", "note": "13 raw CSVs gzip-compressed losslessly to free disk; sha256 of the original downloads remain in source-manifests/sba_ppp_foia.json"}

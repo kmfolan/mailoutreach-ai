@@ -56,7 +56,7 @@ def _lim(limit, cap=MAX_LIMIT):
 
 
 def _contact_filters(f):
-    w, p = ["coalesce(suppression_status,'none') <> 'suppressed'"], []
+    w, p = ["coalesce(suppression_status,'none') = 'none'"], []   # excludes suppressed and hold_legal_review
     if f.get("q"):
         w.append("(full_name ILIKE ? OR company_name ILIKE ?)"); p += [f"%{f['q']}%"] * 2
     if f.get("name"):
@@ -215,7 +215,7 @@ def verified_emails(**f):
 
 
 def detect_duplicates(first_name=None, last_name=None, company_name=None, domain=None, limit=50):
-    w, p = ["1=1"], []
+    w, p = ["coalesce(suppression_status,'none') = 'none'"], []
     if first_name:
         w.append("lower(first_name) = lower(?)"); p.append(first_name)
     if last_name:
@@ -253,7 +253,7 @@ def enrich(records):
             comp = r[0] if r else None
         m["company"] = comp
         if comp:
-            w, p = ["company_id = ?"], [comp["company_id"]]
+            w, p = ["company_id = ?", "coalesce(suppression_status,'none') = 'none'"], [comp["company_id"]]
             if rec.get("last_name"):
                 w.append("lower(last_name) = lower(?)"); p.append(rec["last_name"])
             if rec.get("first_name"):

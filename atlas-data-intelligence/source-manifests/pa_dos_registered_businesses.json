@@ -1,0 +1,13 @@
+{
+  "source": "pa_dos_registered_businesses",
+  "url": "https://data.pa.gov/resource/xvd7-5r2c",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 4221176,
+  "downloaded_rows": 4221176,
+  "complete": true,
+  "files": 17,
+  "bytes": 1055460832,
+  "sha256_concat": "04e389481c5e3bce58f12cb7b74f2f2db24141f7aa82b0efef4f4001739334dc",
+  "downloaded_at": "2026-12-04T14:34:18+00:00"
+}

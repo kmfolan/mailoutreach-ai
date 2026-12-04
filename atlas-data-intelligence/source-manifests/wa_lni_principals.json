@@ -1,0 +1,13 @@
+{
+  "source": "wa_lni_principals",
+  "url": "https://data.wa.gov/resource/4xk5-x9j6",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 251357,
+  "downloaded_rows": 251357,
+  "complete": true,
+  "files": 2,
+  "bytes": 40311234,
+  "sha256_concat": "a526ee82131a75b4d31bfbed906fa182909f9182420113dd5cccaea39b8a3b6d",
+  "downloaded_at": "2026-12-04T14:08:36+00:00"
+}

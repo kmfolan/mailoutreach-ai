@@ -34,10 +34,15 @@ print("company files:", len(company_files), "contact files:", len(contact_files)
 SRC_PRIO = {  # higher = preferred for identity/address fields
     "ct_business_master": 90, "ny_active_corps": 88, "or_active_businesses": 86, "nppes_full": 85, "sec_form_d": 84,
     "fmcsa_company_census": 80, "chicago_business_licenses": 79, "gleif_golden_copy": 78, "nyc_sbs_certified": 76,
-    "de_trade_names": 72, "sba_ppp_foia": 70, "nyc_hpd_contacts": 65, "overture_places": 60}
-WEB_PRIO = {"overture_places": 90, "nyc_sbs_certified": 80, "ct_business_master": 70, "fmcsa_company_census": 60}
+    "de_trade_names": 72, "sba_ppp_foia": 70, "nyc_hpd_contacts": 65, "overture_places": 60,
+    "sec_insider_345": 87, "pa_dos_registered_businesses": 89, "dc_corporate_registrations": 87, "co_business_entities": 86,
+    "irs_990": 83, "wa_lni_contractors": 79, "or_ccb_licenses": 78, "tx_tdlr_licenses": 77, "fl_dbpr_construction": 76,
+    "fl_dbpr_electrical": 76, "ny_dmv_facilities": 75, "tx_trec_licenses": 74, "tx_tabc_licenses": 73, "atlas_reports_existing": 55}
+WEB_PRIO = {"atlas_reports_existing": 95, "overture_places": 90, "irs_990": 85, "nyc_sbs_certified": 80, "ct_business_master": 70, "sec_insider_345": 65, "fmcsa_company_census": 60}
 BASIS_PRIO = "CASE WHEN industry_basis LIKE 'naics:%' OR industry_basis LIKE 'nppes_taxonomy:%' THEN 5 " \
-             "WHEN industry_basis LIKE 'sec_form_d%' OR industry_basis LIKE 'fmcsa%' THEN 4 " \
+             "WHEN industry_basis LIKE 'sec_form_d%' OR industry_basis LIKE 'fmcsa%' OR industry_basis LIKE 'us_sic:%' OR industry_basis LIKE 'irs_ntee:%' " \
+             "  OR industry_basis LIKE '%license%' OR industry_basis LIKE 'tdlr%' OR industry_basis LIKE 'ny_dmv%' OR industry_basis LIKE 'or_ccb%' " \
+             "  OR industry_basis LIKE 'fl_dbpr%' OR industry_basis LIKE 'trec%' OR industry_basis LIKE 'tabc%' THEN 4 " \
              "WHEN industry_basis LIKE 'overture%' THEN 3 WHEN industry_basis = 'entity_type' THEN 2 " \
              "WHEN industry_basis IS NOT NULL THEN 1 ELSE 0 END"
 prio_case = "CASE source_id " + " ".join(f"WHEN '{k}' THEN {v}" for k, v in SRC_PRIO.items()) + " ELSE 50 END"
@@ -124,7 +129,10 @@ print("master companies:", con.execute("SELECT count(*) FROM master_companies").
 con.execute(f"CREATE VIEW ct_all AS SELECT * FROM read_parquet({contact_files}, union_by_name=true)")
 con.execute("""CREATE TABLE cmap AS SELECT company_id, any_value(master_company_id) AS master_company_id FROM comp_map
                SEMI JOIN (SELECT DISTINCT company_id FROM ct_all) USING (company_id) GROUP BY company_id""")
-con.execute("""CREATE TABLE mc_small AS SELECT * FROM master_companies SEMI JOIN
+con.execute("SET preserve_insertion_order=false")
+con.execute("""CREATE TABLE mc_small AS SELECT master_company_id, company_website, company_domain, company_email, naics_code, sic_code,
+                 employee_count, estimated_revenue, year_established, number_of_locations, parent_company, industry, subindustry,
+                 industry_basis, business_telephone FROM master_companies SEMI JOIN
                (SELECT DISTINCT coalesce(m.master_company_id, c.company_id) AS master_company_id FROM ct_all c LEFT JOIN cmap m USING (company_id))
                USING (master_company_id)""")
 NONSTRUCT = "('company_name_keywords','entity_type')"
@@ -200,12 +208,15 @@ con.execute(f"""COPY (SELECT master_company_id, company_name, hq_state, hq_zip, 
                 TO '{ROOT}/duplicate-reports/company_merges.csv' (HEADER)""")
 
 # ------------------------------------------------------------- 6 persist
+# A person merged with any record from a legal-hold source inherits the hold, whichever record won the merge.
+HOLD_SOURCES = "['wa_lni_contractors', 'wa_lni_principals']"   # WA L&I: RCW 42.56.070(8) review pending
 con.execute(f"""COPY (
   SELECT f.* EXCLUDE (rid) REPLACE (
       least(100, f.confidence_score + CASE WHEN len(g.source_ids) > 1 THEN 10 ELSE 0 END) AS confidence_score,   -- corroboration bonus
       coalesce(v.status, f.email_verification_status) AS email_verification_status,
       coalesce(v.checked, f.email_verification_date) AS email_verification_date,
-      CASE WHEN {SUPP} THEN 'suppressed' ELSE coalesce(f.suppression_status, 'none') END AS suppression_status),
+      CASE WHEN {SUPP} THEN 'suppressed' WHEN list_has_any(g.source_ids, {HOLD_SOURCES}) THEN 'hold_legal_review'
+           ELSE coalesce(f.suppression_status, 'none') END AS suppression_status),
     g.sources, g.source_ids, g.n AS source_count, g.all_titles
   FROM ct_f f JOIN winners w USING (rid) JOIN contact_groups g USING (grp)
   LEFT JOIN verif v ON v.email = lower(f.business_email)

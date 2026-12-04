@@ -1,0 +1,13 @@
+{
+  "source": "tx_tdlr_licenses",
+  "url": "https://data.texas.gov/resource/7358-krk7",
+  "method": "SODA paged CSV ordered by :id",
+  "where": "license_type in ('A/C Contractor','Electrical Contractor','Electrical Sign Contractor','Appliance Installation Contractor','Elevator Contractor','Full Service Establishment','Mini Establishment','Manicurist/Esthetician Establishment','Esthetician Establishment','Manicurist Establishment','Eyelash Extension Establishment','Hair Weaving  Establishment','Mobile Establishment','Cosmetology Private School','Barber School','Professional Employer Organization','Professional Employer Organization (Limited license)','Service Company','Service Contract Provider','Used Auto Parts Recycler','Distributor/Wholesaler','Licensed Breeder','Water Well Driller/Pump Installer','Auctioneer','Elevator Responsible Party')",
+  "expected_rows": 115446,
+  "downloaded_rows": 115446,
+  "complete": true,
+  "files": 1,
+  "bytes": 27535310,
+  "sha256_concat": "3bb954982be1dd445d55e373eacfb5ea03177598864cdf9dba58f9f0565d24ad",
+  "downloaded_at": "2026-12-04T13:54:06+00:00"
+}

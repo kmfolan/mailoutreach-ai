@@ -12,7 +12,9 @@
    "contains_people": true,
    "people_fields": "Authorized Official name + title (organization NPIs)",
    "refresh": "monthly",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "ct_principals",
@@ -25,7 +27,9 @@
    "contains_people": true,
    "people_fields": "Principal name + designation (title)",
    "refresh": "daily",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "ct_business_master",
@@ -37,7 +41,9 @@
    "license": "data.ct.gov open data (public domain / CT Open Data terms of use)",
    "contains_people": false,
    "refresh": "daily",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "ny_active_corps",
@@ -50,7 +56,9 @@
    "contains_people": true,
    "people_fields": "chairman_name = chief executive officer reported on NY biennial statement (BCL 408)",
    "refresh": "daily",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "or_active_businesses",
@@ -63,7 +71,9 @@
    "contains_people": false,
    "people_fields": "Registered agents / authorized representatives only - NOT treated as owners",
    "refresh": "monthly",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "fmcsa_company_census",
@@ -76,7 +86,9 @@
    "contains_people": true,
    "people_fields": "company_officer_1/2 (no title - routed to ambiguous roles)",
    "refresh": "daily",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "sec_form_d",
@@ -89,7 +101,9 @@
    "contains_people": true,
    "people_fields": "Related persons (Executive Officer / Director / Promoter) + clarification text",
    "refresh": "quarterly",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "sec_company_tickers",
@@ -101,7 +115,9 @@
    "license": "US Government public domain",
    "contains_people": false,
    "refresh": "daily",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "gleif_golden_copy",
@@ -113,7 +129,9 @@
    "license": "CC0 1.0",
    "contains_people": false,
    "refresh": "daily",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "uk_companies_house_basic",
@@ -125,7 +143,9 @@
    "license": "Open Government Licence v3.0",
    "contains_people": false,
    "refresh": "monthly",
-   "enabled": true
+   "enabled": true,
+   "geography": "UK",
+   "cost": "free"
   },
   {
    "id": "uk_companies_house_psc",
@@ -138,7 +158,9 @@
    "contains_people": true,
    "people_fields": "Individuals holding >25% shares/votes (owners)",
    "refresh": "daily",
-   "enabled": true
+   "enabled": true,
+   "geography": "UK",
+   "cost": "free"
   },
   {
    "id": "overture_places",
@@ -150,7 +172,9 @@
    "license": "CDLA Permissive 2.0 (attribution: Overture Maps Foundation, Meta, Microsoft, Foursquare...)",
    "contains_people": false,
    "refresh": "monthly",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "sba_ppp_foia",
@@ -162,98 +186,126 @@
    "license": "US Government public domain",
    "contains_people": false,
    "refresh": "static (program closed)",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "pdl_free_company",
    "name": "People Data Labs free company dataset",
    "url": "https://www.peopledatalabs.com/data-lab/dataset/company-dataset",
    "enabled": false,
-   "reason": "Requires account signup + acceptance of PDL license terms; needs user approval. Company-only (no executives)."
+   "reason": "Requires account signup + acceptance of PDL license terms; needs user approval. Company-only (no executives).",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "happierleads",
    "name": "HappierLeads contact database",
    "url": "https://happierleads.com/buy-contact-database",
    "enabled": false,
-   "reason": "Paid product - purchase requires approval."
+   "reason": "Paid product - purchase requires approval.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "bigdatalowcost",
    "name": "BigDataLowCost",
    "url": "https://bigdatalowcost.com/",
    "enabled": false,
-   "reason": "Paid product - purchase requires approval; provenance/consent of contact data unverified."
+   "reason": "Paid product - purchase requires approval; provenance/consent of contact data unverified.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "uscompanieslist",
    "name": "USCompaniesList",
    "url": "https://www.uscompanieslist.com/",
    "enabled": false,
-   "reason": "Paid product - purchase requires approval."
+   "reason": "Paid product - purchase requires approval.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "emailproleads",
    "name": "EmailProLeads",
    "url": "https://emailproleads.com/",
    "enabled": false,
-   "reason": "Paid product - purchase requires approval; provenance/consent of contact data unverified."
+   "reason": "Paid product - purchase requires approval; provenance/consent of contact data unverified.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "smbs",
    "name": "SMBs.com",
    "url": "https://www.smbs.com/",
    "enabled": false,
-   "reason": "Paid product - purchase requires approval."
+   "reason": "Paid product - purchase requires approval.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "datacandy",
    "name": "DataCandy",
    "url": "https://datacandy.co/",
    "enabled": false,
-   "reason": "Paid product - purchase requires approval."
+   "reason": "Paid product - purchase requires approval.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "retaileads",
    "name": "RetaiLeads",
    "url": "https://retaileads.com/",
    "enabled": false,
-   "reason": "Paid product - purchase requires approval."
+   "reason": "Paid product - purchase requires approval.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "kaggle",
    "name": "Kaggle datasets",
    "url": "https://www.kaggle.com/datasets",
    "enabled": false,
-   "reason": "Downloads require Kaggle account API key; most 'company/contact' datasets are scraped with unclear commercial licensing."
+   "reason": "Downloads require Kaggle account API key; most 'company/contact' datasets are scraped with unclear commercial licensing.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "huggingface",
    "name": "Hugging Face datasets",
    "url": "https://huggingface.co/datasets",
    "enabled": false,
-   "reason": "No dataset found with clear commercial license AND named executives; LinkedIn-scrape datasets violate source ToS."
+   "reason": "No dataset found with clear commercial license AND named executives; LinkedIn-scrape datasets violate source ToS.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "sam_gov",
    "name": "SAM.gov entity extracts",
    "url": "https://sam.gov/data-services",
    "enabled": false,
-   "reason": "Public extract requires a SAM.gov account API key (free). Needs user to register and supply key."
+   "reason": "Public extract requires a SAM.gov account API key (free). Needs user to register and supply key.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "usaspending_recipients",
    "name": "USAspending recipient executive compensation",
    "url": "https://api.usaspending.gov/",
    "enabled": false,
-   "reason": "Officer names are 'highly compensated officers' without titles; deferred to phase 2."
+   "reason": "Officer names are 'highly compensated officers' without titles; deferred to phase 2.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "census_naics",
    "name": "Census NAICS reference",
    "url": "https://www.census.gov/naics/",
    "enabled": false,
-   "reason": "census.gov returns 403 to automated clients from this network; NAICS sector names embedded in code instead."
+   "reason": "census.gov returns 403 to automated clients from this network; NAICS sector names embedded in code instead.",
+   "geography": "US",
+   "cost": "see reason"
   },
   {
    "id": "chicago_business_owners",
@@ -266,7 +318,9 @@
    "contains_people": true,
    "people_fields": "Owner first/last name + owner title",
    "refresh": "daily",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "chicago_business_licenses",
@@ -278,7 +332,9 @@
    "license": "City of Chicago data portal terms of use (free reuse)",
    "contains_people": false,
    "refresh": "daily",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "nyc_sbs_certified",
@@ -291,7 +347,9 @@
    "contains_people": true,
    "people_fields": "Contact first/last name (no title)",
    "refresh": "weekly",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "nyc_hpd_contacts",
@@ -304,7 +362,9 @@
    "contains_people": true,
    "people_fields": "Head officer / officer name + title of building-owner entities",
    "refresh": "monthly",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
   },
   {
    "id": "de_trade_names",
@@ -317,7 +377,397 @@
    "contains_people": true,
    "people_fields": "Affiant name + affiant title",
    "refresh": "weekly",
-   "enabled": true
+   "enabled": true,
+   "geography": "US",
+   "cost": "free"
+  },
+  {
+   "id": "sec_insider_345",
+   "name": "SEC insider transactions data sets (Forms 3/4/5), 2022Q1-2026Q3",
+   "provider": "SEC",
+   "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/",
+   "format": "zip/tsv",
+   "geography": "US public companies",
+   "industry": "all",
+   "license": "US Government public domain (SEC fair-access policy)",
+   "contains_people": true,
+   "people_fields": "Reporting owner name, officer title, relationship",
+   "refresh": "quarterly",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "sec_issuer_profiles",
+   "name": "SEC EDGAR issuer business addresses/SIC (from bulk submissions.zip)",
+   "provider": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip",
+   "format": "zip/json",
+   "geography": "US",
+   "industry": "all",
+   "license": "US Government public domain",
+   "contains_people": false,
+   "refresh": "nightly",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "sec_submissions_bulk",
+   "name": "SEC EDGAR bulk submissions",
+   "provider": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip",
+   "format": "zip/json",
+   "geography": "US",
+   "license": "US Government public domain",
+   "contains_people": false,
+   "refresh": "nightly",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "irs_990",
+   "name": "IRS Form 990/990-EZ/990-PF e-file XML (2025-2026 TEOS) + EO BMF",
+   "provider": "Internal Revenue Service",
+   "url": "https://apps.irs.gov/pub/epostcard/990/xml/",
+   "format": "zip/xml",
+   "geography": "US",
+   "industry": "nonprofits, private schools, healthcare, associations",
+   "license": "US Government public domain",
+   "contains_people": true,
+   "people_fields": "Officers/key employees with title, hours, compensation (by tax year)",
+   "refresh": "monthly",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "irs_990_xml",
+   "name": "IRS 990 XML zips (raw)",
+   "provider": "IRS",
+   "url": "https://apps.irs.gov/pub/epostcard/990/xml/",
+   "format": "zip/xml",
+   "geography": "US",
+   "license": "US Government public domain",
+   "contains_people": true,
+   "refresh": "monthly",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "irs_eo_bmf",
+   "name": "IRS Exempt Organizations Business Master File",
+   "provider": "IRS",
+   "url": "https://www.irs.gov/pub/irs-soi/eo1.csv",
+   "format": "csv",
+   "geography": "US",
+   "license": "US Government public domain",
+   "contains_people": false,
+   "refresh": "monthly",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "tx_tdlr_licenses",
+   "name": "Texas TDLR business licenses",
+   "provider": "TDLR",
+   "url": "https://data.texas.gov/resource/7358-krk7",
+   "format": "csv/soda",
+   "geography": "TX",
+   "industry": "HVAC, electrical, salons, PEO, others",
+   "license": "Texas Open Data Portal (public information)",
+   "contains_people": true,
+   "people_fields": "A/C contractor license holder (ambiguous)",
+   "refresh": "daily",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "co_business_entities",
+   "name": "Colorado SOS business entities",
+   "provider": "Colorado SOS",
+   "url": "https://data.colorado.gov/resource/4ykn-tg5h",
+   "format": "csv/soda",
+   "geography": "CO",
+   "license": "Public domain (Colorado Information Marketplace)",
+   "contains_people": false,
+   "people_fields": "registered agent only (not imported)",
+   "refresh": "daily",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "wa_lni_contractors",
+   "name": "WA L&I contractor registrations + principals",
+   "provider": "Washington L&I",
+   "url": "https://data.wa.gov/resource/m8qx-ubtq",
+   "format": "csv/soda",
+   "geography": "WA",
+   "industry": "construction trades",
+   "license": "ODC-PDDL (public domain); RCW 42.56.070(8) commercial-list restriction",
+   "commercial_permissions": "Person records HELD (hold_legal_review) pending legal review of RCW 42.56.070(8)",
+   "contains_people": true,
+   "people_fields": "Principal names (no titles)",
+   "refresh": "daily",
+   "enabled": true,
+   "blockers": "Legal review needed before outreach use of person records",
+   "cost": "free"
+  },
+  {
+   "id": "wa_lni_principals",
+   "name": "WA L&I contractor principals (raw)",
+   "provider": "Washington L&I",
+   "url": "https://data.wa.gov/resource/4xk5-x9j6",
+   "format": "csv/soda",
+   "geography": "WA",
+   "license": "ODC-PDDL",
+   "contains_people": true,
+   "refresh": "daily",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "or_ccb_licenses",
+   "name": "Oregon CCB active contractor licenses",
+   "provider": "Oregon Construction Contractors Board",
+   "url": "https://data.oregon.gov/resource/g77e-6bhs",
+   "format": "csv/soda",
+   "geography": "OR",
+   "industry": "construction trades",
+   "license": "Public domain",
+   "contains_people": true,
+   "people_fields": "Responsible Managing Individual",
+   "refresh": "daily",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "ny_dmv_facilities",
+   "name": "NY DMV licensed facilities (dealers, repair shops, inspection)",
+   "provider": "NY DMV",
+   "url": "https://data.ny.gov/resource/nhjr-rpi2",
+   "format": "csv/soda",
+   "geography": "NY",
+   "industry": "automotive",
+   "license": "data.ny.gov terms",
+   "contains_people": true,
+   "people_fields": "Owner name",
+   "refresh": "weekly",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "tx_tabc_licenses",
+   "name": "Texas TABC alcohol permits",
+   "provider": "TABC",
+   "url": "https://data.texas.gov/resource/kguh-7q9z",
+   "format": "csv/soda",
+   "geography": "TX",
+   "industry": "restaurants, bars, retail",
+   "license": "Texas Open Data Portal",
+   "contains_people": false,
+   "refresh": "daily",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "tx_trec_licenses",
+   "name": "Texas TREC broker companies + designated brokers",
+   "provider": "TREC",
+   "url": "https://data.texas.gov/resource/s7ft-44qi",
+   "format": "csv/soda",
+   "geography": "TX",
+   "industry": "real estate",
+   "license": "Texas Open Data Portal",
+   "contains_people": true,
+   "people_fields": "Designated broker (ambiguous)",
+   "refresh": "daily",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "fl_dbpr_construction",
+   "name": "Florida DBPR CILB contractor licensees",
+   "provider": "Florida DBPR",
+   "url": "https://www2.myfloridalicense.com/sto/file_download/extracts/CONSTRUCTIONLICENSE_1.csv",
+   "format": "csv",
+   "geography": "FL",
+   "industry": "construction, HVAC, roofing, plumbing",
+   "license": "Florida public records (Ch. 119 F.S.)",
+   "contains_people": true,
+   "people_fields": "Qualifier (ambiguous)",
+   "refresh": "weekly",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "fl_dbpr_electrical",
+   "name": "Florida DBPR electrical contractors",
+   "provider": "Florida DBPR",
+   "url": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic08el.csv",
+   "format": "csv",
+   "geography": "FL",
+   "industry": "electrical contractors",
+   "license": "Florida public records (Ch. 119 F.S.)",
+   "contains_people": true,
+   "people_fields": "Qualifier (ambiguous)",
+   "refresh": "weekly",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "pa_dos_registered_businesses",
+   "name": "Pennsylvania DOS registered businesses (current) with parties",
+   "provider": "Pennsylvania Department of State",
+   "url": "https://data.pa.gov/resource/xvd7-5r2c",
+   "format": "csv/soda",
+   "geography": "PA",
+   "industry": "all",
+   "license": "Public Domain - U.S. Government Works",
+   "contains_people": true,
+   "people_fields": "Party name + role (President, CEO, Owner, Member, ...)",
+   "refresh": "monthly",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "dc_corporate_registrations",
+   "name": "DC corporate registrations + beneficial owners",
+   "provider": "DC DLCP",
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/FeatureServer/0",
+   "format": "arcgis json",
+   "geography": "DC",
+   "license": "CC BY 4.0",
+   "contains_people": true,
+   "people_fields": "Beneficial owner names (addresses not downloaded)",
+   "refresh": "daily",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "dc_beneficial_owners",
+   "name": "DC beneficial owners (raw)",
+   "provider": "DC DLCP",
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Business_Licensing_and_Grants_WebMercator/FeatureServer/2",
+   "format": "arcgis json",
+   "geography": "DC",
+   "license": "CC BY 4.0",
+   "contains_people": true,
+   "refresh": "daily",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "atlas_reports_existing",
+   "name": "Atlas Reports prospects/clients (internal, read-only extract)",
+   "provider": "Atlas (Supabase atlas-reports)",
+   "url": "supabase:atlas-reports/public.clients",
+   "format": "sql extract",
+   "geography": "US",
+   "license": "Internal",
+   "contains_people": false,
+   "refresh": "on demand",
+   "enabled": true,
+   "cost": "free"
+  },
+  {
+   "id": "happierleads_samples",
+   "name": "HappierLeads free industry sample CSVs (154)",
+   "provider": "HappierLeads",
+   "url": "https://happierleads.com/sample-csvs/<slug>_sample.csv",
+   "format": "csv",
+   "geography": "global",
+   "license": "No licence covers samples; resale/commercial rights only once purchased",
+   "cost": "$999-$4,999 for full DB (not purchased)",
+   "contains_people": true,
+   "enabled": false,
+   "reason": "Evaluation only - not imported (no licence for samples). See COMMERCIAL_SAMPLES_EVALUATION.md"
+  },
+  {
+   "id": "yc_oss_companies",
+   "name": "yc-oss/api Y Combinator companies",
+   "provider": "yc-oss (from YC Algolia index)",
+   "url": "https://yc-oss.github.io/api/companies/all.json",
+   "format": "json",
+   "geography": "global",
+   "industry": "startups",
+   "license": "No licence; YC Terms of Use forbid copying/derivative works",
+   "contains_people": false,
+   "enabled": false,
+   "reason": "Licence unclear (no repo licence; YC ToU) - downloaded, not integrated",
+   "cost": "see reason"
+  },
+  {
+   "id": "fl_sunbiz",
+   "name": "Florida Sunbiz corporate data (officers)",
+   "provider": "Florida DOS",
+   "url": "https://sftp.floridados.gov",
+   "format": "fixed-width",
+   "geography": "FL",
+   "license": "Public records",
+   "contains_people": true,
+   "enabled": false,
+   "reason": "Blocked here: dos.fl.gov behind a Cloudflare challenge; SFTP port 22 not reachable; needs a host with SFTP egress using the published shared public login",
+   "cost": "see reason"
+  },
+  {
+   "id": "il_sos_bulk",
+   "name": "Illinois SOS corporation/LLC daily files (managers/members)",
+   "provider": "Illinois SOS",
+   "url": "https://apps.ilsos.gov/data/bs/llcallmgr.zip",
+   "format": "fixed-width zip",
+   "geography": "IL",
+   "license": "Business Data Transparency Act; site terms prohibit automated queries",
+   "contains_people": true,
+   "enabled": false,
+   "reason": "Blocked: server drops automated connections and site terms prohibit automated access; download manually in a browser",
+   "cost": "see reason"
+  },
+  {
+   "id": "iowa_business_entities",
+   "name": "Iowa active business entities (dataset 554)",
+   "provider": "Iowa SOS / Iowa Data Hub",
+   "url": "https://idh-be.iowa.gov/api/v1/datasets/554/rows.csv",
+   "format": "csv",
+   "geography": "IA",
+   "license": "CC BY",
+   "contains_people": false,
+   "enabled": false,
+   "reason": "Redirects to storage.googleapis.com (not allowlisted; broad host). Companies only, no officers.",
+   "cost": "see reason"
+  },
+  {
+   "id": "va_scc_data_sales",
+   "name": "Virginia SCC business entity data sales (officer.csv)",
+   "provider": "Virginia SCC",
+   "url": "https://cis.scc.virginia.gov/DataSales/DownloadBEDataSalesFile",
+   "format": "zip/csv",
+   "geography": "VA",
+   "contains_people": true,
+   "enabled": false,
+   "reason": "Pending: redirects to an interactive consent page; not automated",
+   "cost": "see reason"
+  },
+  {
+   "id": "ca_cslb_personnel",
+   "name": "California CSLB License Master + Personnel files",
+   "provider": "CSLB",
+   "url": "https://web.cslb.ca.gov/Onlineservices/DataPortal/ContractorList",
+   "format": "csv",
+   "geography": "CA",
+   "contains_people": true,
+   "people_fields": "Personnel names + titles (owner/RMO/officer)",
+   "enabled": false,
+   "reason": "Blocked: ASP.NET postback behind F5 bot firewall ('Request Rejected'); download manually in a browser (free)",
+   "cost": "see reason"
+  },
+  {
+   "id": "paid_state_registries",
+   "name": "Paid/agreement-only state registries (GA, KY, NC, UT, WY, SD, LA, SC, WV, IN, AR, OK, MD, MN, HI, CA)",
+   "provider": "various SOS",
+   "format": "various",
+   "geography": "US states",
+   "contains_people": true,
+   "cost": "$40 - $12,500/yr",
+   "enabled": false,
+   "reason": "Paid or subscription agreement required - needs approval"
   }
  ]
 }

@@ -1,0 +1,13 @@
+{
+  "source": "wa_lni_contractors",
+  "url": "https://data.wa.gov/resource/m8qx-ubtq",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 161533,
+  "downloaded_rows": 161533,
+  "complete": true,
+  "files": 1,
+  "bytes": 46492401,
+  "sha256_concat": "50f2c1616d94f5806510fffd5d23a683bdba624b8f5f8f4249dbf38244af7b0b",
+  "downloaded_at": "2026-12-04T14:07:40+00:00"
+}

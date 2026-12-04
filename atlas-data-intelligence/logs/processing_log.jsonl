@@ -87,3 +87,68 @@
 {"ts": "2026-12-04T05:56:47+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/contacts.parquet", "rows": 2497998}
 {"ts": "2026-12-04T05:56:47+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/contacts.parquet", "rows": 2497998, "companies": 2249616}
 {"ts": "2026-12-04T06:01:16+00:00", "event": "processed", "output": "processed-data/master_contacts_all.parquet", "rows": 7601690, "company_source_rows": 28490789, "master_companies": 25105343, "companies_merged_multi_source": 2612667, "contact_source_rows": 7889043, "contact_rows_without_last_name_excluded": 0, "unique_contacts": 7601690, "duplicate_contact_records_removed": 287352, "conflicting_contact_groups": 11742, "suppressed": 0}
+{"ts": "2026-12-04T13:56:17+00:00", "event": "processed", "output": "processed-data/sec_insider_345/companies.parquet", "rows": 8852}
+{"ts": "2026-12-04T13:56:18+00:00", "event": "processed", "output": "processed-data/sec_insider_345/contacts.parquet", "rows": 52144}
+{"ts": "2026-12-04T13:56:18+00:00", "event": "processed", "output": "processed-data/sec_insider_345/contacts.parquet", "rows": 52144, "companies": 8852, "by_class": {"owner": 2, "c_suite": 41273, "founder": 61, "ambiguous": 10808}}
+{"ts": "2026-12-04T13:58:28+00:00", "event": "processed", "output": "processed-data/irs_990/companies.parquet", "rows": 1999076}
+{"ts": "2026-12-04T13:58:42+00:00", "event": "processed", "output": "processed-data/irs_990/contacts.parquet", "rows": 453511}
+{"ts": "2026-12-04T13:58:42+00:00", "event": "processed", "output": "processed-data/irs_990/contacts.parquet", "rows": 453511, "companies": 1999076, "by_class": {"c_suite": 144392, "founder": 4797, "owner": 566, "ambiguous": 303756}}
+{"ts": "2026-12-04T14:00:22+00:00", "event": "processed", "output": "processed-data/tx_tdlr_licenses/companies.parquet", "rows": 107402}
+{"ts": "2026-12-04T14:00:22+00:00", "event": "processed", "output": "processed-data/tx_tdlr_licenses/contacts.parquet", "rows": 19597}
+{"ts": "2026-12-04T14:00:22+00:00", "event": "processed", "output": "processed-data/tx_tdlr_licenses/contacts.parquet", "rows": 19597, "companies": 107402}
+{"ts": "2026-12-04T14:00:27+00:00", "event": "processed", "output": "processed-data/co_business_entities/companies.parquet", "rows": 1076919}
+{"ts": "2026-12-04T14:00:27+00:00", "event": "processed", "output": "processed-data/co_business_entities/companies.parquet", "rows": 1076919, "people_not_imported": "registered agents only"}
+{"ts": "2026-12-04T14:04:55+00:00", "event": "processed", "output": "processed-data/atlas_reports_existing/companies.parquet", "rows": 91}
+{"ts": "2026-12-04T14:04:55+00:00", "event": "processed", "output": "processed-data/atlas_reports_existing/companies.parquet", "rows": 91, "clients_suppressed": 4}
+{"ts": "2026-12-04T14:05:39+00:00", "event": "processed", "output": "processed-data/sec_insider_345/companies.parquet", "rows": 8852}
+{"ts": "2026-12-04T14:05:40+00:00", "event": "processed", "output": "processed-data/sec_insider_345/contacts.parquet", "rows": 52144}
+{"ts": "2026-12-04T14:05:40+00:00", "event": "processed", "output": "processed-data/sec_insider_345/contacts.parquet", "rows": 52144, "companies": 8852, "by_class": {"owner": 2, "ambiguous": 10808, "c_suite": 41273, "founder": 61}}
+{"ts": "2026-12-04T14:10:52+00:00", "event": "processed", "output": "processed-data/wa_lni_contractors/companies.parquet", "rows": 73585}
+{"ts": "2026-12-04T14:10:53+00:00", "event": "processed", "output": "processed-data/wa_lni_contractors/contacts.parquet", "rows": 116395}
+{"ts": "2026-12-04T14:10:53+00:00", "event": "processed", "output": "processed-data/wa_lni_contractors/contacts.parquet", "rows": 116395, "companies": 73585, "by_class": {"owner": 11923, "ambiguous": 104472}}
+{"ts": "2026-12-04T14:10:54+00:00", "event": "processed", "output": "processed-data/or_ccb_licenses/companies.parquet", "rows": 56623}
+{"ts": "2026-12-04T14:10:55+00:00", "event": "processed", "output": "processed-data/or_ccb_licenses/contacts.parquet", "rows": 50881}
+{"ts": "2026-12-04T14:10:55+00:00", "event": "processed", "output": "processed-data/or_ccb_licenses/contacts.parquet", "rows": 50881, "companies": 56623, "by_class": {"owner": 6587, "ambiguous": 44294}}
+{"ts": "2026-12-04T14:10:56+00:00", "event": "processed", "output": "processed-data/ny_dmv_facilities/companies.parquet", "rows": 23773}
+{"ts": "2026-12-04T14:10:56+00:00", "event": "processed", "output": "processed-data/ny_dmv_facilities/contacts.parquet", "rows": 18592}
+{"ts": "2026-12-04T14:10:56+00:00", "event": "processed", "output": "processed-data/ny_dmv_facilities/contacts.parquet", "rows": 18592, "companies": 23773, "by_class": {"owner": 18592}}
+{"ts": "2026-12-04T14:10:57+00:00", "event": "processed", "output": "processed-data/fl_dbpr_construction/companies.parquet", "rows": 84142}
+{"ts": "2026-12-04T14:10:59+00:00", "event": "processed", "output": "processed-data/fl_dbpr_construction/contacts.parquet", "rows": 99127}
+{"ts": "2026-12-04T14:10:59+00:00", "event": "processed", "output": "processed-data/fl_dbpr_construction/contacts.parquet", "rows": 99127, "companies": 84142, "by_class": {"ambiguous": 99127}}
+{"ts": "2026-12-04T14:10:59+00:00", "event": "processed", "output": "processed-data/fl_dbpr_electrical/companies.parquet", "rows": 16696}
+{"ts": "2026-12-04T14:10:59+00:00", "event": "processed", "output": "processed-data/fl_dbpr_electrical/contacts.parquet", "rows": 17146}
+{"ts": "2026-12-04T14:10:59+00:00", "event": "processed", "output": "processed-data/fl_dbpr_electrical/contacts.parquet", "rows": 17146, "companies": 16696, "by_class": {"ambiguous": 17146}}
+{"ts": "2026-12-04T14:10:59+00:00", "event": "processed", "output": "processed-data/tx_trec_licenses/companies.parquet", "rows": 13853}
+{"ts": "2026-12-04T14:10:59+00:00", "event": "processed", "output": "processed-data/tx_trec_licenses/contacts.parquet", "rows": 13843}
+{"ts": "2026-12-04T14:10:59+00:00", "event": "processed", "output": "processed-data/tx_trec_licenses/contacts.parquet", "rows": 13843, "companies": 13853, "by_class": {"ambiguous": 13843}}
+{"ts": "2026-12-04T14:11:00+00:00", "event": "processed", "output": "processed-data/tx_tabc_licenses/companies.parquet", "rows": 79562}
+{"ts": "2026-12-04T14:11:00+00:00", "event": "processed", "output": "processed-data/tx_tabc_licenses/companies.parquet", "rows": 79562, "people_not_imported": "owner field is the legal entity in most rows"}
+{"ts": "2026-12-04T14:11:13+00:00", "event": "processed", "output": "processed-data/ny_dmv_facilities/companies.parquet", "rows": 23773}
+{"ts": "2026-12-04T14:11:13+00:00", "event": "processed", "output": "processed-data/ny_dmv_facilities/contacts.parquet", "rows": 18592}
+{"ts": "2026-12-04T14:11:13+00:00", "event": "processed", "output": "processed-data/ny_dmv_facilities/contacts.parquet", "rows": 18592, "companies": 23773, "by_class": {"owner": 18592}}
+{"ts": "2026-12-04T14:11:22+00:00", "event": "processed", "output": "processed-data/ny_dmv_facilities/companies.parquet", "rows": 21808}
+{"ts": "2026-12-04T14:11:22+00:00", "event": "processed", "output": "processed-data/ny_dmv_facilities/contacts.parquet", "rows": 17513}
+{"ts": "2026-12-04T14:11:22+00:00", "event": "processed", "output": "processed-data/ny_dmv_facilities/contacts.parquet", "rows": 17513, "companies": 21808, "by_class": {"owner": 17513}}
+{"ts": "2026-12-04T14:31:06+00:00", "event": "processed", "output": "processed-data/dc_corporate_registrations/companies.parquet", "rows": 121361}
+{"ts": "2026-12-04T14:31:08+00:00", "event": "processed", "output": "processed-data/dc_corporate_registrations/contacts.parquet", "rows": 226621}
+{"ts": "2026-12-04T14:31:08+00:00", "event": "processed", "output": "processed-data/dc_corporate_registrations/contacts.parquet", "rows": 226621, "companies": 121361, "by_class": {"owner": 226621}}
+{"ts": "2026-12-04T14:31:37+00:00", "event": "processed", "output": "processed-data/dc_corporate_registrations/companies.parquet", "rows": 121361}
+{"ts": "2026-12-04T14:31:42+00:00", "event": "processed", "output": "processed-data/dc_corporate_registrations/contacts.parquet", "rows": 226810}
+{"ts": "2026-12-04T14:31:42+00:00", "event": "processed", "output": "processed-data/dc_corporate_registrations/contacts.parquet", "rows": 226810, "companies": 121361, "by_class": {"owner": 226810}}
+{"ts": "2026-12-04T14:34:49+00:00", "event": "processed", "output": "processed-data/pa_dos_registered_businesses/companies.parquet", "rows": 2395094}
+{"ts": "2026-12-04T14:35:10+00:00", "event": "processed", "output": "processed-data/pa_dos_registered_businesses/contacts.parquet", "rows": 1766453}
+{"ts": "2026-12-04T14:35:11+00:00", "event": "processed", "output": "processed-data/pa_dos_registered_businesses/contacts.parquet", "rows": 1766453, "companies": 2395094, "by_class": {"ambiguous": 859275, "c_suite": 850296, "founder": 2726, "owner": 54156}}
+{"ts": "2026-12-04T14:36:01+00:00", "event": "processed", "output": "processed-data/irs_990/companies.parquet", "rows": 2011657}
+{"ts": "2026-12-04T14:36:39+00:00", "event": "processed", "output": "processed-data/irs_990/contacts.parquet", "rows": 891926}
+{"ts": "2026-12-04T14:36:39+00:00", "event": "processed", "output": "processed-data/irs_990/contacts.parquet", "rows": 891926, "companies": 2011657, "by_class": {"c_suite": 291207, "founder": 9863, "owner": 1041, "ambiguous": 589815}}
+{"ts": "2026-12-04T14:37:14+00:00", "event": "processed", "output": "processed-data/sec_form_d/companies.parquet", "rows": 216664}
+{"ts": "2026-12-04T14:37:18+00:00", "event": "processed", "output": "processed-data/sec_form_d/contacts.parquet", "rows": 424580}
+{"ts": "2026-12-04T14:37:18+00:00", "event": "processed", "output": "processed-data/sec_form_d/contacts.parquet", "rows": 424580, "excluded_nonqualifying": 143815, "companies": 216664}
+{"ts": "2026-12-04T14:37:31+00:00", "event": "processed", "output": "processed-data/pa_dos_registered_businesses/companies.parquet", "rows": 2395094}
+{"ts": "2026-12-04T14:37:43+00:00", "event": "processed", "output": "processed-data/pa_dos_registered_businesses/contacts.parquet", "rows": 1766453}
+{"ts": "2026-12-04T14:37:43+00:00", "event": "processed", "output": "processed-data/pa_dos_registered_businesses/contacts.parquet", "rows": 1766453, "companies": 2395094, "by_class": {"owner": 54156, "ambiguous": 859275, "c_suite": 850296, "founder": 2726}}
+{"ts": "2026-12-04T14:37:44+00:00", "event": "processed", "output": "processed-data/sec_insider_345/companies.parquet", "rows": 8852}
+{"ts": "2026-12-04T14:37:45+00:00", "event": "processed", "output": "processed-data/sec_insider_345/contacts.parquet", "rows": 52144}
+{"ts": "2026-12-04T14:37:45+00:00", "event": "processed", "output": "processed-data/sec_insider_345/contacts.parquet", "rows": 52144, "companies": 8852, "by_class": {"owner": 2, "ambiguous": 10808, "c_suite": 41273, "founder": 61}}
+{"ts": "2026-12-04T14:52:53+00:00", "event": "processed", "output": "processed-data/master_contacts_all.parquet", "rows": 10295274, "company_source_rows": 34571829, "master_companies": 30341248, "companies_merged_multi_source": 3152366, "contact_source_rows": 11191073, "contact_rows_without_last_name_excluded": 0, "unique_contacts": 10295274, "duplicate_contact_records_removed": 895798, "conflicting_contact_groups": 30144, "suppressed": 1}
+{"ts": "2026-12-04T15:07:17.188893+00:00", "output": "processed-data/master_contacts_all.parquet", "event": "legal_hold_propagated", "records": 4050, "note": "merged person records containing a WA L&I source set to hold_legal_review (RCW 42.56.070(8)); build_master.py now does this on every build"}

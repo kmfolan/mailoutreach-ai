@@ -58,6 +58,11 @@ def fetch(source_id, url, name=None, ua=DEFAULT_UA, retries=5):
         code = r.stdout.strip()[-3:]
         if code in ("200", "206") or (r.returncode == 33):  # 33 = range not satisfiable (already complete)
             break
+        if code == "416" and part.exists():  # server refuses the resume range: complete if size matches Content-Length
+            h = subprocess.run(["curl", "-sIL", "-A", ua, url], capture_output=True, text=True).stdout.lower()
+            cl = [l.split(":", 1)[1].strip() for l in h.splitlines() if l.startswith("content-length:")]
+            if cl and cl[-1].isdigit() and int(cl[-1]) == part.stat().st_size:
+                break
         if code in ("401", "403", "404", "429"):
             log({"source": source_id, "status": "unavailable", "http": code, "url": url, "stderr": r.stderr[-300:]})
             part.unlink(missing_ok=True)
@@ -75,6 +80,10 @@ def fetch(source_id, url, name=None, ua=DEFAULT_UA, retries=5):
                 bad = z.testzip()
             if bad:
                 raise zipfile.BadZipFile(bad)
+        except NotImplementedError:  # e.g. Deflate64 (IRS TEOS zips): verify with Info-ZIP instead
+            if subprocess.run(["unzip", "-tqq", str(part)], capture_output=True).returncode != 0:
+                log({"source": source_id, "status": "corrupt_zip", "error": "unzip -t failed"})
+                return None
         except zipfile.BadZipFile as e:
             log({"source": source_id, "status": "corrupt_zip", "error": str(e)})
             return None
