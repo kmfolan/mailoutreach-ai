@@ -1,0 +1,13 @@
+{
+  "source": "ct_principals",
+  "url": "https://data.ct.gov/resource/ka36-64k6",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 1808263,
+  "downloaded_rows": 1808263,
+  "complete": true,
+  "files": 10,
+  "bytes": 496091393,
+  "sha256_concat": "4134db7f75047d9fd56e7fb3669283524c4f56c489b01272ab1edd6402a2a718",
+  "downloaded_at": "2026-12-04T04:00:43+00:00"
+}

@@ -1,0 +1,89 @@
+{"ts": "2026-12-04T03:50:32+00:00", "event": "processed", "output": "processed-data/nppes_full/companies.parquet", "rows": 1990219}
+{"ts": "2026-12-04T03:50:45+00:00", "event": "processed", "output": "processed-data/nppes_full/contacts.parquet", "rows": 3682754}
+{"ts": "2026-12-04T03:50:45+00:00", "event": "processed", "output": "processed-data/nppes_full/contacts.parquet", "rows": 3682754, "excluded_nonqualifying": 728487, "companies": 1990219}
+{"ts": "2026-12-04T03:50:56+00:00", "event": "processed", "output": "processed-data/sec_form_d/companies.parquet", "rows": 199060}
+{"ts": "2026-12-04T03:50:59+00:00", "event": "processed", "output": "processed-data/sec_form_d/contacts.parquet", "rows": 455106}
+{"ts": "2026-12-04T03:50:59+00:00", "event": "processed", "output": "processed-data/sec_form_d/contacts.parquet", "rows": 455106, "excluded_nonqualifying": 149821, "companies": 199060}
+{"ts": "2026-12-04T03:52:02+00:00", "event": "processed", "output": "processed-data/sec_form_d/companies.parquet", "rows": 199060}
+{"ts": "2026-12-04T03:52:05+00:00", "event": "processed", "output": "processed-data/sec_form_d/contacts.parquet", "rows": 394385}
+{"ts": "2026-12-04T03:52:05+00:00", "event": "processed", "output": "processed-data/sec_form_d/contacts.parquet", "rows": 394385, "excluded_nonqualifying": 136044, "companies": 199060}
+{"ts": "2026-12-04T03:52:35+00:00", "event": "processed", "output": "processed-data/nppes_full/companies.parquet", "rows": 1990219}
+{"ts": "2026-12-04T03:52:46+00:00", "event": "processed", "output": "processed-data/nppes_full/contacts.parquet", "rows": 3761851}
+{"ts": "2026-12-04T03:52:46+00:00", "event": "processed", "output": "processed-data/nppes_full/contacts.parquet", "rows": 3761851, "excluded_nonqualifying": 649390, "companies": 1990219}
+{"ts":"2026-12-04T03:55:27Z","event":"cleanup","detail":"removed extracted NPPES CSV after processing; source zip retained (sha256 in manifest)"}
+{"ts": "2026-12-04T03:57:55+00:00", "event": "processed", "output": "international-data/uk_companies.parquet", "rows": 5579936}
+{"ts": "2026-12-04T03:59:27+00:00", "event": "processed", "output": "processed-data/or_active_businesses/companies.parquet", "rows": 571342}
+{"ts": "2026-12-04T03:59:27+00:00", "event": "processed", "output": "processed-data/or_active_businesses/companies.parquet", "rows": 571342, "people_not_imported_agents_or_reps": {"AUTHORIZED REPRESENTATIVE": 93253, "MAILING ADDRESS": 268, "REGISTERED AGENT": 321865}}
+{"ts": "2026-12-04T04:02:02+00:00", "event": "processed", "output": "international-data/uk_psc_owners.parquet", "rows": 5995850}
+{"ts": "2026-12-04T04:02:02+00:00", "event": "processed", "output": "international-data/uk_psc_owners.parquet", "rows": 5995850, "psc_active_individuals": 12012711, "uk_active_companies": 5579936}
+{"ts": "2026-12-04T04:02:46+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_000.parquet", "rows": 850746, "raw_total": 5627496, "raw_us": 1186733}
+{"ts": "2026-12-04T04:03:16+00:00", "event": "processed", "output": "company-only-data/sba_ppp_companies.parquet", "rows": 4886394}
+{"ts": "2026-12-04T04:03:16+00:00", "event": "processed", "output": "company-only-data/sba_ppp_companies.parquet", "rows": 4886394, "excluded_natural_person_borrower_loans": 5211861}
+{"ts": "2026-12-04T04:03:56+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_001.parquet", "rows": 3801198, "raw_total": 5656822, "raw_us": 5351728}
+{"ts": "2026-12-04T04:04:01+00:00", "event": "processed", "output": "company-only-data/gleif_us_companies.parquet", "rows": 315832}
+{"ts": "2026-12-04T04:04:10+00:00", "event": "processed", "output": "processed-data/ct_business_master/companies.parquet", "rows": 455179}
+{"ts": "2026-12-04T04:04:19+00:00", "event": "processed", "output": "processed-data/ct_principals/contacts.parquet", "rows": 633589}
+{"ts": "2026-12-04T04:04:19+00:00", "event": "processed", "output": "processed-data/ct_principals/contacts.parquet", "rows": 633589, "companies": 455179}
+{"ts": "2026-12-04T04:04:21+00:00", "event": "processed", "output": "international-data/gleif_international_companies.parquet", "rows": 2593697}
+{"ts": "2026-12-04T04:13:08+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_002.parquet", "rows": 3680327, "raw_total": 5668486, "raw_us": 5085551}
+{"ts": "2026-12-04T05:05:34+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_003.parquet", "rows": 3562297, "raw_total": 5626089, "raw_us": 4989333}
+{"ts": "2026-12-04T05:06:13+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_004.parquet", "rows": 0, "raw_total": 5734648, "raw_us": 0}
+{"ts": "2026-12-04T05:06:42+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_005.parquet", "rows": 479585, "raw_total": 5635806, "raw_us": 682026}
+{"ts": "2026-12-04T05:07:15+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_006.parquet", "rows": 1077105, "raw_total": 5607930, "raw_us": 1510630}
+{"ts": "2026-12-04T05:07:38+00:00", "event": "processed", "output": "processed-data/de_trade_names/companies.parquet", "rows": 5739}
+{"ts": "2026-12-04T05:07:38+00:00", "event": "processed", "output": "processed-data/de_trade_names/contacts.parquet", "rows": 4317}
+{"ts": "2026-12-04T05:07:38+00:00", "event": "processed", "output": "processed-data/de_trade_names/contacts.parquet", "rows": 4317, "companies": 5739}
+{"ts": "2026-12-04T05:07:51+00:00", "event": "processed", "output": "processed-data/chicago_business_licenses/companies.parquet", "rows": 36294}
+{"ts": "2026-12-04T05:07:52+00:00", "event": "processed", "output": "processed-data/chicago_business_owners/contacts.parquet", "rows": 39900}
+{"ts": "2026-12-04T05:07:52+00:00", "event": "processed", "output": "processed-data/chicago_business_owners/contacts.parquet", "rows": 39900, "companies": 36294}
+{"ts": "2026-12-04T05:07:52+00:00", "event": "processed", "output": "processed-data/nyc_sbs_certified/companies.parquet", "rows": 11772}
+{"ts": "2026-12-04T05:07:52+00:00", "event": "processed", "output": "processed-data/nyc_sbs_certified/contacts.parquet", "rows": 11749}
+{"ts": "2026-12-04T05:07:52+00:00", "event": "processed", "output": "processed-data/nyc_sbs_certified/contacts.parquet", "rows": 11749, "companies": 11772}
+{"ts": "2026-12-04T05:07:54+00:00", "event": "processed", "output": "processed-data/nyc_hpd_contacts/companies.parquet", "rows": 72831}
+{"ts": "2026-12-04T05:07:55+00:00", "event": "processed", "output": "processed-data/nyc_hpd_contacts/contacts.parquet", "rows": 82445}
+{"ts": "2026-12-04T05:07:55+00:00", "event": "processed", "output": "processed-data/nyc_hpd_contacts/contacts.parquet", "rows": 82445, "companies": 72831}
+{"ts": "2026-12-04T05:08:27+00:00", "event": "processed", "output": "processed-data/ny_active_corps/companies.parquet", "rows": 4291176}
+{"ts": "2026-12-04T05:08:31+00:00", "event": "processed", "output": "processed-data/ny_active_corps/contacts.parquet", "rows": 462809}
+{"ts": "2026-12-04T05:08:31+00:00", "event": "processed", "output": "processed-data/ny_active_corps/contacts.parquet", "rows": 462809, "companies": 4291176}
+{"ts": "2026-12-04T05:08:50+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/companies.parquet", "rows": 2249616}
+{"ts": "2026-12-04T05:09:32+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_007.parquet", "rows": 0, "raw_total": 5626966, "raw_us": 0}
+{"ts": "2026-12-04T05:10:16+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/contacts.parquet", "rows": 2497998}
+{"ts": "2026-12-04T05:10:16+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/contacts.parquet", "rows": 2497998, "companies": 2249616}
+{"ts": "2026-12-04T05:11:08+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_008.parquet", "rows": 0, "raw_total": 5595866, "raw_us": 0}
+{"ts": "2026-12-04T05:11:09+00:00", "event": "processed", "output": "processed-data/chicago_business_licenses/companies.parquet", "rows": 36294}
+{"ts": "2026-12-04T05:11:09+00:00", "event": "processed", "output": "processed-data/chicago_business_owners/contacts.parquet", "rows": 39900}
+{"ts": "2026-12-04T05:11:09+00:00", "event": "processed", "output": "processed-data/chicago_business_owners/contacts.parquet", "rows": 39900, "companies": 36294}
+{"ts": "2026-12-04T05:11:10+00:00", "event": "processed", "output": "processed-data/de_trade_names/companies.parquet", "rows": 5739}
+{"ts": "2026-12-04T05:11:10+00:00", "event": "processed", "output": "processed-data/de_trade_names/contacts.parquet", "rows": 4317}
+{"ts": "2026-12-04T05:11:10+00:00", "event": "processed", "output": "processed-data/de_trade_names/contacts.parquet", "rows": 4317, "companies": 5739}
+{"ts": "2026-12-04T05:11:19+00:00", "event": "processed", "output": "processed-data/chicago_business_licenses/companies.parquet", "rows": 36294}
+{"ts": "2026-12-04T05:11:19+00:00", "event": "processed", "output": "processed-data/chicago_business_owners/contacts.parquet", "rows": 39900}
+{"ts": "2026-12-04T05:11:19+00:00", "event": "processed", "output": "processed-data/chicago_business_owners/contacts.parquet", "rows": 39900, "companies": 36294}
+{"ts": "2026-12-04T05:11:53+00:00", "event": "processed", "output": "processed-data/ny_active_corps/companies.parquet", "rows": 4291176}
+{"ts": "2026-12-04T05:11:56+00:00", "event": "processed", "output": "processed-data/ny_active_corps/contacts.parquet", "rows": 462809}
+{"ts": "2026-12-04T05:11:56+00:00", "event": "processed", "output": "processed-data/ny_active_corps/contacts.parquet", "rows": 462809, "companies": 4291176}
+{"ts": "2026-12-04T05:12:06+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_009.parquet", "rows": 0, "raw_total": 5602744, "raw_us": 0}
+{"ts": "2026-12-04T05:12:17+00:00", "event": "processed", "output": "processed-data/ct_business_master/companies.parquet", "rows": 455179}
+{"ts": "2026-12-04T05:12:32+00:00", "event": "processed", "output": "processed-data/ct_principals/contacts.parquet", "rows": 633589}
+{"ts": "2026-12-04T05:12:32+00:00", "event": "processed", "output": "processed-data/ct_principals/contacts.parquet", "rows": 633589, "companies": 455179}
+{"ts": "2026-12-04T05:12:49+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/companies.parquet", "rows": 2249616}
+{"ts": "2026-12-04T05:12:57+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_010.parquet", "rows": 0, "raw_total": 5584001, "raw_us": 0}
+{"ts": "2026-12-04T05:13:48+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/contacts.parquet", "rows": 2497998}
+{"ts": "2026-12-04T05:13:48+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/contacts.parquet", "rows": 2497998, "companies": 2249616}
+{"ts": "2026-12-04T05:14:00+00:00", "event": "processed", "output": "processed-data/or_active_businesses/companies.parquet", "rows": 571342}
+{"ts": "2026-12-04T05:14:00+00:00", "event": "processed", "output": "processed-data/or_active_businesses/companies.parquet", "rows": 571342, "people_not_imported_agents_or_reps": {"REGISTERED AGENT": 321865, "AUTHORIZED REPRESENTATIVE": 93253, "MAILING ADDRESS": 268}}
+{"ts": "2026-12-04T05:14:01+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_011.parquet", "rows": 0, "raw_total": 5619091, "raw_us": 0}
+{"ts": "2026-12-04T05:16:22+00:00", "event": "processed", "output": "company-only-data/sba_ppp_companies.parquet", "rows": 4886394}
+{"ts": "2026-12-04T05:16:22+00:00", "event": "processed", "output": "company-only-data/sba_ppp_companies.parquet", "rows": 4886394, "excluded_natural_person_borrower_loans": 5211861}
+{"ts": "2026-12-04T05:17:05+00:00", "event": "processed", "output": "company-only-data/gleif_us_companies.parquet", "rows": 315832}
+{"ts": "2026-12-04T05:17:15+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_012.parquet", "rows": 0, "raw_total": 5677840, "raw_us": 0}
+{"ts": "2026-12-04T05:17:24+00:00", "event": "processed", "output": "international-data/gleif_international_companies.parquet", "rows": 2593697}
+{"ts": "2026-12-04T05:20:11+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_013.parquet", "rows": 0, "raw_total": 5699143, "raw_us": 0}
+{"ts": "2026-12-04T05:22:36+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_014.parquet", "rows": 0, "raw_total": 5673908, "raw_us": 0}
+{"ts": "2026-12-04T05:24:18+00:00", "event": "processed", "output": "processed-data/overture_places/parts/part_015.parquet", "rows": 1, "raw_total": 5658912, "raw_us": 79}
+{"ts": "2026-12-04T05:45:22+00:00", "event": "processed", "output": "processed-data/master_contacts_all.parquet", "rows": 7601692, "company_source_rows": 28490789, "master_companies": 25105343, "companies_merged_multi_source": 2612667, "contact_source_rows": 7889043, "contact_rows_without_last_name_excluded": 0, "unique_contacts": 7601692, "duplicate_contact_records_removed": 287350, "conflicting_contact_groups": 11742, "suppressed": 0}
+{"ts": "2026-12-04T05:55:26+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/companies.parquet", "rows": 2249616}
+{"ts": "2026-12-04T05:55:57+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/companies.parquet", "rows": 2249616}
+{"ts": "2026-12-04T05:56:47+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/contacts.parquet", "rows": 2497998}
+{"ts": "2026-12-04T05:56:47+00:00", "event": "processed", "output": "processed-data/fmcsa_company_census/contacts.parquet", "rows": 2497998, "companies": 2249616}
+{"ts": "2026-12-04T06:01:16+00:00", "event": "processed", "output": "processed-data/master_contacts_all.parquet", "rows": 7601690, "company_source_rows": 28490789, "master_companies": 25105343, "companies_merged_multi_source": 2612667, "contact_source_rows": 7889043, "contact_rows_without_last_name_excluded": 0, "unique_contacts": 7601690, "duplicate_contact_records_removed": 287352, "conflicting_contact_groups": 11742, "suppressed": 0}

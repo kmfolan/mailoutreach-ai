@@ -1,0 +1,12 @@
+{
+  "source": "gleif_golden_copy",
+  "files": [
+    {
+      "file": "raw-data/gleif_golden_copy/20261204-0000-gleif-goldencopy-lei2-golden-copy.csv.zip",
+      "url": "https://goldencopy.gleif.org/storage/golden-copy-files/2026/12/04/1308890/20261204-0000-gleif-goldencopy-lei2-golden-copy.csv.zip",
+      "bytes": 513484465,
+      "sha256": "9dfc5f557c1025a711fefa0d7862fa4634523a476ab9743c2d0c25c95f644424",
+      "downloaded_at": "2026-12-04T03:45:04+00:00"
+    }
+  ]
+}

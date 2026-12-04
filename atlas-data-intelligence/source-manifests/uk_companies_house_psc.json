@@ -1,0 +1,236 @@
+{
+  "source": "uk_companies_house_psc",
+  "files": [
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_10of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_10of33.zip",
+      "bytes": 85840427,
+      "sha256": "86099237447ee2044b7c39d7eec30aa43f16cef4c3b819eedbc6ec68ad577436",
+      "downloaded_at": "2026-12-04T03:45:07+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_11of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_11of33.zip",
+      "bytes": 86071906,
+      "sha256": "91525207724636bbddf6a194625edf4f185b03d1d704f4526fd2c353f5653916",
+      "downloaded_at": "2026-12-04T03:45:12+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_12of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_12of33.zip",
+      "bytes": 86276085,
+      "sha256": "419d4b8c7ae4f7505f42158b9d676400e2bd0f69efb3cc387883739581e86ce7",
+      "downloaded_at": "2026-12-04T03:45:18+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_13of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_13of33.zip",
+      "bytes": 86251782,
+      "sha256": "7b059f1e5a5789ff5e6cf4f2d11272341954fcab26a283fe3d469916e5200cf8",
+      "downloaded_at": "2026-12-04T03:45:23+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_14of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_14of33.zip",
+      "bytes": 85487746,
+      "sha256": "0c76fa75d11ff82080c36205adeafe6433ccdf4826ed3350ea1a61e33eb230fb",
+      "downloaded_at": "2026-12-04T03:45:29+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_15of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_15of33.zip",
+      "bytes": 86041943,
+      "sha256": "00533b662256e191a2a3ae45169e3c0aad2e3b3d951ed558279d4f64f48ee8cb",
+      "downloaded_at": "2026-12-04T03:45:34+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_16of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_16of33.zip",
+      "bytes": 86103561,
+      "sha256": "56eb32359b549373173d6e0801ffd8f80db2ea9d5b361c09cdad9c6f9797e4e0",
+      "downloaded_at": "2026-12-04T03:45:40+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_17of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_17of33.zip",
+      "bytes": 86618798,
+      "sha256": "0772fe52ba0541a10eecebbb047ab90fcf79d4bcd6f2e12346a65256b0a3d26c",
+      "downloaded_at": "2026-12-04T03:45:46+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_18of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_18of33.zip",
+      "bytes": 85835627,
+      "sha256": "0d6c160cd22d2dc8f00ff19f4db4bcc9ea6cfd5834bdb11acd7b0c3b396e2aab",
+      "downloaded_at": "2026-12-04T03:45:51+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_19of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_19of33.zip",
+      "bytes": 86096469,
+      "sha256": "c4814bb3de6878172337218db8643d392da9fcef029b910228082149bc84b50a",
+      "downloaded_at": "2026-12-04T03:45:56+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_1of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_1of33.zip",
+      "bytes": 86629204,
+      "sha256": "220ef0dfc92d1891fa15ff8411f36d439681bd50ff8306d8f8d4d447ef24ac5e",
+      "downloaded_at": "2026-12-04T03:46:01+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_20of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_20of33.zip",
+      "bytes": 85153769,
+      "sha256": "559c599eb89914aef61284e41ab637ea809b93eee5c9d8db6b37c1a881802201",
+      "downloaded_at": "2026-12-04T03:46:07+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_21of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_21of33.zip",
+      "bytes": 85360393,
+      "sha256": "9ada937a074ad024112e857970cf5ae9b347379ea64020b4395f17690129bdbf",
+      "downloaded_at": "2026-12-04T03:46:12+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_22of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_22of33.zip",
+      "bytes": 85127151,
+      "sha256": "55fd16c9dad75fcdb713aca09852881bfeb6abac66fdc73af96fed0fb5a958e2",
+      "downloaded_at": "2026-12-04T03:46:17+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_23of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_23of33.zip",
+      "bytes": 84589529,
+      "sha256": "1ef56b27557daf840fc4bee56f05b1edec9cb4d8e3e4d3fb00a89146726fd6a9",
+      "downloaded_at": "2026-12-04T03:46:22+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_24of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_24of33.zip",
+      "bytes": 85150202,
+      "sha256": "f3e63f562932d4edb8b701fc21721b0a6e39a000124e421c4272d0a5702861dd",
+      "downloaded_at": "2026-12-04T03:46:28+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_25of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_25of33.zip",
+      "bytes": 84465297,
+      "sha256": "7dc85ced66810b048b3bedfed7412c9ee7818b56c27274d46afb73766d321a13",
+      "downloaded_at": "2026-12-04T03:46:33+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_26of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_26of33.zip",
+      "bytes": 84150740,
+      "sha256": "1f00b29c2e51ceda8505dace5b1f2bbeeadb21c45fce96b5a0e898c531760117",
+      "downloaded_at": "2026-12-04T03:46:39+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_27of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_27of33.zip",
+      "bytes": 84343170,
+      "sha256": "8a523b3bcaf3f46d7166bbc0e35dd87a5f3cd36e5e7be796817ed8f433abaf12",
+      "downloaded_at": "2026-12-04T03:46:44+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_28of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_28of33.zip",
+      "bytes": 84180853,
+      "sha256": "1336fec9d2b4568f600d0f5eea011b43bf74c7d315e2c208bd79d5370a979879",
+      "downloaded_at": "2026-12-04T03:46:49+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_29of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_29of33.zip",
+      "bytes": 85717619,
+      "sha256": "1688cfabb411a0e3f7f9853605f92c49a674ee2777cc4bc2b7dc6b11afd551cd",
+      "downloaded_at": "2026-12-04T03:46:55+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_2of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_2of33.zip",
+      "bytes": 85737577,
+      "sha256": "a66e11e0ed4d4da7a78f992e12a908cd0b8d35f46ada9d413b66f2c5eb7f437e",
+      "downloaded_at": "2026-12-04T03:47:00+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_30of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_30of33.zip",
+      "bytes": 86096027,
+      "sha256": "4bcc78af109e972c91cff798fd9aee751632b780d632ca7f3eeec4999941e94f",
+      "downloaded_at": "2026-12-04T03:47:05+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_31of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_31of33.zip",
+      "bytes": 62632416,
+      "sha256": "62e30d8e81e12c9be19b423d5b675b646e537eb34f14b1fc304939325bcc65d0",
+      "downloaded_at": "2026-12-04T03:47:09+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_32of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_32of33.zip",
+      "bytes": 33121506,
+      "sha256": "d880cf7bb6112372d63f0a8c405a326f18b8d5c6ebacdb946caddd80eac864b8",
+      "downloaded_at": "2026-12-04T03:47:12+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_33of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_33of33.zip",
+      "bytes": 14340250,
+      "sha256": "bf77616961dd0dcf00d91cc5ff03a0cdd6c72b5f3157b9744894c45e70982794",
+      "downloaded_at": "2026-12-04T03:47:13+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_3of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_3of33.zip",
+      "bytes": 86195452,
+      "sha256": "05deb8b77f3ad846aec0c774a2336990fec7a5f6be9eb369e7c799f458630d34",
+      "downloaded_at": "2026-12-04T03:47:19+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_4of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_4of33.zip",
+      "bytes": 85818145,
+      "sha256": "2c01377f43f371cb2c0c86a83d013eb1d61cf2a364d16e35be8d5039db5a5760",
+      "downloaded_at": "2026-12-04T03:47:24+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_5of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_5of33.zip",
+      "bytes": 85241136,
+      "sha256": "7c7f36a4d54bb7a8c287292c94a7189b259faaf2d9330b923cfaa71a80bb7668",
+      "downloaded_at": "2026-12-04T03:47:29+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_6of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_6of33.zip",
+      "bytes": 85202846,
+      "sha256": "59d7d6decea4db4ed18299c9bfbb71d57ed1339a65f8973c91424cf246d7efec",
+      "downloaded_at": "2026-12-04T03:47:34+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_7of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_7of33.zip",
+      "bytes": 85625556,
+      "sha256": "d5a02ef9a09cc2e3d48e15ccd6bf8b205e27912113b898c501f43e9fda1effb3",
+      "downloaded_at": "2026-12-04T03:47:39+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_8of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_8of33.zip",
+      "bytes": 85878667,
+      "sha256": "e7b5c32fe2ff353fd7c1e2f87f04bad5e04124e111e25ee9531e94e4557f8123",
+      "downloaded_at": "2026-12-04T03:47:45+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_psc/psc-snapshot-2026-12-03_9of33.zip",
+      "url": "https://download.companieshouse.gov.uk/psc-snapshot-2026-12-03_9of33.zip",
+      "bytes": 85450960,
+      "sha256": "55386931d37eadbc689f63739cb234a7b01000e6ff560d1b252efdc8c3c8c1fe",
+      "downloaded_at": "2026-12-04T03:47:50+00:00"
+    }
+  ]
+}

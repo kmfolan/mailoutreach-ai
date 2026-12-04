@@ -1,0 +1,16 @@
+release/2026-11-18.0/theme=places/type=place/part-00000-047b6c4a-e1ce-54ab-895f-b2ed88289785-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00001-43e455e5-5fd3-50ee-8b56-2de40da4223e-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00002-5783d80c-d44a-5845-9057-3a39013540b0-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00003-819c3e38-54b8-53cb-b676-a831881a66e9-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00004-cd979973-cf92-5383-bf70-42e3e01e8386-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00005-e25dbd2b-28db-5594-82f8-cca5c9f74641-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00006-3cb3a8eb-4879-578b-acd8-c6daeb22f062-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00007-fa22485f-2128-52ce-bbc1-4c0106410c3c-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00008-3972a0db-2f93-5266-8a35-71ba7252d5e3-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00009-aeaae0a1-8377-5edc-acf8-99bee1862774-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00010-0439ea08-9f2d-5b61-ae2f-e0f8412fb14d-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00011-a367499a-1f46-52c6-bdd1-3e821151632b-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00012-70fa83f2-eb35-577f-aac3-b8fa98a46297-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00013-cd15f818-fe8e-59f7-97e0-52b5e8f6d887-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00014-7dfad6f5-bf36-5e3f-b949-220c653f97d4-c000.zstd.parquet
+release/2026-11-18.0/theme=places/type=place/part-00015-39b8878f-42bd-52b0-9ed0-a63bccd882b7-c000.zstd.parquet

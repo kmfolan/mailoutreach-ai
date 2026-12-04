@@ -1,0 +1,12 @@
+{
+  "source": "sec_company_tickers",
+  "files": [
+    {
+      "file": "raw-data/sec_company_tickers/company_tickers_exchange.json",
+      "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "bytes": 519514,
+      "sha256": "d5bd684c242fa1934eb130e62a18f82082ea9ff417269a4447e46c57a38903aa",
+      "downloaded_at": "2026-12-04T03:43:21+00:00"
+    }
+  ]
+}

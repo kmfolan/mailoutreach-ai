@@ -1,0 +1,11 @@
+{
+  "company_source_rows": 28490789,
+  "master_companies": 25105343,
+  "companies_merged_multi_source": 2612667,
+  "contact_source_rows": 7889043,
+  "contact_rows_without_last_name_excluded": 0,
+  "unique_contacts": 7601690,
+  "duplicate_contact_records_removed": 287352,
+  "conflicting_contact_groups": 11742,
+  "suppressed": 0
+}

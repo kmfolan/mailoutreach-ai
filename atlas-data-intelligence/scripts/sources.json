@@ -1,0 +1,323 @@
+{
+ "_comment": "Atlas Data Intelligence source registry. Every entry must be free, publicly downloadable and licensed for reuse. 'enabled': false entries are documented but not fetched (blocked, paid, or require login/approval).",
+ "sources": [
+  {
+   "id": "nppes_full",
+   "name": "CMS NPPES NPI Full Replacement Monthly File",
+   "provider": "Centers for Medicare & Medicaid Services",
+   "url": "https://download.cms.gov/nppes/NPPES_Data_Dissemination_November_2026_V2.zip",
+   "landing_page": "https://download.cms.gov/nppes/NPI_Files.html",
+   "format": "zip/csv",
+   "license": "US Government public data (FOIA-disclosable under 45 CFR 162.410); no restriction on reuse. Not to be used to misrepresent CMS endorsement.",
+   "contains_people": true,
+   "people_fields": "Authorized Official name + title (organization NPIs)",
+   "refresh": "monthly",
+   "enabled": true
+  },
+  {
+   "id": "ct_principals",
+   "name": "Connecticut Business Registry - Principals",
+   "provider": "CT Secretary of the State via data.ct.gov",
+   "url": "https://data.ct.gov/api/views/ka36-64k6/rows.csv?accessType=DOWNLOAD",
+   "landing_page": "https://data.ct.gov/d/ka36-64k6",
+   "format": "csv",
+   "license": "data.ct.gov open data (public domain / CT Open Data terms of use)",
+   "contains_people": true,
+   "people_fields": "Principal name + designation (title)",
+   "refresh": "daily",
+   "enabled": true
+  },
+  {
+   "id": "ct_business_master",
+   "name": "Connecticut Business Registry - Business Master",
+   "provider": "CT Secretary of the State via data.ct.gov",
+   "url": "https://data.ct.gov/api/views/n7gp-d28j/rows.csv?accessType=DOWNLOAD",
+   "landing_page": "https://data.ct.gov/d/n7gp-d28j",
+   "format": "csv",
+   "license": "data.ct.gov open data (public domain / CT Open Data terms of use)",
+   "contains_people": false,
+   "refresh": "daily",
+   "enabled": true
+  },
+  {
+   "id": "ny_active_corps",
+   "name": "New York Active Corporations: Beginning 1800",
+   "provider": "NY Department of State via data.ny.gov",
+   "url": "https://data.ny.gov/api/views/n9v6-gdp6/rows.csv?accessType=DOWNLOAD",
+   "landing_page": "https://data.ny.gov/d/n9v6-gdp6",
+   "format": "csv",
+   "license": "data.ny.gov open data terms (free reuse, attribution requested)",
+   "contains_people": true,
+   "people_fields": "chairman_name = chief executive officer reported on NY biennial statement (BCL 408)",
+   "refresh": "daily",
+   "enabled": true
+  },
+  {
+   "id": "or_active_businesses",
+   "name": "Oregon Active Businesses - ALL",
+   "provider": "Oregon Secretary of State via data.oregon.gov",
+   "url": "https://data.oregon.gov/api/views/tckn-sxa6/rows.csv?accessType=DOWNLOAD",
+   "landing_page": "https://data.oregon.gov/d/tckn-sxa6",
+   "format": "csv",
+   "license": "data.oregon.gov open data (public domain)",
+   "contains_people": false,
+   "people_fields": "Registered agents / authorized representatives only - NOT treated as owners",
+   "refresh": "monthly",
+   "enabled": true
+  },
+  {
+   "id": "fmcsa_company_census",
+   "name": "FMCSA Company Census File (MCMIS)",
+   "provider": "US DOT FMCSA via data.transportation.gov",
+   "url": "https://data.transportation.gov/api/views/az4n-8mr2/rows.csv?accessType=DOWNLOAD",
+   "landing_page": "https://data.transportation.gov/d/az4n-8mr2",
+   "format": "csv",
+   "license": "US Government public domain",
+   "contains_people": true,
+   "people_fields": "company_officer_1/2 (no title - routed to ambiguous roles)",
+   "refresh": "daily",
+   "enabled": true
+  },
+  {
+   "id": "sec_form_d",
+   "name": "SEC Form D Data Sets (quarterly)",
+   "provider": "US Securities and Exchange Commission",
+   "url_template": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/{q}_d.zip",
+   "landing_page": "https://www.sec.gov/data-research/sec-markets-data/form-d-data-sets",
+   "format": "zip/tsv",
+   "license": "US Government public domain; SEC fair-access policy (declared User-Agent, <=10 req/s)",
+   "contains_people": true,
+   "people_fields": "Related persons (Executive Officer / Director / Promoter) + clarification text",
+   "refresh": "quarterly",
+   "enabled": true
+  },
+  {
+   "id": "sec_company_tickers",
+   "name": "SEC company tickers / CIK map",
+   "provider": "US Securities and Exchange Commission",
+   "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+   "landing_page": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+   "format": "json",
+   "license": "US Government public domain",
+   "contains_people": false,
+   "refresh": "daily",
+   "enabled": true
+  },
+  {
+   "id": "gleif_golden_copy",
+   "name": "GLEIF LEI Level 1 Golden Copy",
+   "provider": "Global Legal Entity Identifier Foundation",
+   "url": "dynamic: https://goldencopy.gleif.org/api/v2/golden-copies/publishes/latest -> lei2.full_file.csv.url",
+   "landing_page": "https://www.gleif.org/en/lei-data/gleif-golden-copy",
+   "format": "zip/csv",
+   "license": "CC0 1.0",
+   "contains_people": false,
+   "refresh": "daily",
+   "enabled": true
+  },
+  {
+   "id": "uk_companies_house_basic",
+   "name": "UK Companies House - Free Company Data Product (basic company data)",
+   "provider": "Companies House",
+   "url": "https://download.companieshouse.gov.uk/en_output.html",
+   "landing_page": "https://download.companieshouse.gov.uk/en_output.html",
+   "format": "zip/csv (monthly, 7 parts)",
+   "license": "Open Government Licence v3.0",
+   "contains_people": false,
+   "refresh": "monthly",
+   "enabled": true
+  },
+  {
+   "id": "uk_companies_house_psc",
+   "name": "UK Companies House - People with Significant Control snapshot",
+   "provider": "Companies House",
+   "url": "dynamic: https://download.companieshouse.gov.uk/en_pscdata.html",
+   "landing_page": "https://download.companieshouse.gov.uk/en_pscdata.html",
+   "format": "zip/jsonl",
+   "license": "Open Government Licence v3.0",
+   "contains_people": true,
+   "people_fields": "Individuals holding >25% shares/votes (owners)",
+   "refresh": "daily",
+   "enabled": true
+  },
+  {
+   "id": "overture_places",
+   "name": "Overture Maps Places",
+   "provider": "Overture Maps Foundation",
+   "url": "s3://overturemaps-us-west-2/release/<latest>/theme=places/type=place/",
+   "landing_page": "https://docs.overturemaps.org/guides/places/",
+   "format": "parquet",
+   "license": "CDLA Permissive 2.0 (attribution: Overture Maps Foundation, Meta, Microsoft, Foursquare...)",
+   "contains_people": false,
+   "refresh": "monthly",
+   "enabled": true
+  },
+  {
+   "id": "sba_ppp_foia",
+   "name": "SBA Paycheck Protection Program FOIA loan data",
+   "provider": "US Small Business Administration via data.sba.gov",
+   "url": "dynamic: https://data.sba.gov/dataset/ppp-foia",
+   "landing_page": "https://data.sba.gov/dataset/ppp-foia",
+   "format": "csv",
+   "license": "US Government public domain",
+   "contains_people": false,
+   "refresh": "static (program closed)",
+   "enabled": true
+  },
+  {
+   "id": "pdl_free_company",
+   "name": "People Data Labs free company dataset",
+   "url": "https://www.peopledatalabs.com/data-lab/dataset/company-dataset",
+   "enabled": false,
+   "reason": "Requires account signup + acceptance of PDL license terms; needs user approval. Company-only (no executives)."
+  },
+  {
+   "id": "happierleads",
+   "name": "HappierLeads contact database",
+   "url": "https://happierleads.com/buy-contact-database",
+   "enabled": false,
+   "reason": "Paid product - purchase requires approval."
+  },
+  {
+   "id": "bigdatalowcost",
+   "name": "BigDataLowCost",
+   "url": "https://bigdatalowcost.com/",
+   "enabled": false,
+   "reason": "Paid product - purchase requires approval; provenance/consent of contact data unverified."
+  },
+  {
+   "id": "uscompanieslist",
+   "name": "USCompaniesList",
+   "url": "https://www.uscompanieslist.com/",
+   "enabled": false,
+   "reason": "Paid product - purchase requires approval."
+  },
+  {
+   "id": "emailproleads",
+   "name": "EmailProLeads",
+   "url": "https://emailproleads.com/",
+   "enabled": false,
+   "reason": "Paid product - purchase requires approval; provenance/consent of contact data unverified."
+  },
+  {
+   "id": "smbs",
+   "name": "SMBs.com",
+   "url": "https://www.smbs.com/",
+   "enabled": false,
+   "reason": "Paid product - purchase requires approval."
+  },
+  {
+   "id": "datacandy",
+   "name": "DataCandy",
+   "url": "https://datacandy.co/",
+   "enabled": false,
+   "reason": "Paid product - purchase requires approval."
+  },
+  {
+   "id": "retaileads",
+   "name": "RetaiLeads",
+   "url": "https://retaileads.com/",
+   "enabled": false,
+   "reason": "Paid product - purchase requires approval."
+  },
+  {
+   "id": "kaggle",
+   "name": "Kaggle datasets",
+   "url": "https://www.kaggle.com/datasets",
+   "enabled": false,
+   "reason": "Downloads require Kaggle account API key; most 'company/contact' datasets are scraped with unclear commercial licensing."
+  },
+  {
+   "id": "huggingface",
+   "name": "Hugging Face datasets",
+   "url": "https://huggingface.co/datasets",
+   "enabled": false,
+   "reason": "No dataset found with clear commercial license AND named executives; LinkedIn-scrape datasets violate source ToS."
+  },
+  {
+   "id": "sam_gov",
+   "name": "SAM.gov entity extracts",
+   "url": "https://sam.gov/data-services",
+   "enabled": false,
+   "reason": "Public extract requires a SAM.gov account API key (free). Needs user to register and supply key."
+  },
+  {
+   "id": "usaspending_recipients",
+   "name": "USAspending recipient executive compensation",
+   "url": "https://api.usaspending.gov/",
+   "enabled": false,
+   "reason": "Officer names are 'highly compensated officers' without titles; deferred to phase 2."
+  },
+  {
+   "id": "census_naics",
+   "name": "Census NAICS reference",
+   "url": "https://www.census.gov/naics/",
+   "enabled": false,
+   "reason": "census.gov returns 403 to automated clients from this network; NAICS sector names embedded in code instead."
+  },
+  {
+   "id": "chicago_business_owners",
+   "name": "City of Chicago - Business Owners",
+   "provider": "City of Chicago Dept. of Business Affairs & Consumer Protection",
+   "url": "https://data.cityofchicago.org/resource/ezma-pppn",
+   "landing_page": "https://data.cityofchicago.org/d/ezma-pppn",
+   "format": "csv (SODA paged)",
+   "license": "City of Chicago data portal terms of use (free reuse)",
+   "contains_people": true,
+   "people_fields": "Owner first/last name + owner title",
+   "refresh": "daily",
+   "enabled": true
+  },
+  {
+   "id": "chicago_business_licenses",
+   "name": "City of Chicago - Business Licenses (active, status AAI)",
+   "provider": "City of Chicago Dept. of Business Affairs & Consumer Protection",
+   "url": "https://data.cityofchicago.org/resource/uupf-x98q",
+   "landing_page": "https://data.cityofchicago.org/d/uupf-x98q",
+   "format": "csv (SODA paged)",
+   "license": "City of Chicago data portal terms of use (free reuse)",
+   "contains_people": false,
+   "refresh": "daily",
+   "enabled": true
+  },
+  {
+   "id": "nyc_sbs_certified",
+   "name": "NYC SBS Certified Business List (M/WBE, EBE, LBE)",
+   "provider": "NYC Dept. of Small Business Services",
+   "url": "https://data.cityofnewyork.us/resource/ci93-uc8s",
+   "landing_page": "https://data.cityofnewyork.us/d/ci93-uc8s",
+   "format": "csv (SODA paged)",
+   "license": "NYC Open Data terms of use (free reuse)",
+   "contains_people": true,
+   "people_fields": "Contact first/last name (no title)",
+   "refresh": "weekly",
+   "enabled": true
+  },
+  {
+   "id": "nyc_hpd_contacts",
+   "name": "NYC HPD Multiple Dwelling Registration Contacts",
+   "provider": "NYC Dept. of Housing Preservation & Development",
+   "url": "https://data.cityofnewyork.us/resource/feu5-w2e2",
+   "landing_page": "https://data.cityofnewyork.us/d/feu5-w2e2",
+   "format": "csv (SODA paged)",
+   "license": "NYC Open Data terms of use (free reuse)",
+   "contains_people": true,
+   "people_fields": "Head officer / officer name + title of building-owner entities",
+   "refresh": "monthly",
+   "enabled": true
+  },
+  {
+   "id": "de_trade_names",
+   "name": "Delaware Trade Names",
+   "provider": "Delaware Division of Revenue via data.delaware.gov",
+   "url": "https://data.delaware.gov/resource/i7m4-42sn",
+   "landing_page": "https://data.delaware.gov/d/i7m4-42sn",
+   "format": "csv (SODA paged)",
+   "license": "Delaware Open Data terms (free reuse)",
+   "contains_people": true,
+   "people_fields": "Affiant name + affiant title",
+   "refresh": "weekly",
+   "enabled": true
+  }
+ ]
+}

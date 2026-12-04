@@ -1,0 +1,124 @@
+{
+  "source": "overture_places",
+  "files": [
+    {
+      "file": "raw-data/overture_places/part_000.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00000-047b6c4a-e1ce-54ab-895f-b2ed88289785-c000.zstd.parquet",
+      "bytes": 743049502,
+      "sha256": "40fa621928e61dcd84c5b56a8553d0c28ff0c2d523863b9305944484352e6fe0",
+      "downloaded_at": "2026-12-04T04:02:40+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_001.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00001-43e455e5-5fd3-50ee-8b56-2de40da4223e-c000.zstd.parquet",
+      "bytes": 823024945,
+      "sha256": "0679fbe44ee8642000a73ead77d196945f17b3d12a44a5bc17bd5db95b746fc3",
+      "downloaded_at": "2026-12-04T04:03:39+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_002.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00002-5783d80c-d44a-5845-9057-3a39013540b0-c000.zstd.parquet",
+      "bytes": 836166912,
+      "sha256": "be8157302e8d94b648f884ae65b10f6073960b439dd0aceda2e145c75bfe5441",
+      "downloaded_at": "2026-12-04T04:12:56+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_003.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00003-819c3e38-54b8-53cb-b676-a831881a66e9-c000.zstd.parquet",
+      "bytes": 191833316,
+      "sha256": "d6bed27f17b6d356a59f31d07c3940b3c89494658844733b026e7fcfc33ae225",
+      "downloaded_at": "2026-12-04T04:13:19+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_003.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00003-819c3e38-54b8-53cb-b676-a831881a66e9-c000.zstd.parquet",
+      "bytes": 833178434,
+      "sha256": "4c2aac24f6a7c78c4cc451eca4f09b910f68d594789f48ae9f2b0c104d678afc",
+      "downloaded_at": "2026-12-04T05:05:22+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_004.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00004-cd979973-cf92-5383-bf70-42e3e01e8386-c000.zstd.parquet",
+      "bytes": 750222470,
+      "sha256": "03d42c60c08cc3593a105b8fdfc48da76a63d433cd5484caad18f53a5b874de3",
+      "downloaded_at": "2026-12-04T05:06:11+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_005.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00005-e25dbd2b-28db-5594-82f8-cca5c9f74641-c000.zstd.parquet",
+      "bytes": 738094350,
+      "sha256": "20d13dd04387e6cd7814cc57936ebba6225fa601acbf793f877ae9a92ab05e08",
+      "downloaded_at": "2026-12-04T05:06:40+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_006.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00006-3cb3a8eb-4879-578b-acd8-c6daeb22f062-c000.zstd.parquet",
+      "bytes": 771529616,
+      "sha256": "654ba1160d760b0f09f4eacbd766ad6d36769872679b0699869377b81e161406",
+      "downloaded_at": "2026-12-04T05:07:10+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_007.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00007-fa22485f-2128-52ce-bbc1-4c0106410c3c-c000.zstd.parquet",
+      "bytes": 721944932,
+      "sha256": "eba63e26a6b9a87fc8c1c1889c37a3651e7dd038685c1dcc55cff89728e50d5c",
+      "downloaded_at": "2026-12-04T05:09:30+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_008.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00008-3972a0db-2f93-5266-8a35-71ba7252d5e3-c000.zstd.parquet",
+      "bytes": 725737001,
+      "sha256": "487c26db208eceaaad3c598a33397947c72908da965a34c2440b17433fec11c9",
+      "downloaded_at": "2026-12-04T05:11:07+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_009.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00009-aeaae0a1-8377-5edc-acf8-99bee1862774-c000.zstd.parquet",
+      "bytes": 712602894,
+      "sha256": "b16dad9f4e9c173c812fc30340229decf5ccfd05e349a8f4a85362a87ed86c75",
+      "downloaded_at": "2026-12-04T05:12:05+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_010.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00010-0439ea08-9f2d-5b61-ae2f-e0f8412fb14d-c000.zstd.parquet",
+      "bytes": 720996856,
+      "sha256": "2e5ae5ac4854ebc5a28d662ab77143be785229229f53bc1ca209f242b78e77f9",
+      "downloaded_at": "2026-12-04T05:12:55+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_011.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00011-a367499a-1f46-52c6-bdd1-3e821151632b-c000.zstd.parquet",
+      "bytes": 715502862,
+      "sha256": "e95fb98a47038401121e41ef36cbc96cfed4b3b33d7a8f2cea5bab0558896622",
+      "downloaded_at": "2026-12-04T05:14:00+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_012.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00012-70fa83f2-eb35-577f-aac3-b8fa98a46297-c000.zstd.parquet",
+      "bytes": 732082173,
+      "sha256": "8a7fe01f746b4d7aa0d0d44e1b161905e20f14da17fe7f071e34989a88a63c2d",
+      "downloaded_at": "2026-12-04T05:17:13+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_013.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00013-cd15f818-fe8e-59f7-97e0-52b5e8f6d887-c000.zstd.parquet",
+      "bytes": 729011761,
+      "sha256": "d6aa993930798f3a3829c7a6eb6e69af2655b58318e222c74fd9f37722b545a2",
+      "downloaded_at": "2026-12-04T05:20:10+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_014.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00014-7dfad6f5-bf36-5e3f-b949-220c653f97d4-c000.zstd.parquet",
+      "bytes": 747530276,
+      "sha256": "3a42d99c4f3f261f8374bc6d7dcb8e901da34c3b397afc504eb7d9bf8abcf6ba",
+      "downloaded_at": "2026-12-04T05:22:35+00:00"
+    },
+    {
+      "file": "raw-data/overture_places/part_015.parquet",
+      "url": "https://overturemaps-us-west-2.s3.amazonaws.com/release/2026-11-18.0/theme=places/type=place/part-00015-39b8878f-42bd-52b0-9ed0-a63bccd882b7-c000.zstd.parquet",
+      "bytes": 744958748,
+      "sha256": "896239207ba8b06c94894e47b88c0b81caba8d7bd247189c81fcc25823b1494d",
+      "downloaded_at": "2026-12-04T05:24:17+00:00"
+    }
+  ]
+}

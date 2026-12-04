@@ -1,0 +1,2 @@
+type,value,reason,added_at
+# type = email | domain | contact_id   (one row per opt-out; lines starting with # are ignored when copied to suppression_list.csv)

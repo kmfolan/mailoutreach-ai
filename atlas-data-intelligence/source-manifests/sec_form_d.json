@@ -1,0 +1,180 @@
+{
+  "source": "sec_form_d",
+  "files": [
+    {
+      "file": "raw-data/sec_form_d/2026q1_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2026q1_d.zip",
+      "bytes": 3648126,
+      "sha256": "3d2fb8915fd6c22747b7935f05d1cc66523d2bc1134896d1f03c6f1c16fad9d8",
+      "downloaded_at": "2026-12-04T03:43:26+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2025q4_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q4_d.zip",
+      "bytes": 3490382,
+      "sha256": "74cd9fc70ef008e5cbd27ffa7fab7c715947d8a712d3a28dcda98790248a0f29",
+      "downloaded_at": "2026-12-04T03:43:28+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2025q3_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q3_d.zip",
+      "bytes": 3358303,
+      "sha256": "18c57a72d6d19b65b51ad55a43c18bfd78aadf88643437fcfca2a279a9f0a26b",
+      "downloaded_at": "2026-12-04T03:43:29+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2025q2_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q2_d.zip",
+      "bytes": 3171828,
+      "sha256": "ea133398badf32d0abf6ecc92bdcd7db4c6daafd901f007b380dc5fccee64ff2",
+      "downloaded_at": "2026-12-04T03:43:31+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2025q1_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q1_d.zip",
+      "bytes": 3519235,
+      "sha256": "d98c166e1b7995a2daf0632028825cd3217186299912ae4cdee0e1e3dd7c281c",
+      "downloaded_at": "2026-12-04T03:43:32+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2024q4_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q4_d.zip",
+      "bytes": 3278867,
+      "sha256": "931e1ec5f8777d4d276690de3b8b688cfc72c852bea3c6f06d8ddae0b8080696",
+      "downloaded_at": "2026-12-04T03:43:34+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2024q3_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q3_d.zip",
+      "bytes": 3149649,
+      "sha256": "40d78ab710a12ca8c180855e69ca3d19fd4162e05d8f0dcab25d140ec035ac06",
+      "downloaded_at": "2026-12-04T03:43:36+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2024q2_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q2_d.zip",
+      "bytes": 3296028,
+      "sha256": "cded813f6a8a1f258a032b9602e078d4b6cec327b14cb0e76d38a4af2a6718f3",
+      "downloaded_at": "2026-12-04T03:43:38+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2024q1_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q1_d.zip",
+      "bytes": 3428140,
+      "sha256": "c8101d66b5c1070f249c2b7a26500e48a1dd490e70b4b18bbcf5b836948ebe3e",
+      "downloaded_at": "2026-12-04T03:43:39+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2023q4_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q4_d.zip",
+      "bytes": 3037424,
+      "sha256": "f849e596219aa419bde549c370f7d0b52f0b7eef17ae21043b48543c70fcdc0b",
+      "downloaded_at": "2026-12-04T03:43:41+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2023q3_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q3_d.zip",
+      "bytes": 3080036,
+      "sha256": "0d6837d2cff478acaa3d564a05e4f307c8eae3b04bb20516c4b1cb7366aad515",
+      "downloaded_at": "2026-12-04T03:43:42+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2023q2_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q2_d.zip",
+      "bytes": 3316314,
+      "sha256": "0d968c8a5a030b1132fe0d2a17ea72261d09d501ed65c14fe53b096c4cb4e091",
+      "downloaded_at": "2026-12-04T03:43:44+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2023q1_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q1_d.zip",
+      "bytes": 3473211,
+      "sha256": "f2a102182122278aaf53c8342823afcee5c879239ca4601659f1cee4e36e6c17",
+      "downloaded_at": "2026-12-04T03:43:46+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2022q4_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q4_d.zip",
+      "bytes": 3292156,
+      "sha256": "e92e61ab5356ab27c912e999d6b61e9fa58c4047cf0f6aaf4ffce92e90fefd17",
+      "downloaded_at": "2026-12-04T03:43:47+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2022q3_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q3_d.zip",
+      "bytes": 3342501,
+      "sha256": "e6a9ab5d8b8ccb3b6c70a78728e76ae633e36d06d07ebe54cb30d95560a0087b",
+      "downloaded_at": "2026-12-04T03:43:49+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2022q2_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q2_d.zip",
+      "bytes": 3739716,
+      "sha256": "469e3afb49a7ead9cbaf48a07292c4da9725ca91b497feb91ed17b21586c55ab",
+      "downloaded_at": "2026-12-04T03:43:51+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2022q1_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q1_d.zip",
+      "bytes": 4261542,
+      "sha256": "3bbb882850eae7fffcb8c947790c49b0e74bc3e7695f83608853fa732b6a253c",
+      "downloaded_at": "2026-12-04T03:43:53+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2021q4_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2021q4_d.zip",
+      "bytes": 3837921,
+      "sha256": "7c20d2aed8d93dae9d940f66d97bd161ba78225844afc41f35373f1a7132d048",
+      "downloaded_at": "2026-12-04T03:43:54+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2021q3_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2021q3_d.zip",
+      "bytes": 3474904,
+      "sha256": "b22012256a8171c15c47dc421e548a9d500d2436747355676056a6e8cf334b38",
+      "downloaded_at": "2026-12-04T03:43:56+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2021q2_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2021q2_d.zip",
+      "bytes": 3571492,
+      "sha256": "83d20adf2d10b8b8aa5b9c011bf61e6038448a390184f80a249c41b0565ced20",
+      "downloaded_at": "2026-12-04T03:43:58+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2021q1_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2021q1_d.zip",
+      "bytes": 3664218,
+      "sha256": "93b80fb8e002e408ebcdce919224b85a2cac8fdd1324655d8019156f7b0f52b0",
+      "downloaded_at": "2026-12-04T03:44:00+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2020q4_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2020q4_d.zip",
+      "bytes": 3122617,
+      "sha256": "5e4ed8620104e248bc2e1e32bc2774c1f1747e91f3e0e605e307f0328640434b",
+      "downloaded_at": "2026-12-04T03:44:02+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2020q3_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2020q3_d.zip",
+      "bytes": 2815170,
+      "sha256": "b5d011b4edc6aff4c75bffadf1b17136acf37a1b35485a3f6f85425b1d6c15e8",
+      "downloaded_at": "2026-12-04T03:44:04+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2020q2_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2020q2_d.zip",
+      "bytes": 2751314,
+      "sha256": "2d821e724cd81b435446a4cab7deaf31885df09f572f44190a0e286d60388c6e",
+      "downloaded_at": "2026-12-04T03:44:05+00:00"
+    },
+    {
+      "file": "raw-data/sec_form_d/2020q1_d.zip",
+      "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2020q1_d.zip",
+      "bytes": 3320988,
+      "sha256": "dfc29b5dc5b358a5481cf78a54bed78bfe5393801f357b3f6958434b9d91dfe1",
+      "downloaded_at": "2026-12-04T03:44:07+00:00"
+    }
+  ]
+}

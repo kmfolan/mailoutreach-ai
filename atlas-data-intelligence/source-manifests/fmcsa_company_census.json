@@ -1,0 +1,13 @@
+{
+  "source": "fmcsa_company_census",
+  "url": "https://data.transportation.gov/resource/az4n-8mr2",
+  "method": "SODA paged CSV ordered by :id",
+  "where": "status_code='A'",
+  "expected_rows": 2249622,
+  "downloaded_rows": 2249622,
+  "complete": true,
+  "files": 12,
+  "bytes": 1060734656,
+  "sha256_concat": "1832afffefc0712c7a5190e81ea1580bbc86255161240c42ad9bae397985a354",
+  "downloaded_at": "2026-12-04T05:06:14+00:00"
+}

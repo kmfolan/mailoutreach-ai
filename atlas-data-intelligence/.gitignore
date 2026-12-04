@@ -1,0 +1,23 @@
+# Data never goes to git: raw downloads, processed parquet, warehouse, and every export containing people.
+raw-data/
+processed-data/
+warehouse/
+industry-exports/
+state-exports/
+international-data/
+company-only-data/
+verified-contacts/*
+!verified-contacts/suppression_list.template.csv
+unverified-contacts/
+ambiguous-roles/
+duplicate-reports/
+backups/
+# Secrets
+api/keys.json
+mcp/.local_token
+.env
+# Runtime logs that may contain query parameters (names) - acquisition/processing logs are kept
+logs/api_audit.jsonl
+logs/*.out
+__pycache__/
+*.pyc
