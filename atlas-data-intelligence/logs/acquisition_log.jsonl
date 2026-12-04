@@ -432,3 +432,6 @@
 {"source": "co_charity_persons", "status": "start", "url": "https://data.colorado.gov/resource/mr4v-jz8u", "expected_rows": 3473791, "method": "soda_paged", "ts": "2026-12-04T15:43:50+00:00"}
 {"source": "nyc_ll44_development_team", "status": "start", "url": "https://data.cityofnewyork.us/resource/6anw-twe4", "expected_rows": 28988, "method": "soda_paged", "ts": "2026-12-04T15:47:45+00:00"}
 {"source": "nyc_ll44_development_team", "status": "downloaded", "rows": 28988, "expected_rows": 28988, "bytes": 4287202, "ts": "2026-12-04T15:48:05+00:00"}
+{"source": "co_charity_persons", "status": "downloaded", "rows": 3473791, "expected_rows": 3473791, "bytes": 658913158, "ts": "2026-12-04T16:01:53+00:00"}
+{"source": "nyc_ll44_development_team", "status": "start", "url": "https://data.cityofnewyork.us/resource/6anw-twe4", "expected_rows": 28988, "method": "soda_paged", "ts": "2026-12-04T16:01:54+00:00"}
+{"source": "nyc_ll44_development_team", "status": "downloaded", "rows": 28988, "expected_rows": 28988, "bytes": 4287202, "ts": "2026-12-04T16:01:54+00:00"}

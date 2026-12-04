@@ -155,3 +155,6 @@
 {"ts": "2026-12-04T15:50:29+00:00", "event": "processed", "output": "processed-data/nyc_ll44_development_team/companies.parquet", "rows": 7875}
 {"ts": "2026-12-04T15:50:29+00:00", "event": "processed", "output": "processed-data/nyc_ll44_development_team/contacts.parquet", "rows": 5079}
 {"ts": "2026-12-04T15:50:29+00:00", "event": "processed", "output": "processed-data/nyc_ll44_development_team/contacts.parquet", "rows": 5079, "companies": 7875, "by_class": {"c_suite": 1178, "owner": 3149, "ambiguous": 752}}
+{"ts": "2026-12-04T16:02:23+00:00", "event": "processed", "output": "processed-data/co_charity_persons/companies.parquet", "rows": 29699}
+{"ts": "2026-12-04T16:02:25+00:00", "event": "processed", "output": "processed-data/co_charity_persons/contacts.parquet", "rows": 54244}
+{"ts": "2026-12-04T16:02:25+00:00", "event": "processed", "output": "processed-data/co_charity_persons/contacts.parquet", "rows": 54244, "companies": 29699, "by_class": {"owner": 226, "ambiguous": 38010, "c_suite": 14346, "founder": 1662}}
