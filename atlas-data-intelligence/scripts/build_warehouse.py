@@ -72,6 +72,10 @@ acq = [json.loads(l) for l in open(ROOT / "logs/acquisition_log.jsonl")]
 for sid, s in reg.items():
     ev = [e for e in acq if e.get("source") == sid]
     dl = [e for e in ev if e.get("status") == "downloaded"]
+    # a later 'partial_not_processed' event withdraws earlier downloads (e.g. a transfer that was cut off mid-file)
+    partial_ts = max((e["ts"] for e in ev if e.get("status") == "partial_not_processed"), default=None)
+    if partial_ts:
+        dl = [e for e in dl if e["ts"] > partial_ts]
     paged = [e for e in dl if "expected_rows" in e and e.get("source") == sid]
     if paged:   # Socrata: earlier truncated bulk exports were discarded; only the count-verified paged download counts
         cur = [max(paged, key=lambda e: e["ts"])]
@@ -86,7 +90,7 @@ for sid, s in reg.items():
     unavailable = sorted({e.get("url") for e in ev if e.get("status") == "unavailable" and e.get("source") == sid})
     rows.append({"source_id": sid, "name": s.get("name"), "provider": s.get("provider"), "url": s.get("url") or s.get("url_template"),
                  "landing_page": s.get("landing_page"), "license": s.get("license") or s.get("reason"), "refresh": s.get("refresh"),
-                 "enabled": s.get("enabled"), "status": "downloaded" if dl else ("processed (raw files under another source id)" if counts.get(sid) or ccounts.get(sid)
+                 "enabled": s.get("enabled"), "status": "downloaded" if dl else "partial (not processed)" if partial_ts else ("processed (raw files under another source id)" if counts.get(sid) or ccounts.get(sid)
                                                     else "not_attempted" if not s.get("enabled") else "unavailable/pending"),
                  "files_downloaded": len(cur), "bytes_downloaded": size, "rows_downloaded": sum(e.get("rows", 0) for e in cur) or None,
                  "last_downloaded": last[:10] if last else None, "source_publication_date": None,

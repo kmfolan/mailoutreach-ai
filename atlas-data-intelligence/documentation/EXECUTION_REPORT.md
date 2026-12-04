@@ -1,27 +1,27 @@
-# Execution report — Atlas B2B data acquisition, runs of 2026-12-04 (phase 1 + phase 2)
+# Execution report — Atlas B2B data acquisition, runs of 2026-12-04 (phases 1–3)
 
 Exact per-source figures are in `PROGRESS_LOG.md`, `DATA_QUALITY_REPORT.md` and `source_inventory.csv`, generated
 from the data by `scripts/make_reports.py`. This page summarizes them and records decisions and blockers.
 
-## Result (after phase 2, the prioritized acquisition directory brief)
+## Result (after phase 3, the second pass through the prioritized acquisition directory)
 
-| | Phase 1 | **Now** |
-|---|---|---|
-| US master companies (deduplicated) | 25,105,343 | **30,341,248** (from 34,571,829 source rows; 3,152,366 multi-source merges) |
-| — with a website/domain | 10,223,054 | 10,548,140 |
-| — with a business telephone | – | 13,495,240 |
-| International companies (UK Companies House + GLEIF) | 8,173,633 | 8,173,633 |
-| **US qualifying decision-makers (owner / founder / C-suite), exportable** | 4,090,799 | **5,531,734** at 5,231,941 companies |
-| — of which owner / C-suite / founder | – | 3,327,050 / 2,176,580 / 28,104 |
-| — share that is healthcare-only (NPPES) | 86% | **63%** |
-| International qualifying decision-makers | 5,487,347 | 5,491,286 |
-| Ambiguous roles held separately for research (US, exportable) | 3,439,683 | 4,573,165 |
-| Person records removed as duplicates | 287,350 | 895,798 (30,144 groups with conflicting titles reported) |
-| Held for legal review (Washington L&I), not exported | – | 112,177 person records |
-| People with a published person-level business email | 0 | **0** |
-| Executives whose company has a published inbox / a known domain | – | 154,686 / 367,208 |
-| Verified emails | 0 | **0** (no Reacher host and no enrichment credits approved) |
-| Money spent | $0 | **$0** |
+| | Phase 1 | Phase 2 | **Now (phase 3)** |
+|---|---|---|---|
+| US master companies (deduplicated) | 25,105,343 | 30,341,248 | **30,355,739** |
+| — with a website/domain | 10,223,054 | 10,548,140 | 10,548,140 |
+| — with a business telephone | – | 13,495,240 | see DATA_QUALITY_REPORT.md |
+| International companies (UK Companies House + GLEIF) | 8,173,633 | 8,173,633 | 8,173,633 |
+| **US qualifying decision-makers (owner / founder / C-suite), exportable** | 4,090,799 | 5,531,734 | **5,543,804** at 5,236,839 companies |
+| — of which owner / C-suite / founder | – | 3,327,050 / 2,176,580 / 28,104 | 3,330,049 / 2,184,307 / 29,448 |
+| — share that is healthcare-only (NPPES) | 86% | 63% | 63% |
+| International qualifying decision-makers | 5,487,347 | 5,491,286 | 5,491,297 |
+| Ambiguous roles held separately for research (US, exportable) | 3,439,683 | 4,573,165 | 4,602,342 |
+| Person records removed as duplicates | 287,350 | 895,798 | 913,855 (31,680 groups with conflicting titles reported) |
+| Held for legal review (Washington L&I), not exported | – | 112,177 | 112,177 |
+| People with a published person-level business email | 0 | 0 | **0** |
+| Executives whose company has a published inbox / a known domain | – | 154,686 / 367,208 | 156,792 / 525,053 (all classes, incl. international) |
+| Verified emails | 0 | 0 | **0** (no Reacher host and no enrichment provider enabled) |
+| Money spent | $0 | $0 | **$0** |
 
 ### What the US decision-maker set is made of
 
@@ -43,7 +43,63 @@ A person merged from several sources counts once under each source.
 | **NY DMV facilities** (new) | 17,284 | Personal owner names on current repair-shop/dealer registrations; government facilities removed |
 | **Oregon CCB** (new) | 6,454 | Contractor licences where the responsible managing individual is the named owner; other RMIs → ambiguous |
 | Delaware trade names | 3,376 | Affiant name + title |
+| **Colorado charities** (phase 3) | 19,778 | CEOs, CFOs, COOs and founders on the latest registration of charities, paid solicitors and fundraising consultants (count includes merges with other sources) |
+| **NYC Local Law 44** (phase 3) | 3,928 | Principal owners and C-suite officers of developers and contractors on HPD-assisted projects |
 | NYC SBS, FL DBPR | 1,618 | Mostly through merges; FL qualifiers are ambiguous on their own |
+
+## Phase 3 — second pass through the prioritized brief
+
+| Priority | Done | Not done / blocked |
+|---|---|---|
+| P1 executive data | **Colorado charities** (data.colorado.gov mr4v-jz8u, public domain): 3,473,791 filing rows downloaded and count-verified; only people on each organization's latest registration are current. 29,699 organizations, 54,244 people (14,346 C-suite, 1,662 founders, 226 owners, 38,010 ambiguous). **NYC Local Law 44** development teams (HPD): 28,988 rows; 7,875 developers, general contractors and subcontractors with 3,149 principal owners and 1,178 C-suite officers. **Healthcare niche exports** from NPPES (12 files, below). **Nonprofit niche exports** from IRS 990 (5 files), with the tax year of each return on every record | **Florida Sunbiz** still blocked (website 403, SFTP port 22 unreachable). Not circumvented |
+| P2 licensing | CSLB fetcher written (`fetch_cslb.py`) | **CA CSLB**: the first Personnel download was cut off mid-file (303,781 rows of a larger file) and every later request was rejected by the F5 firewall. The partial file is kept but **not processed**; the registry shows it as partial. A free manual browser download fixes it |
+| P3 tech/founders | Hugging Face `datahiveai/ycombinator-companies` checked | **Rejected**: licence CC BY-NC 2.0 (no commercial use), and it is a third-party scrape |
+| P5 FMCSA + enrichment | **Persistent enrichment queue** (`queue/enrichment_queue.duckdb`): 11,827,756 `find_executives` tasks (US companies with no qualifying executive and a domain or USDOT number; FMCSA carriers first) and 94,313 `verify_email` tasks. It survives restarts, never re-requests completed work, and skips companies that have gained an executive (719 so far) | No provider enabled: LeadOcean, Floqer and Reacher are configured but **disabled** until you enter each plan's limits |
+| P6 company universe | NAICS 2022 reference: 2,125 codes, 1,150 concordance rows (2022→2017), 20,373 index entries, as warehouse tables | **Iowa** dataset 554 now returns 404 |
+| P7 existing Atlas tools | Queue enforces each provider's rolling window (LeadOcean: 5 hours) and weekly quota, and gives no work once either is used up | Limits are not filled in: LeadOcean's plan quotas are not visible from here |
+| P8 source registry | 62 sources (`source_inventory.csv`), now including Colorado charities, NYC LL44, NAICS, the CSLB partial and the rejected YC dataset, with industry, geography, format, cost, commercial permissions and blockers | – |
+
+### Healthcare niche exports (`healthcare-exports/`, NUCC taxonomy published by CMS)
+
+Niches overlap: a five-location dermatology group is in Dermatology and Multi-location. An NPPES authorized official counts as an
+executive only when the filed title says so.
+
+| Niche | Executives | Owners | C-suite | Organizations |
+|---|---:|---:|---:|---:|
+| Dental practices | 205,659 | 165,891 | 39,662 | 204,762 |
+| Orthodontics | 10,534 | 8,583 | 1,943 | 10,501 |
+| Dental service organizations (DSO *candidates*: dental organizations with 3+ locations; NPPES does not say DSO) | 5,552 | 2,856 | 2,693 | 5,451 |
+| Medical practices (primary care) | 176,605 | 128,054 | 48,129 | 175,039 |
+| Dermatology | 9,507 | 7,102 | 2,368 | 9,475 |
+| Plastic surgery | 10,159 | 5,299 | 4,836 | 10,101 |
+| Physical therapy | 261,046 | 245,049 | 15,381 | 260,642 |
+| Behavioral health | 929,437 | 862,806 | 61,306 | 925,313 |
+| Healthcare groups (organization-level group practices, clinics, centers) | 338,410 | 151,834 | 183,843 | 332,676 |
+| Medical laboratories | 11,327 | 4,782 | 6,447 | 10,946 |
+| Specialty practices (physician specialists) | 294,343 | 222,435 | 71,336 | 292,963 |
+| Multi-location healthcare organizations (3+ locations) | 122,507 | 23,017 | 98,757 | 105,111 |
+
+### Nonprofit niche exports (`nonprofit-exports/`, IRS Form 990)
+
+| Niche | Executives | Organizations |
+|---|---:|---:|
+| Private schools | 7,448 | 5,649 |
+| Educational organizations | 29,033 | 21,143 |
+| Healthcare nonprofits | 47,749 | 27,010 |
+| Associations (trade, professional, business leagues, chambers) | 5,730 | 4,388 |
+| All nonprofits | 286,881 | 212,126 |
+
+### Decisions made in phase 3
+
+* **Board offices are not management.** "Board President", "Chair of the Board" and similar titles without a CEO, founder,
+  owner or executive-director title are now ambiguous in every source.
+* **Colorado nonprofit presidents and executive directors are ambiguous.** Colorado publishes no pay or hours, so a paid
+  chief executive cannot be told apart from a volunteer officer. A person also named on an IRS 990 keeps the 990 class.
+* **Not-for-profit housing sponsors have no owners.** NYC LL44 principal owners of Housing Development Fund Corporations,
+  churches and foundations are ambiguous.
+* **No personal addresses.** Colorado personal mailing addresses were never downloaded; organization addresses come from
+  the IRS Exempt Organizations Business Master File by EIN. NYC LL44 company locations come from the entity's own row.
+* Exports of 100,000+ rows are written as `.csv.gz` to fit the disk allowance.
 
 ## Phase 2 — what was done against the prioritized brief
 
@@ -129,14 +185,14 @@ A person merged from several sources counts once under each source.
 | Kaggle | Needs a Kaggle API key; most contact datasets there have unclear commercial licensing |
 | Hugging Face | No dataset found that has both a clear commercial license and named executives (LinkedIn-scrape sets violate the source's terms) |
 | USAspending "highly compensated officers" | Names without titles; deferred |
-| census.gov NAICS reference | HTTP 403 to automated clients; NAICS sector names embedded in code |
 | SEC Form D 2026 Q2–Q4 | Not yet published (HTTP 404) |
 | Florida Sunbiz bulk data | Public SFTP (port 22 blocked here); website behind Cloudflare (not circumvented) |
 | Illinois SOS bulk | Server drops automated connections and its terms prohibit automated access |
-| Iowa business entities | Download redirects to storage.googleapis.com, which this network does not allow (companies only anyway) |
+| Iowa business entities | Dataset 554 now returns HTTP 404 (earlier it redirected to a host this network does not allow). Companies only anyway |
 | Virginia SCC data | Requires accepting a consent page |
-| CA CSLB personnel list | F5 firewall blocks automated download; free manual download |
+| CA CSLB licence master + personnel | F5 firewall rejects automated requests; one cut-off partial file kept, not processed. Free manual download |
 | Y Combinator OSS company list | Licence unclear: not integrated |
+| Hugging Face YC companies dataset | CC BY-NC 2.0 (non-commercial): rejected |
 | Other state registries (GA, KY, NC, …) | No free bulk download that names officers. Several are search-only behind CAPTCHAs (not circumvented) or sold as paid bulk products |
 | 1,833 Socrata catalog candidates | Screened by `discover_sources.py`; 91 had person + title columns. The five strongest were added this run; the rest are in `source-manifests/discovered_candidates.csv` |
 
@@ -147,7 +203,8 @@ A person merged from several sources counts once under each source.
    (`scripts/run_pipeline.sh`; a few hours on a 4-core, 16 GB host with about 75 GB of disk). **Provide a permanent
    host** (for example a VPS with 100 GB of disk). Not done: it would incur cost.
 2. **Email discovery and verification.** No free public source publishes person-level emails, so 0 of 5.5M
-   executives have one. Options that need approval: (a) spend Floqer credits (1,105 available) on a chosen segment;
+   executives have one. The enrichment queue is ready (`scripts/enrichment_queue.py`); enable a provider and enter its
+   quotas in `scripts/enrichment_providers.json`. Options that need approval: (a) spend Floqer credits (1,105 available) on a chosen segment;
    (b) run Reacher on a host with outbound port 25 (`scripts/verify_emails.py` is ready); (c) a paid list.
 3. **Washington legal review** (RCW 42.56.070(8)) before any WA L&I record is used.
 4. **Free sources that need a person:** Florida Sunbiz (SFTP credentials are public, but port 22 is blocked here, so run

@@ -158,3 +158,4 @@
 {"ts": "2026-12-04T16:02:23+00:00", "event": "processed", "output": "processed-data/co_charity_persons/companies.parquet", "rows": 29699}
 {"ts": "2026-12-04T16:02:25+00:00", "event": "processed", "output": "processed-data/co_charity_persons/contacts.parquet", "rows": 54244}
 {"ts": "2026-12-04T16:02:25+00:00", "event": "processed", "output": "processed-data/co_charity_persons/contacts.parquet", "rows": 54244, "companies": 29699, "by_class": {"owner": 226, "ambiguous": 38010, "c_suite": 14346, "founder": 1662}}
+{"ts": "2026-12-04T16:10:50+00:00", "event": "processed", "output": "processed-data/master_contacts_all.parquet", "rows": 10336540, "company_source_rows": 34609398, "master_companies": 30355739, "companies_merged_multi_source": 3160687, "contact_source_rows": 11250396, "contact_rows_without_last_name_excluded": 0, "unique_contacts": 10336540, "duplicate_contact_records_removed": 913855, "conflicting_contact_groups": 31680, "suppressed": 1}
