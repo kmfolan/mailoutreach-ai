@@ -14,9 +14,9 @@
   "founders": 29631,
   "c_suite": 2192716,
   "ambiguous_roles": 5284520,
-  "executives_with_business_email": 0,
+  "executives_with_business_email": 13137,
   "executives_with_verified_email": 0,
-  "executives_with_company_email": 156792,
+  "executives_with_company_email": 212822,
   "executives_with_company_domain": 525053,
   "executives_with_business_phone": 1533452,
   "executives_multi_source": 114031,
@@ -270,5 +270,8 @@
   "unique_contacts": 10336540,
   "duplicate_contact_records_removed": 913855,
   "conflicting_contact_groups": 31680,
-  "suppressed": 1
+  "suppressed": 1,
+  "us_exportable_executives_with_business_email": 13137,
+  "us_exportable_executives_with_any_email": 218276,
+  "companies_with_company_email": 3028126
 }

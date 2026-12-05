@@ -18,10 +18,35 @@ from the data by `scripts/make_reports.py`. This page summarizes them and record
 | Ambiguous roles held separately for research (US, exportable) | 3,439,683 | 4,573,165 | 4,602,342 |
 | Person records removed as duplicates | 287,350 | 895,798 | 913,855 (31,680 groups with conflicting titles reported) |
 | Held for legal review (Washington L&I), not exported | – | 112,177 | 112,177 |
-| People with a published person-level business email | 0 | 0 | **0** |
-| Executives whose company has a published inbox / a known domain | – | 154,686 / 367,208 | 156,792 / 525,053 (all classes, incl. international) |
+| People with a published person-level business email | 0 | 0 | **13,137** (2026-12-05: published on their own company's website, via Common Crawl) |
+| Executives whose company has a published inbox / a known domain | – | 154,686 / 367,208 | 212,822 / 525,053 (all classes, incl. international; inboxes include 49,432 companies' website role inboxes) |
+| US exportable executives with any email (personal business or company inbox) | – | – | **218,276** |
 | Verified emails | 0 | 0 | **0** (no Reacher host and no enrichment provider enabled) |
 | Money spent | $0 | $0 | **$0** |
+
+### Emails from company websites (2026-12-05, free)
+
+No free registry publishes owners' emails, so the one free, licensed source used is the companies' own websites as
+archived by Common Crawl (crawl CC-MAIN-2026-47, Terms of Use: free reuse; the crawler honours robots.txt).
+`scripts/commoncrawl_emails.py`, `scripts/attach_web_emails.py`.
+
+| Step | Count |
+|---|---|
+| Exportable US executives whose company has a web domain | 523,188 |
+| Searched (domain not shared by >3 companies, not a platform, free-mail or .gov domain) | 483,136 executives on 349,262 domains |
+| Domains with archived home/contact/about/team pages in the crawl | 173,768 (4,077,401 candidate pages) |
+| Pages read (up to 6 per domain, newest capture) | 577,670 (1,777 failed after retries and were skipped) |
+| Addresses on the company's own domain | 247,794 on 84,775 domains |
+| **Executives given a business email** | **13,137**: 7,355 built from first and last name, 5,502 first name only, 280 last name only (each only when no other executive at the company shares the name) |
+| — by class | c_suite 10,761 · owner 2,099 · founder 277 |
+| Companies given a role inbox (info@, office@ …) where they had none | 49,432 |
+
+Every address keeps its page URL and crawl date (`notes`; `unverified-contacts/executives_website_emails.csv`).
+None is generated and none has been SMTP-checked: `email_verification_status` is `not_checked`. The yield is low because
+63% of US decision-makers are NPPES practitioners and sole proprietors with no website on record, and because small
+sites more often publish only info@ or a contact form. Domains shared by many companies (CSC, Wolters Kluwer and other
+registered-agent firms recorded as a company's domain by some registries) were excluded so no executive gets an agent's
+address.
 
 ### What the US decision-maker set is made of
 
