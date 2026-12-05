@@ -737,3 +737,12 @@ textarea {
 }
 
 .enriched-emails strong { display: block; margin-bottom: 4px; color: var(--accent); }
+
+/* Email verification (Reacher) */
+.verify-row { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.verify-badge { font-size: 0.85rem; padding: 0.2rem 0.6rem; border-radius: 999px; }
+.verify-badge:empty { display: none; }
+.verify-deliverable { background: #e3f6e8; color: #1d6b34; }
+.verify-undeliverable { background: #fde4e1; color: #9b2c1f; }
+.verify-catch_all, .verify-risky { background: #fff3d6; color: #7a5600; }
+.verify-unknown { background: #eceff3; color: #44505e; }

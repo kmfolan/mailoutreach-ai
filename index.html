@@ -395,6 +395,10 @@ recommended fixes for the report</textarea>
           Recipient email
           <input name="recipientEmail" type="email" placeholder="contact@prospect.com" required>
         </label>
+        <div class="verify-row">
+          <button class="button button-ghost" type="button" id="send-modal-verify">Verify address</button>
+          <span id="send-modal-verify-result" class="verify-badge" aria-live="polite"></span>
+        </div>
         <label>
           Reply-to (optional)
           <input name="replyTo" type="email" placeholder="you@yourdomain.com">

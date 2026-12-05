@@ -117,8 +117,27 @@ python3 scripts/attach_web_emails.py            # fill empty business_email / co
   `company_email`. Every other address is dropped.
 * Evidence (page URL, crawl date, match type) is kept in `notes` and in `unverified-contacts/executives_website_emails.csv`.
   `email_verification_status` stays `not_checked`: a published address is not proof the mailbox works today.
-  To verify, run Reacher (`scripts/verify_emails.py`) from a host with outbound port 25.
+  To verify, run `scripts/verify_emails.py` against the existing Reacher instance (see below).
 * Re-run on a newer crawl with `--crawl CC-MAIN-YYYY-WW`; each crawl keeps its own checkpoints.
+
+## Email verification (existing self-hosted Reacher)
+
+`scripts/verify_emails.py` checks addresses with the Reacher instance at `https://reacher.srv1564920.hstgr.cloud`
+(`POST /v0/check_email`, header `x-reacher-secret`). The secret comes from `REACHER_SECRET` or the VPS file
+`/opt/atlas-reacher/.env`, and is never printed or saved.
+
+```bash
+python3 scripts/verify_emails.py                 # US exportable executives' business emails, from the warehouse
+python3 scripts/verify_emails.py --status        # progress
+python3 scripts/verify_emails.py --apply-warehouse
+# on the VPS itself, from the Drive/CSV export:
+python3 verify_emails.py --csv executives_website_emails.csv --column business_email
+```
+
+Every result is appended to `verified-contacts/reacher/results.jsonl` as soon as it arrives, so a stopped run resumes.
+Temporary failures are retried with backoff; inconclusive answers get two more passes 15 minutes apart. Outputs:
+`verified-contacts/reacher/latest_results.csv` and `verified-contacts/email_verification_results.parquet` (merged by
+`build_master.py`). Classes: deliverable → `verified`, undeliverable → `invalid`, catch-all, risky, unknown.
 
 ## Enrichment queue (LeadOcean / Floqer / Reacher)
 
