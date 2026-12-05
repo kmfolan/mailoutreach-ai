@@ -827,6 +827,22 @@
    "cost": "free",
    "commercial_permissions": "Not permitted (NonCommercial licence)",
    "reason": "Rejected: CC BY-NC 2.0 forbids commercial use; also a third-party scrape of ycombinator.com, not an authorized redistribution."
+  },
+  {
+   "id": "commoncrawl_company_websites",
+   "name": "Common Crawl web archive: business emails published on companies' own websites",
+   "provider": "Common Crawl Foundation",
+   "url": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2026-47/",
+   "landing_page": "https://commoncrawl.org/terms-of-use",
+   "format": "parquet index + WARC (HTTP range reads)",
+   "geography": "US (company domains of exportable US executives)",
+   "license": "Common Crawl Terms of Use (free access and reuse of the crawl); page content remains the publishing company's. Outreach subject to CAN-SPAM.",
+   "contains_people": true,
+   "enabled": true,
+   "cost": "free",
+   "commercial_permissions": "Permitted under the Common Crawl Terms of Use; only addresses a company published on its own domain are kept",
+   "refresh": "each new crawl (about monthly): run commoncrawl_emails.py with --crawl <id>",
+   "notes": "Crawler honours robots.txt. Addresses are attached only when the local part is built from the executive's name at their own company's domain (or is a role inbox, kept as company_email). Never generated, never SMTP-checked here: email_verification_status stays not_checked."
   }
  ]
 }

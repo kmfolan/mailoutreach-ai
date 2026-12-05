@@ -44,6 +44,7 @@ python3 -I scripts/evaluate_samples.py
 log "export";   python3 scripts/export.py
 log "niche exports"; python3 scripts/export_healthcare_niches.py; python3 scripts/export_nonprofit_niches.py
 log "warehouse"; python3 scripts/build_warehouse.py
+log "website emails (Common Crawl; resumable)"; python3 scripts/commoncrawl_emails.py all && python3 scripts/attach_web_emails.py
 log "enrichment queue (adds new work only; never calls a provider)"; python3 scripts/enrichment_queue.py build
 log "reports"; python3 scripts/make_reports.py
 log "backup";   scripts/backup.sh

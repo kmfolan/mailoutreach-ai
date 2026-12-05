@@ -18,8 +18,8 @@ and `processed-data/master_contacts_all.parquet`. Exported CSVs use the same col
 | ambiguity_reason | VARCHAR | Why an `ambiguous` record could not be classified |
 | company_name, legal_company_name, parent_company | VARCHAR | |
 | company_website, company_domain | VARCHAR | Domain from the source or from a matched Overture place / registry record |
-| business_email | VARCHAR | Person-level business email **published by the source** (never pattern-generated) |
-| company_email | VARCHAR | Published company inbox (CT registry, FMCSA, Overture); not a personal address |
+| business_email | VARCHAR | Person-level business email **published by the source**, or published on the company's own website and matched to the person's name (Common Crawl; page URL, crawl date and match type in `notes`). Never pattern-generated |
+| company_email | VARCHAR | Published company inbox (CT registry, FMCSA, Overture, or a role inbox such as info@ on the company's own website via Common Crawl); not a personal address |
 | business_telephone | VARCHAR | 10-digit business phone; withheld for sole proprietors when it may be personal |
 | professional_profile_url, company_profile_url | VARCHAR | Registry page links where available |
 | industry, subindustry | VARCHAR | Atlas industry taxonomy (`documentation/DATA_QUALITY_REPORT.md` lists the values) |

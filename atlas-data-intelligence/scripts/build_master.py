@@ -222,16 +222,35 @@ con.execute(f"""COPY (SELECT master_company_id, company_name, hq_state, hq_zip, 
 # ------------------------------------------------------------- 6 persist
 # A person merged with any record from a legal-hold source inherits the hold, whichever record won the merge.
 HOLD_SOURCES = "['wa_lni_contractors', 'wa_lni_principals']"   # WA L&I: RCW 42.56.070(8) review pending
+# Published website emails (commoncrawl_emails.py): attached only where the source gave none; suppressed addresses never
+WEB = ROOT / "processed-data" / "commoncrawl_emails"
+if (WEB / "executive_emails.parquet").exists():
+    con.execute(f"""CREATE TABLE we AS SELECT contact_id, business_email, email_match_type, email_source_url, email_seen_date
+        FROM read_parquet('{WEB}/executive_emails.parquet') WHERE lower(business_email) NOT IN (SELECT lower(value) FROM suppression WHERE type='email')""")
+else:
+    con.execute("CREATE TABLE we (contact_id VARCHAR, business_email VARCHAR, email_match_type VARCHAR, email_source_url VARCHAR, email_seen_date DATE)")
+if (WEB / "company_emails.parquet").exists():
+    con.execute(f"""CREATE TABLE ce AS SELECT company_id, any_value(company_email) company_email FROM read_parquet('{WEB}/company_emails.parquet')
+        WHERE lower(company_email) NOT IN (SELECT lower(value) FROM suppression WHERE type='email') GROUP BY 1""")
+else:
+    con.execute("CREATE TABLE ce (company_id VARCHAR, company_email VARCHAR)")
 con.execute(f"""COPY (
   SELECT f.* EXCLUDE (rid) REPLACE (
       least(100, f.confidence_score + CASE WHEN len(g.source_ids) > 1 THEN 10 ELSE 0 END) AS confidence_score,   -- corroboration bonus
+      coalesce(f.business_email, we.business_email) AS business_email,
+      coalesce(f.company_email, ce.company_email) AS company_email,
+      CASE WHEN f.business_email IS NULL AND we.business_email IS NOT NULL THEN concat_ws('; ', nullif(f.notes, ''),
+           'business_email published on the company website (' || we.email_source_url || ', crawled ' || we.email_seen_date ||
+           ', Common Crawl); matched to this person by ' || replace(we.email_match_type, '_', ' ') || '; mailbox not checked')
+           ELSE f.notes END AS notes,
       coalesce(v.status, f.email_verification_status) AS email_verification_status,
       coalesce(v.checked, f.email_verification_date) AS email_verification_date,
       CASE WHEN {SUPP} THEN 'suppressed' WHEN list_has_any(g.source_ids, {HOLD_SOURCES}) THEN 'hold_legal_review'
            ELSE coalesce(f.suppression_status, 'none') END AS suppression_status),
     g.sources, g.source_ids, g.n AS source_count, g.all_titles
   FROM ct_f f JOIN winners w USING (rid) JOIN contact_groups g USING (grp)
-  LEFT JOIN verif v ON v.email = lower(f.business_email)
+  LEFT JOIN we ON we.contact_id = f.contact_id LEFT JOIN ce ON ce.company_id = f.master_company_id
+  LEFT JOIN verif v ON v.email = lower(coalesce(f.business_email, we.business_email))
 ) TO '{P}/master_contacts_all.parquet' (FORMAT PARQUET, COMPRESSION ZSTD)""")
 con.execute(f"CREATE VIEW master_contacts AS SELECT * FROM read_parquet('{P}/master_contacts_all.parquet')")
 stats = {

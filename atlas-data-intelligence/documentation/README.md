@@ -44,7 +44,7 @@ discover_sources.py      Socrata catalog scan -> source-manifests/discovered_can
 fetch.py / fetch_socrata.py   resumable downloads; Socrata via paged SODA with server-side row-count verification
 process_*.py             per-source normalization -> standardized schema
   atlas_normalize.classify_title()   title -> normalized title + class (owner/founder/c_suite/ambiguous/nonqualifying)
-build_master.py          company matching, golden records, contact dedupe, conflicts, suppression
+build_master.py          company matching, golden records, contact dedupe, conflicts, suppression, website emails
 process_naics.py         NAICS 2022 codes, 2022->2017 concordance and index -> processed-data/reference/ (+ warehouse table)
 export.py                industry/state CSVs, verified/unverified/missing-email, ambiguous roles, international
                          (files with 100,000+ rows are written as .csv.gz)
@@ -92,6 +92,33 @@ python3 api/server.py                    # http://127.0.0.1:8765
 * **No automatic outreach.** Nothing in this system sends email or contacts anyone.
 * **Licensing.** Every record carries `licensing_restrictions`, `source_id`, `source_url`, `source_publication_date` and
   `date_acquired`. Disabled sources in `scripts/sources.json` record why they were not used.
+
+## Published website emails (Common Crawl, free)
+
+None of the free registries publish a person-level email. The one free and licensed place where owners' business emails
+appear is the company's own website, and Common Crawl (Terms of Use: free reuse) archives those pages. Nothing contacts
+a company's site, guesses an address or probes a mailbox.
+
+```bash
+python3 scripts/commoncrawl_emails.py targets   # exportable US executives whose company has its own domain
+python3 scripts/commoncrawl_emails.py index     # scan the crawl's columnar index (checkpoint per index file)
+python3 scripts/commoncrawl_emails.py fetch --shard 0/4   # range-read up to 6 pages per domain; run shards 0..3 in parallel
+python3 scripts/commoncrawl_emails.py match     # attach addresses to names
+python3 scripts/attach_web_emails.py            # fill empty business_email / company_email in the warehouse + CSVs
+```
+
+* Targets leave out domains shared by more than 3 companies (registered-agent firms, franchisors, health systems), free
+  mail providers, platforms (Facebook, Yelp, Wix, directories) and .gov/.mil.
+* Pages: home, contact, about, team/leadership/staff/provider pages; the newest capture of each URL.
+* An address is attached to an executive only when it is on their own company's domain and its local part is built
+  from their name (`email_match_type = name_match`: first.last, flast, firstl, lastf, dr+last ...). A first or last
+  name alone (`first_name_only`, `last_name_only`) is accepted only when no other executive at the company shares it.
+  An address that fits two executives is attached to neither. Role inboxes (info@, office@, contact@ ...) become
+  `company_email`. Every other address is dropped.
+* Evidence (page URL, crawl date, match type) is kept in `notes` and in `unverified-contacts/executives_website_emails.csv`.
+  `email_verification_status` stays `not_checked`: a published address is not proof the mailbox works today.
+  To verify, run Reacher (`scripts/verify_emails.py`) from a host with outbound port 25.
+* Re-run on a newer crawl with `--crawl CC-MAIN-YYYY-WW`; each crawl keeps its own checkpoints.
 
 ## Enrichment queue (LeadOcean / Floqer / Reacher)
 
