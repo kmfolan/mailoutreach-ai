@@ -1,0 +1,13 @@
+{
+  "source": "tx_tabc_licenses",
+  "url": "https://data.texas.gov/resource/kguh-7q9z",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 79562,
+  "downloaded_rows": 79562,
+  "complete": true,
+  "files": 1,
+  "bytes": 10312860,
+  "sha256_concat": "f02c49814e955290edf1d62eda2beec291efc6897801ef1ec971f807190736a7",
+  "downloaded_at": "2026-12-04T14:09:16+00:00"
+}

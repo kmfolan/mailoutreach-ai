@@ -1,0 +1,13 @@
+{
+  "source": "ct_business_master",
+  "url": "https://data.ct.gov/resource/n7gp-d28j",
+  "method": "SODA paged CSV ordered by :id",
+  "where": "status='Active'",
+  "expected_rows": 455179,
+  "downloaded_rows": 455179,
+  "complete": true,
+  "files": 3,
+  "bytes": 237226964,
+  "sha256_concat": "b904bdb90d3ec29f0c35732d4af21023875c2e5cb8d6e8cfe398e34d3b3379e8",
+  "downloaded_at": "2026-12-04T03:55:47+00:00"
+}

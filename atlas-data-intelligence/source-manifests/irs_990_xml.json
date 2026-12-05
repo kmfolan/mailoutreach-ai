@@ -1,0 +1,208 @@
+{
+  "source": "irs_990_xml",
+  "files": [
+    {
+      "file": "raw-data/irs_990_xml/index_2026.csv",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/index_2026.csv",
+      "bytes": 64408416,
+      "sha256": "230455b11cd96958313f1c2dcf7d4389baef94f69365a7e637fe25d4d55f39d3",
+      "downloaded_at": "2026-12-04T13:47:26+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/index_2025.csv",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/index_2025.csv",
+      "bytes": 93053080,
+      "sha256": "e54ba6938d98b1746f2fd464a0f77e520efd956dc3da737d73843dc0013c6770",
+      "downloaded_at": "2026-12-04T13:47:29+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_10A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_10A.zip",
+      "bytes": 258857026,
+      "sha256": "0a847901d6b47a811bf31f2851ce8cd218d410f8bb641c00b208588a83fe6003",
+      "downloaded_at": "2026-12-04T13:47:48+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_01A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_01A.zip",
+      "bytes": 103669610,
+      "sha256": "25405e7d8c15228cea68375c5e903bf60c076ed917d9e807878ea7ce21404eb1",
+      "downloaded_at": "2026-12-04T13:51:48+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_02A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_02A.zip",
+      "bytes": 239929743,
+      "sha256": "40fc5c61b6cd7ac1d55bccbca282fc5e5524757a8d6d07c5e071f6b2945643f3",
+      "downloaded_at": "2026-12-04T13:52:10+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_03A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_03A.zip",
+      "bytes": 222596630,
+      "sha256": "73c8178a3417038d7bace6768f3cc2528f5ac27257a2a7802dad758d723fb4e5",
+      "downloaded_at": "2026-12-04T13:52:37+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_04A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_04A.zip",
+      "bytes": 338249494,
+      "sha256": "d9a4249c9ac307fbc6030c95b5f6c837998a6db1fa06afc5381f0fbdbd177f53",
+      "downloaded_at": "2026-12-04T13:53:15+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_06A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_06A.zip",
+      "bytes": 246788129,
+      "sha256": "159948d8321c4ba8065067686e23f28714fb7c39189b25a724dd6aeae904dd64",
+      "downloaded_at": "2026-12-04T13:54:49+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_07A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_07A.zip",
+      "bytes": 143450588,
+      "sha256": "1bea83b935ae39be9dadda78f808776294b99435f56598ea30eb2e40ca21ffc1",
+      "downloaded_at": "2026-12-04T13:55:12+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_08A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_08A.zip",
+      "bytes": 262744207,
+      "sha256": "560d2db15912ddae33cea0cd9f9ea664e756420bfaea216496562b51268ab520",
+      "downloaded_at": "2026-12-04T13:55:41+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_09A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_09A.zip",
+      "bytes": 256276809,
+      "sha256": "cd775f88943057849f1a5dced0159ae97f1820974ab51bf513cd408d96fe817e",
+      "downloaded_at": "2026-12-04T13:56:09+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_10A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_10A.zip",
+      "bytes": 56507372,
+      "sha256": "2f6808b1fdb66027d6ad83d877171477025c2b6aaacee364f33323bf815fc87e",
+      "downloaded_at": "2026-12-04T13:56:31+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_11A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11A.zip",
+      "bytes": 340137018,
+      "sha256": "ee16c2dd268915e9c94d4b0b54977952624ace3911c6ffbf9f293a16dc1c2f8c",
+      "downloaded_at": "2026-12-04T13:56:57+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_11C.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11C.zip",
+      "bytes": 277886481,
+      "sha256": "a98ee8b6a4578e2b50fb83c071cb415b68c752f45116d82ac96494a3534397fa",
+      "downloaded_at": "2026-12-04T13:57:58+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_11D.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip",
+      "bytes": 332775121,
+      "sha256": "a6ea2cc9e7b67a3b2465f090b8f243291bd373bd49c50b84a20e74f99d59e719",
+      "downloaded_at": "2026-12-04T13:58:51+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_12A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_12A.zip",
+      "bytes": 151835020,
+      "sha256": "2d10c80c656f6f6881bc6161bd39c16c5db58fa56fa0872a4558c0440ee91bcb",
+      "downloaded_at": "2026-12-04T13:59:25+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_01A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_01A.zip",
+      "bytes": 71497607,
+      "sha256": "34284965c08341dfd36cf2cc05759a80e83ec998c64d204c219fbfd419634560",
+      "downloaded_at": "2026-12-04T13:59:42+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_02A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_02A.zip",
+      "bytes": 222120272,
+      "sha256": "e6a48f7a16633722a82fda1efbf20b65ec6e7645578b5ecf8f6385d3ca423742",
+      "downloaded_at": "2026-12-04T14:00:04+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_03A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_03A.zip",
+      "bytes": 259338762,
+      "sha256": "aa93b2973ce7dc2ac756f9a08f2eef14df2854d73dd2bcb8f31b0965b811cea8",
+      "downloaded_at": "2026-12-04T14:00:38+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_04A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_04A.zip",
+      "bytes": 261936622,
+      "sha256": "dbb42e1af78f121446300dfb3c09e2544140388ace65e7fa791b4bd21c4da0b8",
+      "downloaded_at": "2026-12-04T14:01:11+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_05A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05A.zip",
+      "bytes": 521158638,
+      "sha256": "1a0782742173325aecc131dc1bb399490f6958e0c71bf8dbad839f67dcded849",
+      "downloaded_at": "2026-12-04T14:02:13+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_05B.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip",
+      "bytes": 513423358,
+      "sha256": "3a71ab814a919d6cabb75238029c0e3b9f16425e43ff1c40c4e650f658c55b34",
+      "downloaded_at": "2026-12-04T14:04:08+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_06A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_06A.zip",
+      "bytes": 210803934,
+      "sha256": "29f5883192b1c24d82d6ab5aad622166857c5ff31e724d3225f4987adff884db",
+      "downloaded_at": "2026-12-04T14:05:24+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_07A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_07A.zip",
+      "bytes": 189214345,
+      "sha256": "d9c56e53b79e6ef1d27506414ad9fdfe4396dc90493005601fe9c5de140de8f7",
+      "downloaded_at": "2026-12-04T14:05:47+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_08A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_08A.zip",
+      "bytes": 314704706,
+      "sha256": "5fffbc2f6626df0d835e7ebf8d9fbc241708368bea9c0ff0266f7fe07354a56a",
+      "downloaded_at": "2026-12-04T14:06:18+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2026_TEOS_XML_09A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_09A.zip",
+      "bytes": 201787829,
+      "sha256": "c24be421610f021fcd6cda3115a672337ee8b9148f4808f4b740ceaebc6a0ecf",
+      "downloaded_at": "2026-12-04T14:06:49+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_05A.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05A.zip",
+      "bytes": 495924982,
+      "sha256": "9b0b49aa8b9a68b92cf22c14fcd5239c33a585efd1e00a9407499260156e8c1e",
+      "downloaded_at": "2026-12-04T14:31:35+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_05B.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05B.zip",
+      "bytes": 501021178,
+      "sha256": "dd430c8e93a1415374906f8d6b5fd84538e38d9e818070dbeae32e3eed3fa58e",
+      "downloaded_at": "2026-12-04T14:32:56+00:00"
+    },
+    {
+      "file": "raw-data/irs_990_xml/2025_TEOS_XML_11B.zip",
+      "url": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11B.zip",
+      "bytes": 494528498,
+      "sha256": "6350c8e08bb83fbf7d0346aedac40da467bd6a8d1c2a2713ea02feca5f2bbd6f",
+      "downloaded_at": "2026-12-04T14:34:12+00:00"
+    }
+  ]
+}

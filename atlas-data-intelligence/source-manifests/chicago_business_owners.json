@@ -1,0 +1,13 @@
+{
+  "source": "chicago_business_owners",
+  "url": "https://data.cityofchicago.org/resource/ezma-pppn",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 331995,
+  "downloaded_rows": 331995,
+  "complete": true,
+  "files": 2,
+  "bytes": 23347132,
+  "sha256_concat": "5e293ab7a810c134b145620eb1641ac03600cee8dcaa74b67fcd70d37ee87fcc",
+  "downloaded_at": "2026-12-04T05:05:00+00:00"
+}

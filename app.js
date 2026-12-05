@@ -31,6 +31,50 @@ const sendModal = document.getElementById("send-modal");
 const sendForm = document.getElementById("send-form");
 const sendModalCancel = document.getElementById("send-modal-cancel");
 const sendModalStatus = document.getElementById("send-modal-status");
+const sendModalVerify = document.getElementById("send-modal-verify");
+const sendModalVerifyResult = document.getElementById("send-modal-verify-result");
+
+const deliverabilityLabels = {
+  deliverable: "Deliverable",
+  undeliverable: "Undeliverable",
+  catch_all: "Catch-all domain (cannot confirm)",
+  risky: "Risky",
+  unknown: "Unknown (retry later)"
+};
+
+function showVerification(result) {
+  if (!result) {
+    sendModalVerifyResult.textContent = "";
+    sendModalVerifyResult.className = "verify-badge";
+    return;
+  }
+  const label = deliverabilityLabels[result.deliverability] || result.deliverability;
+  sendModalVerifyResult.textContent = `${label}${result.reason ? ` · ${result.reason}` : ""}`;
+  sendModalVerifyResult.className = `verify-badge verify-${result.deliverability}`;
+}
+
+async function handleVerifyRecipient() {
+  const email = sendForm.elements.namedItem("recipientEmail").value.trim();
+  if (!email) {
+    return;
+  }
+  sendModalVerify.disabled = true;
+  sendModalVerifyResult.textContent = "Checking...";
+  sendModalVerifyResult.className = "verify-badge";
+  try {
+    const data = await requestJson("/api/email-verification/verify", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ email })
+    });
+    showVerification(data.result);
+  } catch (error) {
+    sendModalVerifyResult.textContent = error.message;
+    sendModalVerifyResult.className = "verify-badge verify-unknown";
+  } finally {
+    sendModalVerify.disabled = false;
+  }
+}
 
 const manualDraftKey = "mailoutreach-ai-form-draft";
 const autonomousDraftKey = "mailoutreach-ai-autonomous-draft";
@@ -734,6 +778,7 @@ function openSendModal() {
   }
   sendModalStatus.textContent = "";
   sendModalStatus.className = "status-text";
+  showVerification(null);
 
   // Pre-fill recipient if enriched emails are available
   const recipientField = sendForm.elements.namedItem("recipientEmail");
@@ -834,6 +879,7 @@ planHistory.addEventListener("click", handleHistoryClick);
 autonomousRunsNode.addEventListener("click", handleRunTrackerClick);
 sendSequenceButton.addEventListener("click", openSendModal);
 sendModalCancel.addEventListener("click", closeSendModal);
+sendModalVerify.addEventListener("click", handleVerifyRecipient);
 sendForm.addEventListener("submit", handleSendSubmit);
 
 // Delegated click for the refresh stats button (rendered dynamically)

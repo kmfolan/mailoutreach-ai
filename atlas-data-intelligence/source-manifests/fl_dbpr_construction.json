@@ -1,0 +1,12 @@
+{
+  "source": "fl_dbpr_construction",
+  "files": [
+    {
+      "file": "raw-data/fl_dbpr_construction/CONSTRUCTIONLICENSE_1.csv",
+      "url": "https://www2.myfloridalicense.com/sto/file_download/extracts/CONSTRUCTIONLICENSE_1.csv",
+      "bytes": 47294717,
+      "sha256": "207de699db246b0734641eedf47c9f4d5591e1e5fa9a92e8f237fb3ce57597f7",
+      "downloaded_at": "2026-12-04T14:09:21+00:00"
+    }
+  ]
+}

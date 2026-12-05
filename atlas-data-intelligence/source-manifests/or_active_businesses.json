@@ -1,0 +1,13 @@
+{
+  "source": "or_active_businesses",
+  "url": "https://data.oregon.gov/resource/tckn-sxa6",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 1593743,
+  "downloaded_rows": 1593743,
+  "complete": true,
+  "files": 8,
+  "bytes": 540990220,
+  "sha256_concat": "3a57d7e92b88c42af37bf6ca4db586c5fc30a3b32c811c6828de562c961a623f",
+  "downloaded_at": "2026-12-04T03:57:52+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "nyc_sbs_certified",
+  "url": "https://data.cityofnewyork.us/resource/ci93-uc8s",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 11772,
+  "downloaded_rows": 11772,
+  "complete": true,
+  "files": 1,
+  "bytes": 14584747,
+  "sha256_concat": "5fa987d07426b7e5e839249973c0156f4b6454a5e364c7c081e2103d07b97bdb",
+  "downloaded_at": "2026-12-04T05:04:54+00:00"
+}

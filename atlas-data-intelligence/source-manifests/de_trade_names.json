@@ -1,0 +1,13 @@
+{
+  "source": "de_trade_names",
+  "url": "https://data.delaware.gov/resource/i7m4-42sn",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 7195,
+  "downloaded_rows": 7195,
+  "complete": true,
+  "files": 1,
+  "bytes": 2621423,
+  "sha256_concat": "4f66ef8a2264646423e6fc16957a523e48b8929e4b3b5be826a01c30ad28534b",
+  "downloaded_at": "2026-12-04T05:04:30+00:00"
+}

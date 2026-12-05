@@ -1,0 +1,13 @@
+{
+  "source": "tx_trec_licenses",
+  "url": "https://data.texas.gov/resource/s7ft-44qi",
+  "method": "SODA paged CSV ordered by :id",
+  "where": "license_type='Broker Company'",
+  "expected_rows": 19426,
+  "downloaded_rows": 19426,
+  "complete": true,
+  "files": 1,
+  "bytes": 4659801,
+  "sha256_concat": "41831a883585de93daa1d38f16dfa93b464fa57462037552a00a45800ea3a81e",
+  "downloaded_at": "2026-12-04T14:09:18+00:00"
+}

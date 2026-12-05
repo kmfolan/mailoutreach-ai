@@ -1,0 +1,13 @@
+{
+  "source": "chicago_business_licenses",
+  "url": "https://data.cityofchicago.org/resource/uupf-x98q",
+  "method": "SODA paged CSV ordered by :id",
+  "where": "license_status='AAI'",
+  "expected_rows": 53418,
+  "downloaded_rows": 53418,
+  "complete": true,
+  "files": 1,
+  "bytes": 29499450,
+  "sha256_concat": "5398e4f562f2ff13bf8fd52db7d9e1942dec1f413af33fd05b3c3ae5f895d506",
+  "downloaded_at": "2026-12-04T05:05:50+00:00"
+}

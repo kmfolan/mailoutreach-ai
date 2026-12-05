@@ -1,0 +1,13 @@
+{
+  "source": "ny_dmv_facilities",
+  "url": "https://data.ny.gov/resource/nhjr-rpi2",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 54508,
+  "downloaded_rows": 54508,
+  "complete": true,
+  "files": 1,
+  "bytes": 10456577,
+  "sha256_concat": "4f236b3fee76a67a6977f19901ff316caac59bbadd4159c10b3dc0aaec1436b1",
+  "downloaded_at": "2026-12-04T14:08:57+00:00"
+}

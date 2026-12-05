@@ -1,4 +1,4 @@
-const CACHE_NAME = "mailoutreach-ai-v1";
+const CACHE_NAME = "mailoutreach-ai-v2";
 const APP_SHELL = [
   "./",
   "./index.html",

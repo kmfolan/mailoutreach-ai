@@ -1,0 +1,12 @@
+{
+  "source": "nppes_full",
+  "files": [
+    {
+      "file": "raw-data/nppes_full/NPPES_Data_Dissemination_November_2026_V2.zip",
+      "url": "https://download.cms.gov/nppes/NPPES_Data_Dissemination_November_2026_V2.zip",
+      "bytes": 1130479129,
+      "sha256": "c5a34fba9b2e04bcb87358a1e3f9f4bbfc79b49b71fb37b71f9de43570c18713",
+      "downloaded_at": "2026-12-04T03:44:30+00:00"
+    }
+  ]
+}

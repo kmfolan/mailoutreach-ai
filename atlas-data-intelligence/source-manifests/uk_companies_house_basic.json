@@ -1,0 +1,54 @@
+{
+  "source": "uk_companies_house_basic",
+  "files": [
+    {
+      "file": "raw-data/uk_companies_house_basic/BasicCompanyData-2026-12-03-part1_7.zip",
+      "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-03-part1_7.zip",
+      "bytes": 73151602,
+      "sha256": "ae071dea28d04db9441a51c0188d10a7ffb663ae6321abcf755fbd4b018f04ac",
+      "downloaded_at": "2026-12-04T03:44:33+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_basic/BasicCompanyData-2026-12-03-part2_7.zip",
+      "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-03-part2_7.zip",
+      "bytes": 73726129,
+      "sha256": "403312ffac1516c815d97296716246e3d818a8b7c3986371c166584ec843120b",
+      "downloaded_at": "2026-12-04T03:44:38+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_basic/BasicCompanyData-2026-12-03-part3_7.zip",
+      "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-03-part3_7.zip",
+      "bytes": 73598891,
+      "sha256": "e788470083baaee237ad832850efdc3fb5a3e2b8445854cb7c23c69b86729260",
+      "downloaded_at": "2026-12-04T03:44:43+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_basic/BasicCompanyData-2026-12-03-part4_7.zip",
+      "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-03-part4_7.zip",
+      "bytes": 73760595,
+      "sha256": "aaa3fa91df2e66cb02028b618c4020f337e896124c1caf8b804db343b07804ff",
+      "downloaded_at": "2026-12-04T03:44:48+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_basic/BasicCompanyData-2026-12-03-part5_7.zip",
+      "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-03-part5_7.zip",
+      "bytes": 73499089,
+      "sha256": "e33a7d452d3a666886c23b2468c3a4151ff341c202169b6c1d926c5b1f57f5cc",
+      "downloaded_at": "2026-12-04T03:44:53+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_basic/BasicCompanyData-2026-12-03-part6_7.zip",
+      "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-03-part6_7.zip",
+      "bytes": 73581019,
+      "sha256": "2be0495c165684667a5524b8517c1184f8da2ee27554e3f42cbf75d63f2242c2",
+      "downloaded_at": "2026-12-04T03:44:57+00:00"
+    },
+    {
+      "file": "raw-data/uk_companies_house_basic/BasicCompanyData-2026-12-03-part7_7.zip",
+      "url": "https://download.companieshouse.gov.uk/BasicCompanyData-2026-12-03-part7_7.zip",
+      "bytes": 51732837,
+      "sha256": "70d2088b8ec5f6f5515c0752af8f84e6758d047ae0c0f4696a743632c947dcb6",
+      "downloaded_at": "2026-12-04T03:45:01+00:00"
+    }
+  ]
+}

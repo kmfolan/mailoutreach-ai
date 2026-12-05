@@ -1,0 +1,13 @@
+{
+  "source": "ny_active_corps",
+  "url": "https://data.ny.gov/resource/n9v6-gdp6",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 4291177,
+  "downloaded_rows": 4291177,
+  "complete": true,
+  "files": 22,
+  "bytes": 1018095510,
+  "sha256_concat": "3b926cab3fde179065e0f745a3edcfa205a9615d209e5fadb98334676f1cc589",
+  "downloaded_at": "2026-12-04T05:05:20+00:00"
+}

@@ -6,3 +6,5 @@ node_modules
 *.log
 .DS_Store
 Thumbs.db
+server/data/email-verification.json
+server/data/email-verification.json.tmp

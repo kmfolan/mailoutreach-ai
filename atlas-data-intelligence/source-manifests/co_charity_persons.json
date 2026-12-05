@@ -1,0 +1,14 @@
+{
+  "source": "co_charity_persons",
+  "url": "https://data.colorado.gov/resource/mr4v-jz8u",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "select": "entityid,entitytype,documentid,fein,name,title,businessname,firstname,middlename,lastname,principaladdress,principalcity,principalstate,principalzipcode,phone,subcontractor,inbusiness,persontype",
+  "expected_rows": 3473791,
+  "downloaded_rows": 3473791,
+  "complete": true,
+  "files": 14,
+  "bytes": 658913158,
+  "sha256_concat": "2b1159554217ef391b6ef1b71c19156bd332d16bbc8d3a8df551d37d3df56fda",
+  "downloaded_at": "2026-12-04T16:01:53+00:00"
+}

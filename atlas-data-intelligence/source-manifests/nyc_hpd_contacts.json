@@ -1,0 +1,13 @@
+{
+  "source": "nyc_hpd_contacts",
+  "url": "https://data.cityofnewyork.us/resource/feu5-w2e2",
+  "method": "SODA paged CSV ordered by :id",
+  "where": null,
+  "expected_rows": 744753,
+  "downloaded_rows": 744753,
+  "complete": true,
+  "files": 4,
+  "bytes": 81082927,
+  "sha256_concat": "0f3429335ebe326a43c0847e1d0896a5f5bab1845aba99351a371ec99fdd5ec0",
+  "downloaded_at": "2026-12-04T05:06:44+00:00"
+}

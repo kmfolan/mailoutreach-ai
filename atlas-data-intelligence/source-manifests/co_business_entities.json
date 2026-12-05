@@ -1,0 +1,13 @@
+{
+  "source": "co_business_entities",
+  "url": "https://data.colorado.gov/resource/4ykn-tg5h",
+  "method": "SODA paged CSV ordered by :id",
+  "where": "entitystatus in ('Good Standing','Exists','Effective','Noncompliant')",
+  "expected_rows": 1076919,
+  "downloaded_rows": 1076919,
+  "complete": true,
+  "files": 6,
+  "bytes": 277334234,
+  "sha256_concat": "aee2b2b6e097648ba9f2222c0d3c73141ecf2b8620e2d6ca45155e2d26a6b495",
+  "downloaded_at": "2026-12-04T13:58:52+00:00"
+}

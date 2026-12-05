@@ -1,0 +1,17 @@
+{
+  "source": "ca_cslb_personnel",
+  "files": [
+    {
+      "file": "raw-data/ca_cslb_personnel/PersonnelData.partial.csv",
+      "url": "https://web.cslb.ca.gov/Onlineservices/DataPortal/ContractorList",
+      "form_selection": "P",
+      "bytes": 66525720,
+      "rows": 303781,
+      "sha256": "10241d44072f6fe7005eac7579aec05d3052031dcfb99f85a222927420a3b094",
+      "source_as_of": "12/4/2026",
+      "downloaded_at": "2026-12-04T15:30:50+00:00",
+      "complete": false
+    }
+  ],
+  "status": "partial (transfer cut; WAF blocks further requests)"
+}

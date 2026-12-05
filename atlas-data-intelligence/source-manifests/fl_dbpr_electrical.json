@@ -1,0 +1,12 @@
+{
+  "source": "fl_dbpr_electrical",
+  "files": [
+    {
+      "file": "raw-data/fl_dbpr_electrical/lic08el.csv",
+      "url": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic08el.csv",
+      "bytes": 3974923,
+      "sha256": "e081326cd04ec71a6a9fb0f82912ed9a729780970114ca198ec07cbe36846b3c",
+      "downloaded_at": "2026-12-04T14:09:22+00:00"
+    }
+  ]
+}

@@ -133,6 +133,12 @@ All `/api/` routes except auth require a valid session cookie (`outbound_forge_s
 | `GET` | `/track/open/:trackingId` | Record email open → return 1x1 pixel (public) |
 | `GET` | `/track/click/:trackingId?url=...` | Record click → redirect to url (public) |
 | `GET` | `/audit/:auditPageId` | Render branded SEO audit report page (public — sent to prospects) |
+| `GET` | `/api/email-verification/health` | Reacher config status (`?probe=1&email=...` sends one real check); never returns the secret |
+| `POST` | `/api/email-verification/verify` | Verify one address `{email, force?}` → deliverability record |
+| `GET` | `/api/email-verification/status?email=` | Last stored result for an address |
+| `POST` | `/api/email-verification/bulk` | Queue a bulk job `{emails: [...], force?}` (up to 20,000) |
+| `GET` | `/api/email-verification/jobs` / `/jobs/:id` | Job progress and counts (`?results=1` adds per-address results) |
+| `POST` | `/api/email-verification/jobs/:id/cancel` | Cancel a job |
 
 ---
 
@@ -238,6 +244,25 @@ Same shape as original (`server/data/db.json`), with these additions to report r
 - **`getSendStatus(reportId)`** — returns `sendInfo` + per-step open/click counts
 
 ---
+
+## Email verification (`server/src/reacher.js`)
+
+Uses the existing self-hosted Reacher instance (`REACHER_URL`, default `https://reacher.srv1564920.hstgr.cloud`,
+`POST /v0/check_email`, header `x-reacher-secret`). The secret is read server-side from `REACHER_SECRET` or from the
+VPS file `REACHER_ENV_FILE` (default `/opt/atlas-reacher/.env`; the service user must be able to read it). It is never
+sent to the browser, stored in the data file or logged.
+
+- **Classification:** `deliverable` (safe → `verified`), `undeliverable` (invalid / no MX / bad syntax → `invalid`),
+  `catch_all` (domain accepts any address → `catch-all`), `risky` (role, disposable, full inbox), `unknown`.
+- **Retries:** network errors, timeouts and HTTP 408/425/429/5xx retried with exponential backoff
+  (`REACHER_MAX_ATTEMPTS`); `unknown` results retried in later job passes (`REACHER_UNKNOWN_RETRIES`, delay
+  `REACHER_UNKNOWN_RETRY_DELAY_MS`). A rejected secret stops the job (`state: failed`) without recording results.
+- **Status tracking:** `server/data/email-verification.json` (gitignored): one record per address with history, and
+  the last 50 jobs. Jobs interrupted by a restart resume on startup. Fresh results are reused for `REACHER_CACHE_DAYS`.
+- **Bulk:** `REACHER_CONCURRENCY` checks at once, addresses of the same domain spread apart.
+- **Send guard:** `POST /api/plans/:id/send` refuses a recipient last found `undeliverable` unless `allowUndeliverable: true`.
+- The send modal has a "Verify address" button showing the deliverability badge.
+- Warehouse batch verification: `atlas-data-intelligence/scripts/verify_emails.py` (checkpointed JSONL, same classes).
 
 ## Discovery (`server/src/discovery.js`)
 

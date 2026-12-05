@@ -1,0 +1,12 @@
+{
+  "source": "yc_oss_companies",
+  "files": [
+    {
+      "file": "raw-data/yc_oss_companies/companies_all.json",
+      "url": "https://yc-oss.github.io/api/companies/all.json",
+      "bytes": 11004279,
+      "sha256": "5a1ec5fec96dfce18524ff6f2b66bbdd481dea349535a1beb05f85af8374a196",
+      "downloaded_at": "2026-12-04T14:00:33+00:00"
+    }
+  ]
+}

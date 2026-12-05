@@ -1,0 +1,26 @@
+{
+  "source": "census_naics",
+  "files": [
+    {
+      "file": "raw-data/census_naics/2-6%20digit_2022_Codes.xlsx",
+      "url": "https://www.census.gov/naics/2022NAICS/2-6%20digit_2022_Codes.xlsx",
+      "bytes": 82460,
+      "sha256": "be12ba41002803359f49181c9bf33a03fbd08578f4f4a4c0bbad7aadaaea0316",
+      "downloaded_at": "2026-12-04T15:31:35+00:00"
+    },
+    {
+      "file": "raw-data/census_naics/2022_to_2017_NAICS.xlsx",
+      "url": "https://www.census.gov/naics/concordances/2022_to_2017_NAICS.xlsx",
+      "bytes": 61577,
+      "sha256": "76ed2d5bc8cd3443dc86f0c3225b83e6d187f3fc47d4c5696c911a3234f1716f",
+      "downloaded_at": "2026-12-04T15:31:35+00:00"
+    },
+    {
+      "file": "raw-data/census_naics/2022_NAICS_Index_File.xlsx",
+      "url": "https://www.census.gov/naics/2022NAICS/2022_NAICS_Index_File.xlsx",
+      "bytes": 499358,
+      "sha256": "6506b37b9546dd9cec1f8b79e0b38b68e547a5cce5fd6f8332d35024dbd6cd63",
+      "downloaded_at": "2026-12-04T15:31:36+00:00"
+    }
+  ]
+}

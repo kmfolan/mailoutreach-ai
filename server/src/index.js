@@ -19,6 +19,17 @@ import {
   recordAuditView,
   getAuditPage
 } from "./store.js";
+import {
+  verifyEmail,
+  getVerification,
+  createBulkJob,
+  getBulkJob,
+  listBulkJobs,
+  cancelBulkJob,
+  resumeBulkJobs,
+  reacherHealth,
+  flushVerificationData
+} from "./reacher.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -754,6 +765,69 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
+  // ── Email verification (Reacher). The secret stays server-side; responses never include it. ──
+  if (pathname === "/api/email-verification/health" && req.method === "GET") {
+    const probe = requestUrl.searchParams.get("probe") === "1";
+    sendJson(res, 200, { ok: true, ...(await reacherHealth({ probe, probeEmail: requestUrl.searchParams.get("email") })) });
+    return;
+  }
+
+  if (pathname === "/api/email-verification/verify" && req.method === "POST") {
+    try {
+      const payload = await collectJsonBody(req);
+      if (!payload.email) {
+        sendJson(res, 400, { ok: false, error: "email is required" });
+        return;
+      }
+      const result = await verifyEmail(payload.email, { force: payload.force === true });
+      sendJson(res, 200, { ok: true, result });
+    } catch (error) {
+      sendJson(res, 503, { ok: false, error: error.message });
+    }
+    return;
+  }
+
+  if (pathname === "/api/email-verification/status" && req.method === "GET") {
+    const email = requestUrl.searchParams.get("email");
+    if (!email) {
+      sendJson(res, 400, { ok: false, error: "email query parameter is required" });
+      return;
+    }
+    sendJson(res, 200, { ok: true, result: getVerification(email) });
+    return;
+  }
+
+  if (pathname === "/api/email-verification/bulk" && req.method === "POST") {
+    try {
+      const payload = await collectJsonBody(req);
+      const job = createBulkJob(payload.emails, { force: payload.force === true });
+      sendJson(res, 202, { ok: true, job });
+    } catch (error) {
+      sendJson(res, 400, { ok: false, error: error.message });
+    }
+    return;
+  }
+
+  if (pathname === "/api/email-verification/jobs" && req.method === "GET") {
+    sendJson(res, 200, { ok: true, jobs: listBulkJobs() });
+    return;
+  }
+
+  if (pathname.startsWith("/api/email-verification/jobs/")) {
+    const segments = getPathSegments(pathname);
+    const jobId = segments[3];
+    if (req.method === "POST" && segments[4] === "cancel") {
+      const job = cancelBulkJob(jobId);
+      sendJson(res, job ? 200 : 404, job ? { ok: true, job } : { ok: false, error: "Job not found" });
+      return;
+    }
+    if (req.method === "GET" && segments.length === 4) {
+      const job = getBulkJob(jobId, { withResults: requestUrl.searchParams.get("results") === "1" });
+      sendJson(res, job ? 200 : 404, job ? { ok: true, job } : { ok: false, error: "Job not found" });
+      return;
+    }
+  }
+
   if (req.method === "POST" && pathname.startsWith("/api/plans/") && pathname.endsWith("/send")) {
     try {
       const segments = getPathSegments(pathname);
@@ -765,8 +839,16 @@ const server = http.createServer(async (req, res) => {
         return;
       }
 
+      // Do not send to an address Reacher found undeliverable unless the operator overrides it.
+      const recipient = payload.recipientEmail || payload.to;
+      const verification = getVerification(recipient);
+      if (verification?.deliverability === "undeliverable" && payload.allowUndeliverable !== true) {
+        sendJson(res, 422, { ok: false, error: `Recipient is undeliverable (${verification.reason}). Verify again or send with allowUndeliverable.`, verification });
+        return;
+      }
+
       const plan = await scheduleSend(planId, payload);
-      sendJson(res, 200, { ok: true, plan });
+      sendJson(res, 200, { ok: true, plan, verification });
     } catch (error) {
       sendJson(res, error.message === "Plan not found" ? 404 : 400, { ok: false, error: error.message });
     }
@@ -853,6 +935,7 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(port, () => {
   console.log(`MailOutreach AI server listening on http://localhost:${port}`);
+  resumeBulkJobs();
   console.log(`Username: ${authConfig.username}`);
   if (!process.env.AUTH_PASSWORD) {
     console.log(`Generated password: ${generatedPassword}`);
@@ -865,3 +948,10 @@ server.listen(port, () => {
     console.log("Warning: ANTHROPIC_API_KEY not set — email writer will use template fallback.");
   }
 });
+
+for (const signal of ["SIGINT", "SIGTERM"]) {
+  process.on(signal, () => {
+    flushVerificationData();
+    process.exit(0);
+  });
+}
